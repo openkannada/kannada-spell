@@ -20,9 +20,9 @@ for w in $bad; do
 done
 # A misspelling and the first suggestion it must get.
 for pair in ಕ್ರುಷಿ:ಕೃಷಿ ದ್ರುಷ್ಟಿ:ದೃಷ್ಟಿ ಸ್ರುಷ್ಟಿ:ಸೃಷ್ಟಿ ಪ್ರುಥ್ವಿ:ಪೃಥ್ವಿ; do
-  bad="${pair%%:*}" want="${pair#*:}"
-  got=$(printf '%s\n' "$bad" | hunspell -d "$dict" -a | sed -n 's/^& [^:]*: \([^,]*\).*/\1/p')
-  if [ "$got" != "$want" ]; then echo "first suggestion for $bad is '$got', not $want"; status=1; fi
+  miss="${pair%%:*}" want="${pair#*:}"
+  got=$(printf '%s\n' "$miss" | hunspell -d "$dict" -a | sed -n 's/^& [^:]*: \([^,]*\).*/\1/p')
+  if [ "$got" != "$want" ]; then echo "first suggestion for $miss is '$got', not $want"; status=1; fi
 done
 [ "$status" -eq 0 ] && echo "hunspell smoke test passed for $dict"
 exit "$status"
