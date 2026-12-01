@@ -21,4 +21,5 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- Misspellings that write ೃ as ್ರು (ಕ್ರುಷಿ, ದ್ರುಷ್ಟಿ) now get the right word as the suggestion ([#10](https://github.com/openkannada/kannada-spell/issues/10)).
 - Old Kannada words no longer get a loanword declension, and adjectives no longer take every form of the copula.

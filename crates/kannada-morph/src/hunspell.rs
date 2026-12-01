@@ -56,6 +56,8 @@ const REPLACEMENTS: &[(&str, &str)] = &[
     ("ಣ್", "ಂ"),
     ("ೃ", "ರು"),
     ("ರು", "ೃ"),
+    ("ೃ", "್ರು"),
+    ("್ರು", "ೃ"),
     ("ಕ್ಷ", "ಕ್ಶ"),
     ("ಜ್ಞ", "ಗ್ನ"),
 ];
@@ -226,6 +228,7 @@ mod tests {
         assert!(!aff.contains("SFX Fx"));
         assert!(aff.contains("\nSFX Np ು 0 ು is:+gen\n"));
         assert!(aff.contains("\nIGNORE \u{200C}\u{200D}\n"));
+        assert!(aff.contains("\nREP ್ರು ೃ\n"));
         assert!(!aff.contains("  "));
         let declared: usize = aff
             .lines()

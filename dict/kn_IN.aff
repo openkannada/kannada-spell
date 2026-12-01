@@ -33,7 +33,7 @@ MAP ಉಊ
 MAP ಎಏ
 MAP ಒಓ
 
-REP 10
+REP 12
 REP ಂ ನ್
 REP ನ್ ಂ
 REP ಂ ಮ್
@@ -42,6 +42,8 @@ REP ಂ ಣ್
 REP ಣ್ ಂ
 REP ೃ ರು
 REP ರು ೃ
+REP ೃ ್ರು
+REP ್ರು ೃ
 REP ಕ್ಷ ಕ್ಶ
 REP ಜ್ಞ ಗ್ನ
 

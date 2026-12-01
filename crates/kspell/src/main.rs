@@ -695,6 +695,16 @@ mod tests {
     use kannada_morph::noun::Declension;
 
     #[test]
+    fn committed_affix_file_matches_the_generator() {
+        let committed = include_str!("../../../dict/kn_IN.aff");
+        let try_chars = committed
+            .lines()
+            .find_map(|l| l.strip_prefix("TRY "))
+            .expect("a TRY line");
+        assert_eq!(committed, affix_file(try_chars, AFFIX_NOTE));
+    }
+
+    #[test]
     fn add_on_holds_only_entries_the_base_lacks() {
         let base = Lexicon::from_entries([Entry::new("ಮರ", Class::Noun(Declension::Tree))]);
         let full = Lexicon::from_entries([

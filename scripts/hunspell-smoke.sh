@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
 # SPDX-License-Identifier: MIT OR Apache-2.0
-# Checks the committed dictionary with the real Hunspell: known words pass, misspellings fail.
+# Checks the committed dictionary with the real Hunspell: known words pass, misspellings fail and get the right suggestion.
 set -eu
 # Usage: hunspell-smoke.sh [dictionary] [core]. With "core", skip names and loanwords that Alar lacks.
 dict="${1:-dict/kn_IN}"
@@ -17,6 +17,12 @@ for w in $good; do
 done
 for w in $bad; do
   if ! printf '%s\n' "$rejected" | grep -qx "$w"; then echo "accepted a misspelling: $w"; status=1; fi
+done
+# A misspelling and the first suggestion it must get.
+for pair in ಕ್ರುಷಿ:ಕೃಷಿ ದ್ರುಷ್ಟಿ:ದೃಷ್ಟಿ ಸ್ರುಷ್ಟಿ:ಸೃಷ್ಟಿ ಪ್ರುಥ್ವಿ:ಪೃಥ್ವಿ; do
+  miss="${pair%%:*}" want="${pair#*:}"
+  got=$(printf '%s\n' "$miss" | hunspell -d "$dict" -a | sed -n 's/^& [^:]*: \([^,]*\).*/\1/p')
+  if [ "$got" != "$want" ]; then echo "first suggestion for $miss is '$got', not $want"; status=1; fi
 done
 [ "$status" -eq 0 ] && echo "hunspell smoke test passed for $dict"
 exit "$status"
