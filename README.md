@@ -66,4 +66,4 @@ Hunspell and `kspell analyze` accept exactly the same words: they agree on all 3
 
 Code under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). `dict/kn_IN.dic` is derived from [Alar](https://alar.ink) by V. Krishna under the ODbL 1.0; `dict/kn_IN-wikipedia.dic` and `data/gold/` are words and counts from Kannada Wikipedia under CC BY 4.0. [DATA-LICENSE.md](DATA-LICENSE.md) and [NOTICE.md](NOTICE.md) give the details, and [CONTRIBUTING.md](CONTRIBUTING.md) how to contribute.
 
-Part of [Open Kannada](https://github.com/openkannada), free and open-source tools that make Kannada work properly on computers.
+Part of [Open Kannada](https://github.com/openkannada), free and open-source tools that make Kannada work properly on computers. Open Kannada is supported by [DataRavel Inc. (dba Luminik)](https://www.luminik.io).
