@@ -11,7 +11,7 @@
    - A training document is left out when `kn_IN` with `kn_IN-wikipedia` accepts less than 80% of its words.
    - A word counts only when it stands between spaces or punctuation, is clean Kannada script (every akshara well formed, per [kannadi](https://github.com/openkannada/kannadi)), and occurs in 3 or more training documents.
    - A word that joins its neighbor into a known word, directly or with an anusvara (ವೆ ಕಟಪ್ಪ for ವೆಂಕಟಪ್ಪ), is a piece of a split word and does not count.
-   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or when a confusable word is 3 or more times as frequent in the Wikipedia counts and is either accepted or well formed and used in the government text too (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ).
+   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or when a confusable word is 3 or more times as frequent in the Wikipedia counts and is either accepted or well formed and used in the government text too (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ). A word is also a likely misspelling when putting back a virama gives a well-formed word found in at least as many training documents, since font conversion can lose a final virama more often than it keeps it (ಪ್ರೊಕ್ಯೂರಮೆಂಟ).
    - `data/spelling-variants.tsv` lists pairs of spellings that are both standard, such as ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್. Neither is left out as a misspelling of the other. The list is kept by hand.
 
 ## Rebuild the dictionaries

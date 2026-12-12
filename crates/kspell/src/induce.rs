@@ -52,7 +52,11 @@ pub struct Evidence<'a> {
     /// misspelling because of its variant, so ತಹಶೀಲ್ದಾರ್ stays beside ತಹಸೀಲ್ದಾರ್.
     pub variants: Option<&'a Variants>,
     /// Also judge a word a likely misspelling when putting back a sign writers drop, or
-    /// that conversion from a legacy font lost, makes a far more frequent word. Wikipedia's
+    /// that conversion from a legacy font lost, makes a far more frequent word, or, with
+    /// document counts, when putting back a virama makes a clean word in at least as many
+    /// documents: conversion damage such as ಪ್ರೊಕ್ಯೂರಮೆಂಟ can outnumber its repair inside the
+    /// documents both occur in. Only a virama, since ಅಧಿಕಾರಿಗಳ is in fewer documents than
+    /// ಅಧಿಕಾರಿಗಳು and is still a word. Wikipedia's
     /// induction leaves this off: there it would drop oblique forms such as ಊರ and ಕಣ್ಣ.
     pub dropped_signs: bool,
 }
@@ -72,15 +76,18 @@ impl Evidence<'_> {
     /// True when `word` is 1 confusion (or, with `dropped_signs`, 1 dropped sign) away from
     /// an accepted word that is far more frequent in the training counts, or from an
     /// accepted word or a clean word of the training text far more frequent in the reference
-    /// counts. Counts are compared within 1 corpus only, since corpora differ in size.
+    /// counts, or 1 dropped virama away from a clean word in at least as many training
+    /// documents. Counts are compared within 1 corpus only, since corpora differ in size.
     fn looks_misspelled(&self, word: &str, analyzer: &Analyzer) -> bool {
+        let listed = |other: &String| {
+            self.variants
+                .is_some_and(|variants| variants.contains(&(word.to_string(), other.clone())))
+        };
         let mut others = confusions(word);
         if self.dropped_signs {
-            others.extend(with_a_dropped_sign(word));
+            others.extend(with_a_dropped_sign(word, DROPPED_SIGNS));
         }
-        if let Some(variants) = self.variants {
-            others.retain(|other| !variants.contains(&(word.to_string(), other.clone())));
-        }
+        others.retain(|other| !listed(other));
         let more_frequent = |counts: &Counts, real: &dyn Fn(&str) -> bool| {
             let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
             others
@@ -93,6 +100,14 @@ impl Evidence<'_> {
                     analyzer.accepts(w) || (is_clean(w) && self.train.get(w) > 0)
                 })
             })
+            || (self.dropped_signs
+                && self.documents.is_some_and(|docs| {
+                    with_a_dropped_sign(word, &[VIRAMA]).iter().any(|other| {
+                        !listed(other)
+                            && is_clean(other)
+                            && docs.get(other) >= docs.get(word).max(MIN_DOCUMENTS)
+                    })
+                }))
     }
 
     fn in_enough_documents(&self, word: &str) -> bool {
@@ -148,8 +163,8 @@ pub struct Induced {
 /// ವಿರುದಧ for ವಿರುದ್ಧ.
 const DROPPED_SIGNS: &[char] = &['ು', 'ಿ', VIRAMA];
 
-/// Every spelling of `word` with 1 of [`DROPPED_SIGNS`] put back after a bare consonant.
-fn with_a_dropped_sign(word: &str) -> Vec<String> {
+/// Every spelling of `word` with 1 of `signs` put back after a bare consonant.
+fn with_a_dropped_sign(word: &str, signs: &[char]) -> Vec<String> {
     let chars: Vec<char> = word.chars().collect();
     let bare = |i: usize| {
         is_consonant(chars[i])
@@ -159,7 +174,7 @@ fn with_a_dropped_sign(word: &str) -> Vec<String> {
     };
     let mut out = Vec::new();
     for i in (0..chars.len()).filter(|&i| bare(i)) {
-        for &sign in DROPPED_SIGNS {
+        for &sign in signs {
             let mut edited = chars.clone();
             edited.insert(i + 1, sign);
             out.push(edited.into_iter().collect());
@@ -460,8 +475,47 @@ mod tests {
     }
 
     #[test]
+    fn a_repair_in_as_many_documents_marks_conversion_damage() {
+        let train = counts(&[
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ", 34),
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", 20),
+            ("ಬೆಂಚ", 30),
+            ("ಅಧಿಕಾರಿಗಳ", 30),
+        ]);
+        let documents = counts(&[
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ", 3),
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", 3),
+            ("ಬೆಂಚ", 5),
+            ("ಬೆಂಚ್", 4),
+            ("ಅಧಿಕಾರಿಗಳ", 5),
+            ("ಅಧಿಕಾರಿಗಳು", 9),
+        ]);
+        let evidence = Evidence {
+            documents: Some(&documents),
+            ..Evidence::of(&train)
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ಅಧಿಕಾರಿಗಳ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", "ಬೆಂಚ"]);
+        let evidence = Evidence {
+            dropped_signs: true,
+            ..evidence
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ಅಧಿಕಾರಿಗಳ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", "ಬೆಂಚ"]);
+        let analyzer = Analyzer::new(Lexicon::from_entries(std::iter::empty()));
+        let rare = counts(&[("ಬಸ್", 1)]);
+        let evidence = Evidence {
+            documents: Some(&rare),
+            ..evidence
+        };
+        assert!(!evidence.looks_misspelled("ಬಸ", &analyzer));
+    }
+
+    #[test]
     fn puts_no_sign_between_a_consonant_and_its_nukta() {
-        let spellings = with_a_dropped_sign("ಫ\u{0CBC}ಮ");
+        let spellings = with_a_dropped_sign("ಫ\u{0CBC}ಮ", DROPPED_SIGNS);
         assert!(spellings.contains(&"ಫ\u{0CBC}ಮು".to_string()));
         assert!(spellings.iter().all(|s| s.starts_with("ಫ\u{0CBC}")));
     }
