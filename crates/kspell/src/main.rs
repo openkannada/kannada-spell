@@ -518,10 +518,9 @@ fn hunspell(
     base: Option<&Path>,
     variants: Option<&Path>,
 ) -> Result<()> {
-    let analyzer = Analyzer::new(load_lexicon(lexicon_path)?);
-    let lexicon = analyzer.lexicon();
+    let lexicon = load_lexicon(lexicon_path)?;
     if let Some(base) = base {
-        let added = added_to(lexicon, &load_lexicon(base)?);
+        let added = added_to(&lexicon, &load_lexicon(base)?);
         fs::write(out.with_extension("dic"), dictionary_file(&added))?;
         println!("wrote {}.dic, {} entries", out.display(), added.len());
         return Ok(());
@@ -539,7 +538,7 @@ fn hunspell(
     let whole_words = match variants {
         Some(path) => standard_spelling_replacements(
             &induce::parse_standard_spellings(&fs::read_to_string(path)?),
-            &analyzer,
+            &Analyzer::new(load_lexicon(lexicon_path)?),
         ),
         None => Vec::new(),
     };
@@ -547,12 +546,13 @@ fn hunspell(
         out.with_extension("aff"),
         affix_file(&try_chars, AFFIX_NOTE, &whole_words),
     )?;
-    fs::write(out.with_extension("dic"), dictionary_file(lexicon))?;
+    fs::write(out.with_extension("dic"), dictionary_file(&lexicon))?;
     println!("wrote {}.aff and {}.dic", out.display(), out.display());
     Ok(())
 }
 
-/// Each near-miss of a standard spelling or its variant, paired with the standard spelling.
+/// Each near-miss of a standard spelling or its variant, paired with the standard spelling
+/// and then the variant, so that suggestions offer both in that order.
 fn standard_spelling_replacements(
     pairs: &[(String, String)],
     analyzer: &Analyzer,
@@ -562,7 +562,7 @@ fn standard_spelling_replacements(
         .flat_map(|(standard, variant)| {
             induce::near_misses(standard, variant, &|w| analyzer.accepts(w))
                 .into_iter()
-                .map(move |m| (m, standard.clone()))
+                .flat_map(move |m| [(m.clone(), standard.clone()), (m, variant.clone())])
         })
         .collect()
 }
@@ -884,8 +884,8 @@ mod tests {
             induce::parse_standard_spellings(include_str!("../../../data/spelling-variants.tsv"));
         let whole_words = standard_spelling_replacements(&pairs, &core);
         assert_eq!(committed, affix_file(try_chars, AFFIX_NOTE, &whole_words));
-        assert!(committed.contains("\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\n"));
-        assert!(committed.contains("\nREP ^ತಹಶಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\n"));
+        assert!(committed.contains("\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಸೀಲ್ದಾರ್\n"));
+        assert!(committed.contains("\nREP ^ತಹಶಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\nREP ^ತಹಶಿಲ್ದಾರ್$ ತಹಸೀಲ್ದಾರ್\n"));
     }
 
     #[test]

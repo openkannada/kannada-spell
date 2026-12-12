@@ -217,7 +217,7 @@ pub struct Built {
 /// takes no suffix, so that neither is flagged even without the add-on word lists.
 pub fn add_spellings(lexicon: &mut Lexicon, pairs: &[(String, String)]) {
     for word in pairs.iter().flat_map(|(a, b)| [a, b]) {
-        if !lexicon.entries().iter().any(|e| &e.stem == word) {
+        if !lexicon.contains_stem(word) {
             lexicon.insert(Entry {
                 pos: "n".to_string(),
                 ..Entry::new(word, Class::Fixed)
