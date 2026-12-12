@@ -6,6 +6,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- `data/spelling-variants.tsv` now names the standard spelling of each pair. Both spellings are core words, and misspellings of either, such as ತಹಸಿಲ್ದಾರ್ and ತಹಶಿಲ್ದಾರ್, get the standard ತಹಶೀಲ್ದಾರ್ as the first suggestion through whole-word `REP` rules.
 - `dict/kn_IN-government`, an add-on of office titles, scheme names, loanwords and other words of Karnataka government writing, induced from 774 government publications (CC BY 4.0). Both packages carry it. `kspell corpus --documents` reads a folder of documents, and `kspell induce` gained `--documents`, `--reference` and `--dropped-signs` to keep font conversion damage and misspellings out.
 - `CITATION.cff` and `SECURITY.md`.
 - LibreOffice extension and Firefox add-on, built by `scripts/package.sh` and checked by `scripts/package-check.sh`.

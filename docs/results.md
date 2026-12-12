@@ -57,12 +57,12 @@ Measured with `kspell eval --train data/build/gov-train.tsv --test data/build/go
 
 | Measure | `kn_IN` with `kn_IN-wikipedia` | With `kn_IN-government` too |
 | --- | --- | --- |
-| Held-out tokens accepted | 75.2% | 75.9% |
+| Held-out tokens accepted | 75.3% | 75.9% |
 | Held-out word types accepted | 38.7% | 39.6% |
-| Held-out word types seen 5 or more times, accepted | 62.3% | 64.4% |
-| Tokens accepted in the 65 held-out documents with a clean conversion | 88.7% | 90.8% |
+| Held-out word types seen 5 or more times, accepted | 62.4% | 64.4% |
+| Tokens accepted in the 65 held-out documents with a clean conversion | 88.8% | 90.8% |
 
-A document counts as cleanly converted when `kn_IN` with `kn_IN-wikipedia` accepts 80% or more of its words. 1 long document converted from a legacy font holds 65% of the held-out tokens and has much damage, which is why the overall figures are low; it goes from 71.2% to 71.4%. The add-on holds 28 stems and 241 whole words.
+A document counts as cleanly converted when `kn_IN` with `kn_IN-wikipedia` accepts 80% or more of its words. 1 long document converted from a legacy font holds 65% of the held-out tokens and has much damage, which is why the overall figures are low; it goes from 71.2% to 71.4%. The add-on holds 28 stems and 239 whole words; ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್ are in `kn_IN` itself.
 
 Most words still rejected in government text are not Kannada words at all:
 

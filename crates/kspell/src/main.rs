@@ -87,6 +87,10 @@ enum Command {
         train: PathBuf,
         #[arg(long, default_value = "data/build/lexicon-alar.tsv")]
         out: PathBuf,
+        /// Standard spellings and their variants, as in data/spelling-variants.tsv: both
+        /// spellings of each pair are added to the lexicon.
+        #[arg(long)]
+        variants: Option<PathBuf>,
     },
     /// Adds stems induced from the training counts to a lexicon.
     Induce {
@@ -131,6 +135,11 @@ enum Command {
         /// with the base dictionary's .aff, and no .aff.
         #[arg(long)]
         base: Option<PathBuf>,
+        /// Standard spellings and their variants, as in data/spelling-variants.tsv: the .aff
+        /// gets a whole-word REP rule from every near-miss of either spelling to the standard
+        /// one, so that suggestions put it first.
+        #[arg(long, conflicts_with = "base")]
+        variants: Option<PathBuf>,
     },
     /// Prints every analysis of each word (arguments, or 1 per line on stdin).
     Analyze {
@@ -247,7 +256,8 @@ fn main() -> Result<()> {
             closed,
             train,
             out,
-        } => lexicon(&alar, &closed, &train, &out),
+            variants,
+        } => lexicon(&alar, &closed, &train, &out, variants.as_deref()),
         Command::Induce {
             lexicon,
             train,
@@ -275,7 +285,8 @@ fn main() -> Result<()> {
             train,
             out,
             base,
-        } => hunspell(&lexicon, &train, &out, base.as_deref()),
+            variants,
+        } => hunspell(&lexicon, &train, &out, base.as_deref(), variants.as_deref()),
         Command::Analyze {
             dictionary,
             guess,
@@ -420,9 +431,19 @@ fn corpus(
     Ok(())
 }
 
-fn lexicon(alar: &Path, closed: &Path, train: &Path, out: &Path) -> Result<()> {
+fn lexicon(
+    alar: &Path,
+    closed: &Path,
+    train: &Path,
+    out: &Path,
+    variants: Option<&Path>,
+) -> Result<()> {
     let entries = alar::load(alar)?;
-    let built = build_lexicon::build(&entries, load_lexicon(closed)?, &Counts::load(train)?);
+    let mut built = build_lexicon::build(&entries, load_lexicon(closed)?, &Counts::load(train)?);
+    if let Some(path) = variants {
+        let pairs = induce::parse_standard_spellings(&fs::read_to_string(path)?);
+        build_lexicon::add_spellings(&mut built.lexicon, &pairs);
+    }
     let header = lexicon_header(&[]);
     let header: Vec<&str> = header.iter().map(String::as_str).collect();
     fs::write(out, built.lexicon.to_tsv(&header))?;
@@ -490,7 +511,13 @@ fn induce(
     Ok(())
 }
 
-fn hunspell(lexicon_path: &Path, train: &Path, out: &Path, base: Option<&Path>) -> Result<()> {
+fn hunspell(
+    lexicon_path: &Path,
+    train: &Path,
+    out: &Path,
+    base: Option<&Path>,
+    variants: Option<&Path>,
+) -> Result<()> {
     let lexicon = load_lexicon(lexicon_path)?;
     if let Some(base) = base {
         let added = added_to(&lexicon, &load_lexicon(base)?);
@@ -508,13 +535,36 @@ fn hunspell(lexicon_path: &Path, train: &Path, out: &Path, base: Option<&Path>) 
     let mut by_count: Vec<(char, u64)> = letters.into_iter().collect();
     by_count.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
     let try_chars: String = by_count.iter().map(|(c, _)| *c).collect();
+    let whole_words = match variants {
+        Some(path) => standard_spelling_replacements(
+            &induce::parse_standard_spellings(&fs::read_to_string(path)?),
+            &Analyzer::new(load_lexicon(lexicon_path)?),
+        ),
+        None => Vec::new(),
+    };
     fs::write(
         out.with_extension("aff"),
-        affix_file(&try_chars, AFFIX_NOTE),
+        affix_file(&try_chars, AFFIX_NOTE, &whole_words),
     )?;
     fs::write(out.with_extension("dic"), dictionary_file(&lexicon))?;
     println!("wrote {}.aff and {}.dic", out.display(), out.display());
     Ok(())
+}
+
+/// Each near-miss of a standard spelling or its variant, paired with the standard spelling
+/// and then the variant, so that suggestions offer both in that order.
+fn standard_spelling_replacements(
+    pairs: &[(String, String)],
+    analyzer: &Analyzer,
+) -> Vec<(String, String)> {
+    pairs
+        .iter()
+        .flat_map(|(standard, variant)| {
+            induce::near_misses(standard, variant, &|w| analyzer.accepts(w))
+                .into_iter()
+                .flat_map(move |m| [(m.clone(), standard.clone()), (m, variant.clone())])
+        })
+        .collect()
 }
 
 fn suggestions(dictionary: &Path, misspellings: &Path, limit: usize) -> Result<()> {
@@ -828,7 +878,14 @@ mod tests {
             .lines()
             .find_map(|l| l.strip_prefix("TRY "))
             .expect("a TRY line");
-        assert_eq!(committed, affix_file(try_chars, AFFIX_NOTE));
+        let core =
+            Analyzer::new(parse_dictionary(include_str!("../../../dict/kn_IN.dic")).unwrap());
+        let pairs =
+            induce::parse_standard_spellings(include_str!("../../../data/spelling-variants.tsv"));
+        let whole_words = standard_spelling_replacements(&pairs, &core);
+        assert_eq!(committed, affix_file(try_chars, AFFIX_NOTE, &whole_words));
+        assert!(committed.contains("\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಸೀಲ್ದಾರ್\n"));
+        assert!(committed.contains("\nREP ^ತಹಶಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\nREP ^ತಹಶಿಲ್ದಾರ್$ ತಹಸೀಲ್ದಾರ್\n"));
     }
 
     #[test]
@@ -867,6 +924,22 @@ mod tests {
         fs::remove_dir_all(&dir).unwrap();
         assert!(analyzer.accepts("ಮರ") && analyzer.accepts("ಕಮಲ"));
         assert!(alone.accepts("ಮರ") && !alone.accepts("ಕಮಲ"));
+    }
+
+    #[test]
+    fn both_spellings_of_each_pair_are_core_words() {
+        let pairs =
+            induce::parse_standard_spellings(include_str!("../../../data/spelling-variants.tsv"));
+        let core = parse_dictionary(include_str!("../../../dict/kn_IN.dic")).unwrap();
+        let government =
+            parse_dictionary(include_str!("../../../dict/kn_IN-government.dic")).unwrap();
+        for word in pairs.iter().flat_map(|(a, b)| [a, b]) {
+            assert!(core.entries().iter().any(|e| &e.stem == word), "{word}");
+            assert!(
+                !government.entries().iter().any(|e| &e.stem == word),
+                "{word}"
+            );
+        }
     }
 
     #[test]
