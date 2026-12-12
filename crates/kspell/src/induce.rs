@@ -9,7 +9,9 @@
 //! supported first, and each word supports only 1 stem. Frequent words that
 //! are still unexplained are added whole. A word 1 confusion away from a much
 //! more frequent accepted word is treated as a misspelling and left out: ಹಾಗು
-//! for ಹಾಗೂ.
+//! for ಹಾಗೂ. So is a word that is not clean Kannada script, and, when the
+//! corpus is a set of documents, a word seen in fewer than [`MIN_DOCUMENTS`] of
+//! them, which keeps out the damage of 1 badly converted document.
 
 use std::collections::HashMap;
 
@@ -17,10 +19,12 @@ use kannada_morph::Analyzer;
 use kannada_morph::class::Class;
 use kannada_morph::lexicon::Entry;
 use kannada_morph::noun::Declension;
-use kannada_morph::script::akshara_count;
+use kannada_morph::script::{VIRAMA, akshara_count, is_consonant, is_vowel_sign, normalize};
 
 use crate::counts::Counts;
 use crate::misspell::confusions;
+
+const NUKTA: char = '\u{0CBC}';
 
 /// Words seen fewer times than this are not used as evidence.
 pub const MIN_COUNT: u64 = 3;
@@ -30,6 +34,113 @@ pub const MIN_FORMS: usize = 3;
 pub const MIN_WHOLE_WORD: u64 = 20;
 /// A word is a likely misspelling when a confusable accepted word is this many times more frequent.
 pub const MISSPELLING_RATIO: u64 = 3;
+/// A word must occur in this many training documents, when document counts are given.
+pub const MIN_DOCUMENTS: u64 = 3;
+
+/// The training text a lexicon is induced from.
+pub struct Evidence<'a> {
+    /// Word counts of the training text.
+    pub train: &'a Counts,
+    /// For each word, the number of training documents it occurs in, if known.
+    pub documents: Option<&'a Counts>,
+    /// Counts of another corpus. A word is also judged a likely misspelling when a
+    /// confusable word is far more frequent there: an accepted word, or a well-formed word
+    /// the training text also uses, so that an error common in the training text, such as
+    /// ನಿಗಧಿ for ನಿಗದಿ in government documents, is caught even when the lexicon lacks ನಿಗದಿ.
+    pub reference: Option<&'a Counts>,
+    /// Pairs of spellings that are both standard: a word is never judged a likely
+    /// misspelling because of its variant, so ತಹಶೀಲ್ದಾರ್ stays beside ತಹಸೀಲ್ದಾರ್.
+    pub variants: Option<&'a Variants>,
+    /// Also judge a word a likely misspelling when putting back a sign writers drop, or
+    /// that conversion from a legacy font lost, makes a far more frequent word, or, with
+    /// document counts, when putting back a virama makes a clean word in at least as many
+    /// documents: conversion damage such as ಪ್ರೊಕ್ಯೂರಮೆಂಟ can outnumber its repair inside the
+    /// documents both occur in. Only a virama, since ಅಧಿಕಾರಿಗಳ is in fewer documents than
+    /// ಅಧಿಕಾರಿಗಳು and is still a word. Wikipedia's
+    /// induction leaves this off: there it would drop oblique forms such as ಊರ and ಕಣ್ಣ.
+    pub dropped_signs: bool,
+}
+
+impl Evidence<'_> {
+    /// Training counts alone, as for Wikipedia.
+    pub fn of(train: &Counts) -> Evidence<'_> {
+        Evidence {
+            train,
+            documents: None,
+            reference: None,
+            variants: None,
+            dropped_signs: false,
+        }
+    }
+
+    /// True when `word` is 1 confusion (or, with `dropped_signs`, 1 dropped sign) away from
+    /// an accepted word that is far more frequent in the training counts, or from an
+    /// accepted word or a clean word of the training text far more frequent in the reference
+    /// counts, or 1 dropped virama away from a clean word in at least as many training
+    /// documents. Counts are compared within 1 corpus only, since corpora differ in size.
+    fn looks_misspelled(&self, word: &str, analyzer: &Analyzer) -> bool {
+        let listed = |other: &String| {
+            self.variants
+                .is_some_and(|variants| variants.contains(&(word.to_string(), other.clone())))
+        };
+        let mut others = confusions(word);
+        if self.dropped_signs {
+            others.extend(with_a_dropped_sign(word, DROPPED_SIGNS));
+        }
+        others.retain(|other| !listed(other));
+        let more_frequent = |counts: &Counts, real: &dyn Fn(&str) -> bool| {
+            let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
+            others
+                .iter()
+                .any(|other| counts.get(other) >= threshold && real(other))
+        };
+        more_frequent(self.train, &|w| analyzer.accepts(w))
+            || self.reference.is_some_and(|reference| {
+                more_frequent(reference, &|w| {
+                    analyzer.accepts(w) || (is_clean(w) && self.train.get(w) > 0)
+                })
+            })
+            || (self.dropped_signs
+                && self.documents.is_some_and(|docs| {
+                    with_a_dropped_sign(word, &[VIRAMA]).iter().any(|other| {
+                        !listed(other)
+                            && is_clean(other)
+                            && docs.get(other) >= docs.get(word).max(MIN_DOCUMENTS)
+                    })
+                }))
+    }
+
+    fn in_enough_documents(&self, word: &str) -> bool {
+        self.documents
+            .is_none_or(|docs| docs.get(word) >= MIN_DOCUMENTS)
+    }
+}
+
+/// Pairs of spellings that are both standard, each pair in both orders.
+pub type Variants = std::collections::HashSet<(String, String)>;
+
+/// Reads `spelling<TAB>variant<TAB>reason` lines; `#` starts a comment line.
+pub fn parse_variants(text: &str) -> Variants {
+    let mut variants = Variants::new();
+    for line in text.lines().filter(|l| !l.starts_with('#')) {
+        let mut columns = line.split('\t');
+        if let (Some(a), Some(b)) = (columns.next(), columns.next()) {
+            let (a, b) = (normalize(a.trim()), normalize(b.trim()));
+            variants.insert((a.clone(), b.clone()));
+            variants.insert((b, a));
+        }
+    }
+    variants
+}
+
+/// True when `word` is Kannada script with every akshara well formed: no stray sign, no
+/// Latin letter, digit or replacement character, and no Old Kannada letter, which in
+/// modern text means a conversion error.
+pub fn is_clean(word: &str) -> bool {
+    !word.is_empty()
+        && !kannadi::has_old_kannada(word)
+        && kannadi::aksharas(word).all(|a| a.is_syllable() && a.is_well_formed())
+}
 
 const INDUCIBLE: &[Class] = &[
     Class::Noun(Declension::Tree),
@@ -48,12 +159,28 @@ pub struct Induced {
     pub likely_misspellings: usize,
 }
 
-/// True when `word` is 1 confusion away from an accepted word that is far more frequent.
-fn looks_misspelled(word: &str, analyzer: &Analyzer, counts: &Counts) -> bool {
-    let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
-    confusions(word)
-        .iter()
-        .any(|other| counts.get(other) >= threshold && analyzer.accepts(other))
+/// Signs that writers leave out of a word: ಸಲ್ಲಿಸುವದು for ಸಲ್ಲಿಸುವುದು, ಮಾಹತಿ for ಮಾಹಿತಿ,
+/// ವಿರುದಧ for ವಿರುದ್ಧ.
+const DROPPED_SIGNS: &[char] = &['ು', 'ಿ', VIRAMA];
+
+/// Every spelling of `word` with 1 of `signs` put back after a bare consonant.
+fn with_a_dropped_sign(word: &str, signs: &[char]) -> Vec<String> {
+    let chars: Vec<char> = word.chars().collect();
+    let bare = |i: usize| {
+        is_consonant(chars[i])
+            && chars
+                .get(i + 1)
+                .is_none_or(|&c| !is_vowel_sign(c) && c != VIRAMA && c != NUKTA)
+    };
+    let mut out = Vec::new();
+    for i in (0..chars.len()).filter(|&i| bare(i)) {
+        for &sign in signs {
+            let mut edited = chars.clone();
+            edited.insert(i + 1, sign);
+            out.push(edited.into_iter().collect());
+        }
+    }
+    out
 }
 
 /// A consonant-final loan stem must itself occur in the corpus, and must not be a known
@@ -69,14 +196,17 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
 }
 
-pub fn induce(analyzer: &Analyzer, train: &Counts) -> Induced {
+pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
+    let train = evidence.train;
     let mut likely_misspellings = 0;
     let unknown: Vec<(&str, u64)> = train
         .sorted()
         .into_iter()
-        .filter(|&(w, n)| n >= MIN_COUNT && !analyzer.accepts(w))
+        .filter(|&(w, n)| {
+            n >= MIN_COUNT && is_clean(w) && evidence.in_enough_documents(w) && !analyzer.accepts(w)
+        })
         .filter(|&(w, _)| {
-            let misspelled = looks_misspelled(w, analyzer, train);
+            let misspelled = evidence.looks_misspelled(w, analyzer);
             likely_misspellings += usize::from(misspelled);
             !misspelled
         })
@@ -123,7 +253,7 @@ pub fn induce(analyzer: &Analyzer, train: &Counts) -> Induced {
         {
             continue;
         }
-        if looks_misspelled(&stem, analyzer, train) {
+        if evidence.looks_misspelled(&stem, analyzer) {
             induced.likely_misspellings += 1;
             continue;
         }
@@ -175,7 +305,7 @@ mod tests {
             ("ಬ್ಯಾಂಕ್ನ", 9),
             ("ಬ್ಯಾಂಕ್ನಲ್ಲಿ", 9),
         ]);
-        let stems: Vec<String> = induce(&analyzer, &train)
+        let stems: Vec<String> = induce(&analyzer, &Evidence::of(&train))
             .stems
             .into_iter()
             .map(|e| e.stem)
@@ -192,7 +322,7 @@ mod tests {
     fn does_not_induce_a_stem_that_is_already_a_word() {
         let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new("ಮಾಡು", Class::Verb)]));
         let train = counts(&[("ಮಾಡಬಹುದನ್ನು", 9), ("ಮಾಡಬಹುದಿಗೆ", 9), ("ಮಾಡಬಹುದಿನ", 9)]);
-        let induced = induce(&analyzer, &train);
+        let induced = induce(&analyzer, &Evidence::of(&train));
         assert!(
             induced.stems.iter().all(|e| e.stem != "ಮಾಡಬಹುದು"),
             "{:?}",
@@ -212,7 +342,7 @@ mod tests {
             ("ಯುನೈಟೆಡ್", 25),
             ("ಅಪರೂಪ", 3),
         ]);
-        let induced = induce(&analyzer, &train);
+        let induced = induce(&analyzer, &Evidence::of(&train));
         let stems: Vec<(&str, Class)> = induced
             .stems
             .iter()
@@ -226,5 +356,204 @@ mod tests {
             .collect();
         assert_eq!(whole, ["ಯುನೈಟೆಡ್"]);
         assert_eq!(induced.likely_misspellings, 1);
+    }
+
+    fn whole_words(evidence: &Evidence, lexicon: &[(&str, Class)]) -> Vec<String> {
+        let analyzer = Analyzer::new(Lexicon::from_entries(
+            lexicon.iter().map(|&(w, c)| Entry::new(w, c)),
+        ));
+        induce(&analyzer, evidence)
+            .whole_words
+            .into_iter()
+            .map(|e| e.stem)
+            .collect()
+    }
+
+    #[test]
+    fn leaves_out_words_that_are_not_clean_script() {
+        assert!(is_clean("ಬ್ಯಾಂಕ್") && is_clean("ಆ್ಯಸಿಡ್") && is_clean("ದುಃಖ"));
+        for bad in [
+            "ಕಾರ್\u{0CCD}\u{0CCD}ಡ",
+            "ತಮಿೞ್ನಾಡು",
+            "ಗೆಜೆ\u{0CBC}ಟಿಯರ್",
+            "ಮರA",
+            "ಮ\u{FFFD}ರ",
+            "\u{0CA9}ರ",
+            "ಕಾೀಡು",
+            "",
+        ] {
+            assert!(!is_clean(bad), "{bad}");
+        }
+        let train = counts(&[("ಕಾರ್\u{0CCD}\u{0CCD}ಡ", 50), ("ತಮಿೞ್ನಾಡು", 50), ("ಯುನೈಟೆಡ್", 25)]);
+        assert_eq!(whole_words(&Evidence::of(&train), &[]), ["ಯುನೈಟೆಡ್"]);
+    }
+
+    #[test]
+    fn with_document_counts_a_word_needs_3_documents() {
+        let train = counts(&[("ತಾಮಣಿ", 300), ("ಮಂಜೂರಾತಿ", 30)]);
+        let documents = counts(&[("ತಾಮಣಿ", 2), ("ಮಂಜೂರಾತಿ", 3)]);
+        let evidence = Evidence {
+            documents: Some(&documents),
+            ..Evidence::of(&train)
+        };
+        assert_eq!(whole_words(&evidence, &[]), ["ಮಂಜೂರಾತಿ"]);
+    }
+
+    #[test]
+    fn judges_misspellings_by_each_corpus_on_its_own() {
+        let lexicon = [("ಪೌಷ್ಟಿಕ", Class::Fixed)];
+        let train = counts(&[("ಪೌಷ್ಠಿಕ", 160), ("ಪೌಷ್ಟಿಕ", 30)]);
+        let wikipedia = counts(&[("ಪೌಷ್ಠಿಕ", 20), ("ಪೌಷ್ಟಿಕ", 200)]);
+        assert_eq!(whole_words(&Evidence::of(&train), &lexicon), ["ಪೌಷ್ಠಿಕ"]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            ..Evidence::of(&train)
+        };
+        assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
+    fn can_put_back_a_dropped_sign_to_find_a_misspelling() {
+        let lexicon = [
+            ("ಸಲ್ಲಿಸುವುದು", Class::Fixed),
+            ("ಮಾಹಿತಿ", Class::Fixed),
+            ("ವಿರುದ್ಧ", Class::Fixed),
+        ];
+        let train = counts(&[
+            ("ಸಲ್ಲಿಸುವುದು", 400),
+            ("ಸಲ್ಲಿಸುವದು", 60),
+            ("ಮಾಹಿತಿ", 900),
+            ("ಮಾಹತಿ", 60),
+            ("ವಿರುದ್ಧ", 300),
+            ("ವಿರುದಧ", 30),
+        ]);
+        assert_eq!(
+            whole_words(&Evidence::of(&train), &lexicon),
+            ["ಮಾಹತಿ", "ಸಲ್ಲಿಸುವದು", "ವಿರುದಧ"]
+        );
+        let evidence = Evidence {
+            dropped_signs: true,
+            ..Evidence::of(&train)
+        };
+        assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
+    fn the_reference_spelling_need_not_be_in_the_lexicon() {
+        let train = counts(&[
+            ("ನಿಗಧಿ", 30),
+            ("ನಿಗದಿ", 100),
+            ("ರುಚಿಕರ", 30),
+            ("ೃಚಿಕರ", 1),
+            ("ತಹಶೀಲ್ದಾರ್", 30),
+        ]);
+        let mut kept = whole_words(&Evidence::of(&train), &[]);
+        kept.sort();
+        assert_eq!(kept, ["ತಹಶೀಲ್ದಾರ್", "ನಿಗದಿ", "ನಿಗಧಿ", "ರುಚಿಕರ"]);
+        let wikipedia = counts(&[("ನಿಗದಿ", 9), ("ೃಚಿಕರ", 300), ("ತಹಸೀಲ್ದಾರ್", 300)]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            ..Evidence::of(&train)
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ತಹಶೀಲ್ದಾರ್", "ನಿಗದಿ", "ರುಚಿಕರ"]);
+    }
+
+    #[test]
+    fn an_accepted_reference_spelling_need_not_occur_in_the_training_text() {
+        let lexicon = [("ಮಾಹಿ", Class::Fixed)];
+        let train = counts(&[("ಮಾಹ", 30)]);
+        assert_eq!(whole_words(&Evidence::of(&train), &lexicon), ["ಮಾಹ"]);
+        let wikipedia = counts(&[("ಮಾಹಿ", 200)]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            dropped_signs: true,
+            ..Evidence::of(&train)
+        };
+        assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
+    fn a_repair_in_as_many_documents_marks_conversion_damage() {
+        let train = counts(&[
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ", 34),
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", 20),
+            ("ಬೆಂಚ", 30),
+            ("ಅಧಿಕಾರಿಗಳ", 30),
+        ]);
+        let documents = counts(&[
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ", 3),
+            ("ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", 3),
+            ("ಬೆಂಚ", 5),
+            ("ಬೆಂಚ್", 4),
+            ("ಅಧಿಕಾರಿಗಳ", 5),
+            ("ಅಧಿಕಾರಿಗಳು", 9),
+        ]);
+        let evidence = Evidence {
+            documents: Some(&documents),
+            ..Evidence::of(&train)
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ಅಧಿಕಾರಿಗಳ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", "ಬೆಂಚ"]);
+        let evidence = Evidence {
+            dropped_signs: true,
+            ..evidence
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ಅಧಿಕಾರಿಗಳ", "ಪ್ರೊಕ್ಯೂರಮೆಂಟ್", "ಬೆಂಚ"]);
+        let analyzer = Analyzer::new(Lexicon::from_entries(std::iter::empty()));
+        let rare = counts(&[("ಬಸ್", 1)]);
+        let evidence = Evidence {
+            documents: Some(&rare),
+            ..evidence
+        };
+        assert!(!evidence.looks_misspelled("ಬಸ", &analyzer));
+    }
+
+    #[test]
+    fn puts_no_sign_between_a_consonant_and_its_nukta() {
+        let spellings = with_a_dropped_sign("ಫ\u{0CBC}ಮ", DROPPED_SIGNS);
+        assert!(spellings.contains(&"ಫ\u{0CBC}ಮು".to_string()));
+        assert!(spellings.iter().all(|s| s.starts_with("ಫ\u{0CBC}")));
+    }
+
+    #[test]
+    fn keeps_both_spellings_of_a_listed_variant() {
+        let train = counts(&[("ತಹಶೀಲ್ದಾರ್", 160), ("ತಹಸೀಲ್ದಾರ್", 68)]);
+        let wikipedia = counts(&[("ತಹಶೀಲ್ದಾರ್", 6), ("ತಹಸೀಲ್ದಾರ್", 18)]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            ..Evidence::of(&train)
+        };
+        assert_eq!(whole_words(&evidence, &[]), ["ತಹಸೀಲ್ದಾರ್"]);
+        let variants = parse_variants("# comment\nತಹಶೀಲ್ದಾರ್\tತಹಸೀಲ್ದಾರ್\n");
+        let evidence = Evidence {
+            variants: Some(&variants),
+            ..evidence
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ತಹಶೀಲ್ದಾರ್", "ತಹಸೀಲ್ದಾರ್"]);
+    }
+
+    #[test]
+    fn the_committed_variants_are_clean_pairs() {
+        let text = include_str!("../../../data/spelling-variants.tsv");
+        let lines: Vec<&str> = text.lines().filter(|l| !l.starts_with('#')).collect();
+        assert!(
+            lines
+                .iter()
+                .all(|l| l.split('\t').nth(2).is_some_and(|r| !r.is_empty()))
+        );
+        let pairs = lines.len();
+        assert_eq!(parse_variants(text).len(), 2 * pairs);
+        assert!(
+            parse_variants(text)
+                .iter()
+                .all(|(a, b)| is_clean(a) && is_clean(b))
+        );
     }
 }
