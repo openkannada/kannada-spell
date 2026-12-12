@@ -261,10 +261,12 @@ fn main() -> Result<()> {
         } => induce(
             &lexicon,
             &train,
-            documents.as_deref(),
-            reference.as_deref(),
-            dropped_signs,
-            variants.as_deref(),
+            EvidenceFiles {
+                documents: documents.as_deref(),
+                reference: reference.as_deref(),
+                variants: variants.as_deref(),
+                dropped_signs,
+            },
             (&source, &add_on),
             &out,
         ),
@@ -436,21 +438,26 @@ fn lexicon(alar: &Path, closed: &Path, train: &Path, out: &Path) -> Result<()> {
     Ok(())
 }
 
+/// The optional inputs of `kspell induce` beyond the training counts.
+struct EvidenceFiles<'a> {
+    documents: Option<&'a Path>,
+    reference: Option<&'a Path>,
+    variants: Option<&'a Path>,
+    dropped_signs: bool,
+}
+
 fn induce(
     lexicon_path: &Path,
     train: &Path,
-    documents: Option<&Path>,
-    reference: Option<&Path>,
-    dropped_signs: bool,
-    variants: Option<&Path>,
+    files: EvidenceFiles,
     (source, add_on): (&str, &str),
     out: &Path,
 ) -> Result<()> {
     let analyzer = Analyzer::new(load_lexicon(lexicon_path)?);
     let train = Counts::load(train)?;
-    let documents = documents.map(Counts::load).transpose()?;
-    let reference = reference.map(Counts::load).transpose()?;
-    let variants = variants
+    let documents = files.documents.map(Counts::load).transpose()?;
+    let reference = files.reference.map(Counts::load).transpose()?;
+    let variants = (files.variants)
         .map(|p| fs::read_to_string(p).with_context(|| format!("reading {}", p.display())))
         .transpose()?
         .map(|text| induce::parse_variants(&text));
@@ -458,7 +465,7 @@ fn induce(
         documents: documents.as_ref(),
         reference: reference.as_ref(),
         variants: variants.as_ref(),
-        dropped_signs,
+        dropped_signs: files.dropped_signs,
         ..induce::Evidence::of(&train)
     };
     let induced = induce::induce(&analyzer, &evidence);

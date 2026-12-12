@@ -29,7 +29,7 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 
 The analyzer, on the 196-word gold test set (`data/gold/analyses-test.tsv`) with the packaged dictionary: readings precision 67.5%, recall 72.6%, stem correct 90.3%. The gold analyses were machine-annotated from [docs/tags.md](docs/tags.md) alone, without access to the analyzer or the dictionaries, and a Kannada reader has not checked them yet.
 
-On Karnataka government writing (orders, notices, reports and assembly papers converted from legacy fonts), the `kn_IN-government` add-on raises held-out token coverage from 75.2% to 75.9%, and from 88.7% to 90.7% on the documents whose conversion is clean. It changes none of the figures above: the Wikipedia misspellings it accepts are the same ones as before.
+On Karnataka government writing (orders, notices, reports and assembly papers converted from legacy fonts), the `kn_IN-government` add-on raises held-out token coverage from 75.2% to 75.9%, and from 88.7% to 90.8% on the documents whose conversion is clean. It changes none of the figures above: the Wikipedia misspellings it accepts are the same ones as before.
 
 Some coverage fixes were chosen after reading held-out words the dictionary rejected, so the coverage figures may be slightly optimistic. [docs/results.md](docs/results.md) has the full tables, the development gold set, the phonetic key measures and the method; [docs/building.md](docs/building.md) has the commands that reproduce them.
 

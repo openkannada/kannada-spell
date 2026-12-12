@@ -44,9 +44,9 @@ pub struct Evidence<'a> {
     /// For each word, the number of training documents it occurs in, if known.
     pub documents: Option<&'a Counts>,
     /// Counts of another corpus. A word is also judged a likely misspelling when a
-    /// confusable well-formed word that the training text also uses is far more frequent
-    /// there, even 1 the lexicon lacks, so that an error common in the training text, such
-    /// as ನಿಗಧಿ for ನಿಗದಿ in government documents, is still caught.
+    /// confusable word is far more frequent there: an accepted word, or a well-formed word
+    /// the training text also uses, so that an error common in the training text, such as
+    /// ನಿಗಧಿ for ನಿಗದಿ in government documents, is caught even when the lexicon lacks ನಿಗದಿ.
     pub reference: Option<&'a Counts>,
     /// Pairs of spellings that are both standard: a word is never judged a likely
     /// misspelling because of its variant, so ತಹಶೀಲ್ದಾರ್ stays beside ತಹಸೀಲ್ದಾರ್.
@@ -70,9 +70,9 @@ impl Evidence<'_> {
     }
 
     /// True when `word` is 1 confusion (or, with `dropped_signs`, 1 dropped sign) away from
-    /// an accepted word that is far more frequent in the training counts, or from a clean
-    /// word of the training text far more frequent in the reference counts. Counts are compared within 1 corpus
-    /// only, since corpora differ in size.
+    /// an accepted word that is far more frequent in the training counts, or from an
+    /// accepted word or a clean word of the training text far more frequent in the reference
+    /// counts. Counts are compared within 1 corpus only, since corpora differ in size.
     fn looks_misspelled(&self, word: &str, analyzer: &Analyzer) -> bool {
         let mut others = confusions(word);
         if self.dropped_signs {
@@ -88,10 +88,10 @@ impl Evidence<'_> {
                 .any(|other| counts.get(other) >= threshold && real(other))
         };
         more_frequent(self.train, &|w| analyzer.accepts(w))
-            || self
-                .reference
-                .is_some_and(|reference| {
-                more_frequent(reference, &|w| is_clean(w) && self.train.get(w) > 0)
+            || self.reference.is_some_and(|reference| {
+                more_frequent(reference, &|w| {
+                    analyzer.accepts(w) || (is_clean(w) && self.train.get(w) > 0)
+                })
             })
     }
 
@@ -104,11 +104,12 @@ impl Evidence<'_> {
 /// Pairs of spellings that are both standard, each pair in both orders.
 pub type Variants = std::collections::HashSet<(String, String)>;
 
-/// Reads `spelling<TAB>variant` lines; `#` starts a comment line.
+/// Reads `spelling<TAB>variant<TAB>reason` lines; `#` starts a comment line.
 pub fn parse_variants(text: &str) -> Variants {
     let mut variants = Variants::new();
     for line in text.lines().filter(|l| !l.starts_with('#')) {
-        if let Some((a, b)) = line.split_once('\t') {
+        let mut columns = line.split('\t');
+        if let (Some(a), Some(b)) = (columns.next(), columns.next()) {
             let (a, b) = (normalize(a.trim()), normalize(b.trim()));
             variants.insert((a.clone(), b.clone()));
             variants.insert((b, a));
@@ -445,6 +446,20 @@ mod tests {
     }
 
     #[test]
+    fn an_accepted_reference_spelling_need_not_occur_in_the_training_text() {
+        let lexicon = [("ಮಾಹಿ", Class::Fixed)];
+        let train = counts(&[("ಮಾಹ", 30)]);
+        assert_eq!(whole_words(&Evidence::of(&train), &lexicon), ["ಮಾಹ"]);
+        let wikipedia = counts(&[("ಮಾಹಿ", 200)]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            dropped_signs: true,
+            ..Evidence::of(&train)
+        };
+        assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
     fn puts_no_sign_between_a_consonant_and_its_nukta() {
         let spellings = with_a_dropped_sign("ಫ\u{0CBC}ಮ");
         assert!(spellings.contains(&"ಫ\u{0CBC}ಮು".to_string()));
@@ -473,8 +488,18 @@ mod tests {
     #[test]
     fn the_committed_variants_are_clean_pairs() {
         let text = include_str!("../../../data/spelling-variants.tsv");
-        let pairs = text.lines().filter(|l| !l.starts_with('#')).count();
+        let lines: Vec<&str> = text.lines().filter(|l| !l.starts_with('#')).collect();
+        assert!(
+            lines
+                .iter()
+                .all(|l| l.split('\t').nth(2).is_some_and(|r| !r.is_empty()))
+        );
+        let pairs = lines.len();
         assert_eq!(parse_variants(text).len(), 2 * pairs);
-        assert!(parse_variants(text).iter().all(|(a, b)| is_clean(a) && is_clean(b)));
+        assert!(
+            parse_variants(text)
+                .iter()
+                .all(|(a, b)| is_clean(a) && is_clean(b))
+        );
     }
 }
