@@ -62,17 +62,17 @@ enum Command {
     /// and test word counts, and counts the training documents each word occurs in.
     Corpus {
         /// Read every .txt file in this folder as 1 document, instead of a dump on stdin.
-        #[arg(long)]
+        #[arg(long, requires = "name")]
         documents: Option<PathBuf>,
         /// The name the output files start with: NAME-train.tsv, NAME-test.tsv and
-        /// NAME-train-docs.tsv.
-        #[arg(long, default_value = "wiki")]
-        name: String,
+        /// NAME-train-docs.tsv. Defaults to wiki for a dump.
+        #[arg(long)]
+        name: Option<String>,
         /// With --documents: learn only from training documents of which this dictionary
         /// accepts at least --min-accepted of the words, leaving out badly converted ones.
-        #[arg(long)]
+        #[arg(long, requires = "documents")]
         dictionary: Option<PathBuf>,
-        #[arg(long, default_value_t = 0.8)]
+        #[arg(long, default_value_t = 0.8, requires = "dictionary")]
         min_accepted: f64,
         #[arg(long, default_value = "data/build")]
         out: PathBuf,
@@ -234,7 +234,7 @@ fn main() -> Result<()> {
             out,
         } => corpus(
             documents.as_deref(),
-            &name,
+            name.as_deref().unwrap_or("wiki"),
             dictionary.as_deref().map(|d| (d, min_accepted)),
             &out,
         ),
@@ -366,8 +366,7 @@ fn corpus(
         .transpose()?;
     let readable = |tokens: &[kannada_morph::script::Token]| {
         readable_by.as_ref().is_none_or(|(analyzer, share)| {
-            let accepted = tokens.iter().filter(|t| analyzer.accepts(&t.word)).count();
-            accepted as f64 >= share * tokens.len() as f64
+            corpus::readable(tokens, |w| analyzer.accepts(w), *share)
         })
     };
     let (split, source, unit, license) = match documents {
@@ -849,5 +848,14 @@ mod tests {
         fs::remove_dir_all(&dir).unwrap();
         assert!(analyzer.accepts("ಮರ") && analyzer.accepts("ಕಮಲ"));
         assert!(alone.accepts("ಮರ") && !alone.accepts("ಕಮಲ"));
+    }
+
+    #[test]
+    fn document_counts_need_their_own_name() {
+        let parse = |args: &[&str]| Cli::try_parse_from(["kspell", "corpus"].iter().chain(args));
+        assert!(parse(&[]).is_ok());
+        assert!(parse(&["--documents", "texts"]).is_err());
+        assert!(parse(&["--documents", "texts", "--name", "gov"]).is_ok());
+        assert!(parse(&["--dictionary", "dict/kn_IN"]).is_err());
     }
 }

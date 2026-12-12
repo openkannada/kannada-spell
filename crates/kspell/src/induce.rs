@@ -44,8 +44,9 @@ pub struct Evidence<'a> {
     /// For each word, the number of training documents it occurs in, if known.
     pub documents: Option<&'a Counts>,
     /// Counts of another corpus. A word is also judged a likely misspelling when a
-    /// confusable word is far more frequent there, so that an error common in the
-    /// training text, such as ಪೌಷ್ಠಿಕ for ಪೌಷ್ಟಿಕ in government documents, is still caught.
+    /// confusable well-formed word is far more frequent there, even 1 the lexicon lacks, so
+    /// that an error common in the training text, such as ನಿಗಧಿ for ನಿಗದಿ in government
+    /// documents, is still caught.
     pub reference: Option<&'a Counts>,
     /// Also judge a word a likely misspelling when putting back a sign writers drop, or
     /// that conversion from a legacy font lost, makes a far more frequent word. Wikipedia's
@@ -65,22 +66,24 @@ impl Evidence<'_> {
     }
 
     /// True when `word` is 1 confusion (or, with `dropped_signs`, 1 dropped sign) away from
-    /// an accepted word that is far more frequent in the training counts or in the reference
-    /// counts. Counts are compared within 1 corpus only, since corpora differ in size.
+    /// an accepted word that is far more frequent in the training counts, or from a clean
+    /// word far more frequent in the reference counts. Counts are compared within 1 corpus
+    /// only, since corpora differ in size.
     fn looks_misspelled(&self, word: &str, analyzer: &Analyzer) -> bool {
         let mut others = confusions(word);
         if self.dropped_signs {
             others.extend(with_a_dropped_sign(word));
         }
-        [Some(self.train), self.reference]
-            .into_iter()
-            .flatten()
-            .any(|counts| {
-                let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
-                others
-                    .iter()
-                    .any(|other| counts.get(other) >= threshold && analyzer.accepts(other))
-            })
+        let more_frequent = |counts: &Counts, real: &dyn Fn(&str) -> bool| {
+            let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
+            others
+                .iter()
+                .any(|other| counts.get(other) >= threshold && real(other))
+        };
+        more_frequent(self.train, &|w| analyzer.accepts(w))
+            || self
+                .reference
+                .is_some_and(|reference| more_frequent(reference, &|w| is_clean(w)))
     }
 
     fn in_enough_documents(&self, word: &str) -> bool {
@@ -392,5 +395,28 @@ mod tests {
             ..Evidence::of(&train)
         };
         assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
+    fn the_reference_spelling_need_not_be_in_the_lexicon() {
+        let train = counts(&[("ನಿಗಧಿ", 30), ("ನಿಗದಿ", 100), ("ರುಚಿಕರ", 30)]);
+        let mut kept = whole_words(&Evidence::of(&train), &[]);
+        kept.sort();
+        assert_eq!(kept, ["ನಿಗದಿ", "ನಿಗಧಿ", "ರುಚಿಕರ"]);
+        let wikipedia = counts(&[("ನಿಗದಿ", 9), ("ೃಚಿಕರ", 300)]);
+        let evidence = Evidence {
+            reference: Some(&wikipedia),
+            ..Evidence::of(&train)
+        };
+        let mut kept = whole_words(&evidence, &[]);
+        kept.sort();
+        assert_eq!(kept, ["ನಿಗದಿ", "ರುಚಿಕರ"]);
+    }
+
+    #[test]
+    fn puts_no_sign_between_a_consonant_and_its_nukta() {
+        let spellings = with_a_dropped_sign("ಫ\u{0CBC}ಮ");
+        assert!(spellings.contains(&"ಫ\u{0CBC}ಮು".to_string()));
+        assert!(spellings.iter().all(|s| s.starts_with("ಫ\u{0CBC}")));
     }
 }

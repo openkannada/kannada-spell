@@ -80,7 +80,7 @@ for package in oxt xpi; do
   [ "$got" -ge "$combined" ] || fail "the .$package covers less than kn_IN with both add-ons"
 done
 
-scripts/hunspell-smoke.sh "$work/xpi/dictionaries/kn-IN" || status=1
-scripts/hunspell-smoke.sh "$work/oxt/kn_IN,$work/oxt/kn_IN-wikipedia,$work/oxt/kn_IN-government" || status=1
+scripts/hunspell-smoke.sh "$work/xpi/dictionaries/kn-IN" government || status=1
+scripts/hunspell-smoke.sh "$work/oxt/kn_IN,$work/oxt/kn_IN-wikipedia,$work/oxt/kn_IN-government" government || status=1
 [ "$status" -eq 0 ] && echo "package check passed for $version"
 exit "$status"

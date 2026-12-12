@@ -11,7 +11,7 @@
    - A training document is left out when `kn_IN` with `kn_IN-wikipedia` accepts less than 80% of its words.
    - A word counts only when it stands between spaces or punctuation, is clean Kannada script (every akshara well formed, per [kannadi](https://github.com/openkannada/kannadi)), and occurs in 3 or more training documents.
    - A word that joins its neighbor into a known word, directly or with an anusvara (ವೆ ಕಟಪ್ಪ for ವೆಂಕಟಪ್ಪ), is a piece of a split word and does not count.
-   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts or in the Wikipedia counts, or when putting back a dropped ು, ಿ or virama gives such a word (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ).
+   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or a confusable well-formed word 3 or more times as frequent in the Wikipedia counts (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ).
 
 ## Rebuild the dictionaries
 

@@ -57,12 +57,12 @@ Measured with `kspell eval --train data/build/gov-train.tsv --test data/build/go
 
 | Measure | `kn_IN` with `kn_IN-wikipedia` | With `kn_IN-government` too |
 | --- | --- | --- |
-| Held-out tokens accepted | 75.2% | 76.0% |
-| Held-out word types accepted | 38.7% | 39.7% |
-| Held-out word types seen 5 or more times, accepted | 62.3% | 64.4% |
-| Tokens accepted in the 65 held-out documents with a clean conversion | 88.7% | 90.8% |
+| Held-out tokens accepted | 75.2% | 75.9% |
+| Held-out word types accepted | 38.7% | 39.6% |
+| Held-out word types seen 5 or more times, accepted | 62.3% | 64.3% |
+| Tokens accepted in the 65 held-out documents with a clean conversion | 88.7% | 90.7% |
 
-A document counts as cleanly converted when `kn_IN` with `kn_IN-wikipedia` accepts 80% or more of its words. 1 long document converted from a legacy font holds 65% of the held-out tokens and has much damage, which is why the overall figures are low; it goes from 71.2% to 71.4%. The add-on holds 31 stems and 246 whole words.
+A document counts as cleanly converted when `kn_IN` with `kn_IN-wikipedia` accepts 80% or more of its words. 1 long document converted from a legacy font holds 65% of the held-out tokens and has much damage, which is why the overall figures are low; it goes from 71.2% to 71.4%. The add-on holds 28 stems and 240 whole words.
 
 Most words still rejected in government text are not Kannada words at all:
 
@@ -70,7 +70,9 @@ Most words still rejected in government text are not Kannada words at all:
 - Abbreviations written as words, such as ಕ್ರ and ಪ್ರ (from ಕ್ರ.ಸಂ. and ಪ್ರ.), ಇಎಸ್ and ಡಿವಿಎಸ್.
 - Misspellings common in government writing, such as ಅಭಿವೃದ್ದಿ for ಅಭಿವೃದ್ಧಿ and ವಿರುದ್ದ for ವಿರುದ್ಧ. The add-on leaves these out on purpose.
 
-The rest are real words the add-on does not hold yet: office titles found in fewer than 3 training documents (ಪಶುವೈದ್ಯಾಧಿಕಾರಿಗಳು), titles with the honorific ರವರು (ಅಧ್ಯಕ್ಷರವರು), which the paradigms do not describe yet, and rare place names.
+The rest are real words the add-on does not hold yet: office titles found in fewer than 3 training documents (ಪಶುವೈದ್ಯಾಧಿಕಾರಿಗಳು), titles with the honorific ರವರು (ಅಧ್ಯಕ್ಷರವರು), and rare place names. The paradigms do not describe the honorific yet. Induction covers some honorific forms with a stem such as ಜಿಲ್ಲಾಧಿಕಾರಿಯವ/Nm, as it does in `kn_IN-wikipedia` (ಸಿಬ್ಬಂದಿಯವ), and such a stem also accepts the singular ಜಿಲ್ಲಾಧಿಕಾರಿಯವನು.
+
+Where Wikipedia writes a spelling variant 3 or more times as often, the add-on leaves the government spelling out: it has ತಹಸೀಲ್ದಾರ್ and not ತಹಶೀಲ್ದಾರ್, which Hunspell then suggests.
 
 ## Analyzer and stemmer
 

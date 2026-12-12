@@ -37,7 +37,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y hunspell libxml2-utils
       - run: scripts/hunspell-smoke.sh dict/kn_IN core
       - run: scripts/hunspell-smoke.sh dict/kn_IN,dict/kn_IN-wikipedia
-      - run: scripts/hunspell-smoke.sh dict/kn_IN,dict/kn_IN-wikipedia,dict/kn_IN-government
+      - run: scripts/hunspell-smoke.sh dict/kn_IN,dict/kn_IN-wikipedia,dict/kn_IN-government government
       - run: cargo build --release --locked -p kspell
       - run: scripts/agreement.sh dict/kn_IN
       - run: scripts/agreement.sh dict/kn_IN,dict/kn_IN-wikipedia

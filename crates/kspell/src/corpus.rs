@@ -28,11 +28,23 @@ pub struct Split {
     pub unreadable: usize,
 }
 
+/// True for the document at 0-based `index` when it is held out for testing.
+fn held_out(index: usize) -> bool {
+    (index + 1).is_multiple_of(TEST_EVERY)
+}
+
+/// True when `accepts` accepts at least `min_share` of the tokens.
+pub fn readable(tokens: &[Token], accepts: impl Fn(&str) -> bool, min_share: f64) -> bool {
+    let accepted = tokens.iter().filter(|t| accepts(&t.word)).count();
+    accepted as f64 >= min_share * tokens.len() as f64
+}
+
 impl Split {
-    /// Adds 1 document: every [`TEST_EVERY`]th goes to `test`, the others to `train`.
+    /// Adds the next document to `test` when it is held out, else to `train`.
     fn add(&mut self, tokens: impl IntoIterator<Item = Token>) {
+        let test = held_out(self.documents);
         self.documents += 1;
-        if self.documents.is_multiple_of(TEST_EVERY) {
+        if test {
             for t in tokens {
                 self.test.add(t.word, 1);
             }
@@ -70,7 +82,6 @@ pub fn split_documents(dir: &Path, readable: impl Fn(&[Token]) -> bool) -> Resul
         let tokens: Vec<Token> = tokens(&text).collect();
         docs.push((text, tokens));
     }
-    let held_out = |i: usize| (i + 1).is_multiple_of(TEST_EVERY);
     let learn: Vec<bool> = (docs.iter().enumerate())
         .map(|(i, (_, tokens))| !held_out(i) && readable(tokens))
         .collect();
@@ -239,5 +250,13 @@ mod tests {
             .map(|t| t.word)
             .collect();
         assert_eq!(kept, ["ಬಂದರು", "ಮರ", "ಕಟಪ್ಪ"]);
+    }
+
+    #[test]
+    fn a_document_is_readable_when_enough_of_its_words_are_accepted() {
+        let tokens: Vec<Token> = tokens("ಮರ ಮನೆ ಕಾಡು ಹೂ ಎಲೆ").collect();
+        let accepts = |w: &str| w != "ಹೂ";
+        assert!(readable(&tokens, accepts, 0.8));
+        assert!(!readable(&tokens, accepts, 0.81));
     }
 }

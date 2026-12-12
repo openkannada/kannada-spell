@@ -105,6 +105,10 @@ fn is_separator(c: char) -> bool {
                 | '/'
                 | '?'
                 | '!'
+                | '।'
+                | '॥'
+                | '…'
+                | '•'
         )
 }
 
@@ -216,6 +220,12 @@ mod tests {
             ("ಎಲೆ", false),
         ];
         assert_eq!(found, expected.map(|(w, c)| (w.to_string(), c)).to_vec());
+    }
+
+    #[test]
+    fn dandas_ellipses_and_bullets_separate_words() {
+        assert!(tokens("ಮರ।ಮನೆ॥ಕಾಡು…•ಹೂ").all(|t| t.clean));
+        assert_eq!(tokens("ಮರ।ಮನೆ॥ಕಾಡು…•ಹೂ").count(), 4);
     }
 
     #[test]
