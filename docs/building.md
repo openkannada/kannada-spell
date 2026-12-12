@@ -11,7 +11,8 @@
    - A training document is left out when `kn_IN` with `kn_IN-wikipedia` accepts less than 80% of its words.
    - A word counts only when it stands between spaces or punctuation, is clean Kannada script (every akshara well formed, per [kannadi](https://github.com/openkannada/kannadi)), and occurs in 3 or more training documents.
    - A word that joins its neighbor into a known word, directly or with an anusvara (ವೆ ಕಟಪ್ಪ for ವೆಂಕಟಪ್ಪ), is a piece of a split word and does not count.
-   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or a confusable well-formed word 3 or more times as frequent in the Wikipedia counts (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ).
+   - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or when a confusable well-formed word that the government text also uses is 3 or more times as frequent in the Wikipedia counts (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ).
+   - `data/spelling-variants.tsv` lists pairs of spellings that are both standard, such as ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್. Neither is left out as a misspelling of the other. The list is kept by hand.
 
 ## Rebuild the dictionaries
 
@@ -35,6 +36,7 @@ The government add-on is built from a folder of the publications as Unicode text
 target/release/kspell corpus --documents data/raw/government --name gov --dictionary dict/kn_IN,dict/kn_IN-wikipedia
 target/release/kspell induce --lexicon data/build/lexicon.tsv --train data/build/gov-train.tsv \
   --documents data/build/gov-train-docs.tsv --reference data/build/wiki-train.tsv --dropped-signs \
+  --variants data/spelling-variants.tsv \
   --source "Government of Karnataka publications" --add-on dict/kn_IN-government.dic --out data/build/lexicon-government.tsv
 target/release/kspell hunspell --lexicon data/build/lexicon-government.tsv --base data/build/lexicon.tsv --out dict/kn_IN-government
 ```

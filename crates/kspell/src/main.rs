@@ -106,6 +106,10 @@ enum Command {
         /// or virama makes a far more frequent word, as text converted from legacy fonts needs.
         #[arg(long)]
         dropped_signs: bool,
+        /// Pairs of standard spellings, as in data/spelling-variants.tsv: neither is left out
+        /// as a misspelling of the other.
+        #[arg(long)]
+        variants: Option<PathBuf>,
         /// The corpus named in the output's header.
         #[arg(long, default_value = "Kannada Wikipedia")]
         source: String,
@@ -250,6 +254,7 @@ fn main() -> Result<()> {
             documents,
             reference,
             dropped_signs,
+            variants,
             source,
             add_on,
             out,
@@ -259,6 +264,7 @@ fn main() -> Result<()> {
             documents.as_deref(),
             reference.as_deref(),
             dropped_signs,
+            variants.as_deref(),
             (&source, &add_on),
             &out,
         ),
@@ -436,6 +442,7 @@ fn induce(
     documents: Option<&Path>,
     reference: Option<&Path>,
     dropped_signs: bool,
+    variants: Option<&Path>,
     (source, add_on): (&str, &str),
     out: &Path,
 ) -> Result<()> {
@@ -443,9 +450,14 @@ fn induce(
     let train = Counts::load(train)?;
     let documents = documents.map(Counts::load).transpose()?;
     let reference = reference.map(Counts::load).transpose()?;
+    let variants = variants
+        .map(|p| fs::read_to_string(p).with_context(|| format!("reading {}", p.display())))
+        .transpose()?
+        .map(|text| induce::parse_variants(&text));
     let evidence = induce::Evidence {
         documents: documents.as_ref(),
         reference: reference.as_ref(),
+        variants: variants.as_ref(),
         dropped_signs,
         ..induce::Evidence::of(&train)
     };

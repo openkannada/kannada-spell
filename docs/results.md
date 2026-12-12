@@ -72,7 +72,7 @@ Most words still rejected in government text are not Kannada words at all:
 
 The rest are real words the add-on does not hold yet: office titles found in fewer than 3 training documents (ಪಶುವೈದ್ಯಾಧಿಕಾರಿಗಳು), titles with the honorific ರವರು (ಅಧ್ಯಕ್ಷರವರು), and rare place names. The paradigms do not describe the honorific yet. Induction covers some honorific forms with a stem such as ಜಿಲ್ಲಾಧಿಕಾರಿಯವ/Nm, as it does in `kn_IN-wikipedia` (ಸಿಬ್ಬಂದಿಯವ), and such a stem also accepts the singular ಜಿಲ್ಲಾಧಿಕಾರಿಯವನು.
 
-Where Wikipedia writes a spelling variant 3 or more times as often, the add-on leaves the government spelling out: it has ತಹಸೀಲ್ದಾರ್ and not ತಹಶೀಲ್ದಾರ್, which Hunspell then suggests.
+Where both spellings of a word are standard, as with ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್, `data/spelling-variants.tsv` keeps both, since the counts alone cannot tell a variant from a misspelling.
 
 ## Analyzer and stemmer
 

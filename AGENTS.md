@@ -47,6 +47,7 @@ crates/kspell/             the command-line tool
   gold.rs                  scoring the analyzer against gold analyses
   phonetic_eval.rs         measuring the phonetic keys
 data/closed-class.tsv      pronouns, numerals and function words, written by hand
+data/spelling-variants.tsv pairs of standard spellings that induction keeps both of, written by hand
 dict/                      the built dictionaries: kn_IN (Alar, ODbL), kn_IN-wikipedia (Wikipedia words, CC BY) and kn_IN-government (government words, CC BY); the packages carry all 3
 packaging/                 templates for the LibreOffice extension and the Firefox add-on
 data/gold/                 gold analyses: a development set and a test set
