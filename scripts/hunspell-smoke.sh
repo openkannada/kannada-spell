@@ -3,13 +3,17 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Checks the committed dictionary with the real Hunspell: known words pass, misspellings fail and get the right suggestion.
 set -eu
-# Usage: hunspell-smoke.sh [dictionary] [core]. With "core", skip names and loanwords that Alar lacks.
+# Usage: hunspell-smoke.sh [dictionary] [core]. With "core", skip names and loanwords that Alar lacks; with
+# kn_IN-government loaded, also check words of government writing.
 dict="${1:-dict/kn_IN}"
 good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ"
 if [ "${2:-}" != "core" ]; then
   good="$good ಬೆಂಗಳೂರಿನಲ್ಲಿ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ"
 fi
-bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು"
+case "$dict" in
+*kn_IN-government*) good="$good ತಹಶೀಲ್ದಾರ್ ಗ್ರಾಮಪಂಚಾಯಿತಿಯಲ್ಲಿ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು" ;;
+esac
+bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು ಅಭಿವೃದ್ದಿ ನಿಗಧಿಪಡಿಸಿದ"
 rejected=$(printf '%s\n' $good $bad | hunspell -d "$dict" -l)
 status=0
 for w in $good; do

@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
 # SPDX-License-Identifier: MIT OR Apache-2.0
-# Builds the LibreOffice extension (.oxt) and the Firefox dictionary add-on (.xpi) from dict/kn_IN and
-# dict/kn_IN-wikipedia into dist/.
+# Builds the LibreOffice extension (.oxt) and the Firefox dictionary add-on (.xpi) from dict/kn_IN,
+# dict/kn_IN-wikipedia and dict/kn_IN-government into dist/.
 set -eu
 export TZ=UTC
 umask 022
@@ -37,21 +37,22 @@ mkdir -p dist
 
 oxt="$work/oxt"
 mkdir -p "$oxt/META-INF"
-cp dict/kn_IN.aff dict/kn_IN.dic dict/kn_IN-wikipedia.dic packaging/libreoffice/dictionaries.xcu packaging/libreoffice/description-en.txt "$oxt/"
+cp dict/kn_IN.aff dict/kn_IN.dic dict/kn_IN-wikipedia.dic dict/kn_IN-government.dic packaging/libreoffice/dictionaries.xcu packaging/libreoffice/description-en.txt "$oxt/"
 # LibreOffice finds each .dic's rules in an .aff of the same name.
 cp dict/kn_IN.aff "$oxt/kn_IN-wikipedia.aff"
+cp dict/kn_IN.aff "$oxt/kn_IN-government.aff"
 cp packaging/libreoffice/META-INF/manifest.xml "$oxt/META-INF/"
 fill packaging/libreoffice/description.xml > "$oxt/description.xml"
 notice "$oxt/NOTICE.md"
 rm -f "dist/kannada-spell-kn_IN-$version.oxt"
 normalize "$oxt"
-(cd "$oxt" && zip -qXD "$OLDPWD/dist/kannada-spell-kn_IN-$version.oxt" META-INF/manifest.xml description.xml description-en.txt dictionaries.xcu kn_IN.aff kn_IN.dic kn_IN-wikipedia.aff kn_IN-wikipedia.dic NOTICE.md)
+(cd "$oxt" && zip -qXD "$OLDPWD/dist/kannada-spell-kn_IN-$version.oxt" META-INF/manifest.xml description.xml description-en.txt dictionaries.xcu kn_IN.aff kn_IN.dic kn_IN-wikipedia.aff kn_IN-wikipedia.dic kn_IN-government.aff kn_IN-government.dic NOTICE.md)
 
 xpi="$work/xpi"
 mkdir -p "$xpi/dictionaries"
 cp dict/kn_IN.aff "$xpi/dictionaries/kn-IN.aff"
-# Firefox takes 1 .dic per language, so the add-on gets both word lists merged into 1 file.
-{ tail -n +2 dict/kn_IN.dic; tail -n +2 dict/kn_IN-wikipedia.dic; } | LC_ALL=C sort > "$work/entries"
+# Firefox takes 1 .dic per language, so the add-on gets the word lists merged into 1 file.
+for dic in dict/kn_IN.dic dict/kn_IN-wikipedia.dic dict/kn_IN-government.dic; do tail -n +2 "$dic"; done | LC_ALL=C sort > "$work/entries"
 { wc -l < "$work/entries" | tr -d ' '; cat "$work/entries"; } > "$xpi/dictionaries/kn-IN.dic"
 fill packaging/firefox/manifest.json > "$xpi/manifest.json"
 notice "$xpi/NOTICE.md"

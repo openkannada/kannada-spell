@@ -68,10 +68,55 @@ pub fn normalize(word: &str) -> String {
     word.nfc().filter(|&c| c != ZWNJ && c != ZWJ).collect()
 }
 
+/// A Kannada word found in running text.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Token {
+    /// The word, normalized.
+    pub word: String,
+    /// True when only spaces and punctuation touch the word, and no sign was dropped from
+    /// its start. Damaged or badly converted text glues words to Latin letters, digits,
+    /// replacement characters and other symbols, and leaves pieces of words that are not
+    /// clean.
+    pub clean: bool,
+    /// Where the word's run of Kannada characters starts and ends in the text, in bytes.
+    pub span: std::ops::Range<usize>,
+}
+
+fn is_separator(c: char) -> bool {
+    c.is_whitespace()
+        || matches!(
+            c,
+            '.' | ','
+                | ':'
+                | ';'
+                | '('
+                | ')'
+                | '['
+                | ']'
+                | '\''
+                | '"'
+                | '‘'
+                | '’'
+                | '“'
+                | '”'
+                | '-'
+                | '–'
+                | '—'
+                | '/'
+                | '?'
+                | '!'
+        )
+}
+
 /// The Kannada words in `text`, normalized. Digits, Latin text and punctuation separate words.
 /// A run written straight after a digit or a Latin letter is a suffix of it, as in
 /// "1990ರಲ್ಲಿ", and is not a word of its own.
 pub fn words(text: &str) -> impl Iterator<Item = String> + '_ {
+    tokens(text).map(|t| t.word)
+}
+
+/// The words of `text` as [`words`] finds them, each with whether it stands clean.
+pub fn tokens(text: &str) -> impl Iterator<Item = Token> + '_ {
     let mut previous = ' ';
     let mut runs = Vec::new();
     let mut start = None;
@@ -79,20 +124,22 @@ pub fn words(text: &str) -> impl Iterator<Item = String> + '_ {
         match (is_word_char(c), start) {
             (true, None) => start = Some((i, previous)),
             (false, Some((s, before))) => {
-                runs.push((&text[s..i], before));
+                runs.push((s..i, before, c));
                 start = None;
             }
             _ => {}
         }
         previous = c;
     }
-    runs.into_iter().filter_map(|(run, before)| {
+    runs.into_iter().filter_map(|(span, before, after)| {
         if before.is_alphanumeric() && !is_word_char(before) {
             return None;
         }
+        let run = &text[span.clone()];
         let start = run.find(is_letter)?;
         let word = normalize(&run[start..]);
-        (!word.is_empty()).then_some(word)
+        let clean = start == 0 && is_separator(before) && is_separator(after);
+        (!word.is_empty()).then_some(Token { word, clean, span })
     })
 }
 
@@ -152,6 +199,23 @@ mod tests {
     fn drops_leading_signs_and_joiners() {
         let found: Vec<String> = words("\u{0CBF}ಮರ ಕ\u{0CCD}\u{200D}ಷ").collect();
         assert_eq!(found, ["ಮರ", "ಕ\u{0CCD}ಷ"]);
+    }
+
+    #[test]
+    fn marks_words_touched_by_other_symbols_as_not_clean() {
+        let found: Vec<(String, bool)> = tokens("ಮರ, (ಮನೆ) ಕಾಡುA ಹೂ\u{FFFD}ಗಳು \u{0CBF}ಹಣ್ಣು ಎಲೆ%")
+            .map(|t| (t.word, t.clean))
+            .collect();
+        let expected = [
+            ("ಮರ", true),
+            ("ಮನೆ", true),
+            ("ಕಾಡು", false),
+            ("ಹೂ", false),
+            ("ಗಳು", false),
+            ("ಹಣ್ಣು", false),
+            ("ಎಲೆ", false),
+        ];
+        assert_eq!(found, expected.map(|(w, c)| (w.to_string(), c)).to_vec());
     }
 
     #[test]

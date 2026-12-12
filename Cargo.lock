@@ -156,6 +156,14 @@ name = "kannada-phonetic"
 version = "0.1.0"
 
 [[package]]
+name = "kannadi"
+version = "0.2.0"
+source = "git+https://github.com/openkannada/kannadi?rev=1a3f0b572d6ef9916f3659d0905a3ab75089f6f3#1a3f0b572d6ef9916f3659d0905a3ab75089f6f3"
+dependencies = [
+ "unicode-normalization",
+]
+
+[[package]]
 name = "kspell"
 version = "0.1.0"
 dependencies = [
@@ -163,6 +171,7 @@ dependencies = [
  "clap",
  "kannada-morph",
  "kannada-phonetic",
+ "kannadi",
  "serde",
  "serde_yaml_ng",
 ]

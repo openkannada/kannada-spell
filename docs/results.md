@@ -15,9 +15,9 @@ So the coverage figures may be slightly optimistic.
 
 ## Coverage and suggestions
 
-Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/kn_IN-wikipedia` gives the packaged column.
+Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/kn_IN-wikipedia,dict/kn_IN-government` gives the packaged column.
 
-| Measure | Packaged, `kn_IN` with `kn_IN-wikipedia` | `kn_IN` alone |
+| Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
 | Held-out tokens accepted | 88.9% | 70.8% |
 | Held-out word types seen 5 or more times, accepted | 91.2% | 61.7% |
@@ -26,7 +26,7 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 | Confusions: intended word suggested first, in top 5, of 2,000 | 81.7%, 97.5% | 83.4%, 97.7% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 70.2%, 95.8% | 72.4%, 96.3% |
 
-The LibreOffice and Firefox packages carry both word lists, so the packaged column is what users get.
+The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.
 
 Hunspell and `kspell analyze` accept exactly the same words: they agree on every one of the 331,936 held-out word types, and CI checks a sample of generated forms and typos on every change (`scripts/agreement.sh`).
 
@@ -40,7 +40,7 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with `kn_IN-wikipedia` (this project) | 88.9% | 91.2% | 3.7% | 3.6% |
+| Packaged, `kn_IN` with both add-ons (this project) | 88.9% | 91.2% | 3.7% | 3.6% |
 | `kn_IN` alone (this project) | 70.8% | 61.7% | 3.6% | 3.4% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
@@ -48,6 +48,29 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 The earlier dictionaries are mostly plain word lists. They accept almost no misspellings because they accept few inflected forms at all: 6 in 10 frequent words are flagged as errors by the 2009 dictionary.
 
 Most rejected held-out words are rare names and loanwords, and misspellings in Wikipedia itself such as ವಿರುದ್ದ for ವಿರುದ್ಧ and ನಿರ್ಧಿಷ್ಟ for ನಿರ್ದಿಷ್ಟ.
+
+## Government text
+
+The `kn_IN-government` add-on is induced from 774 Kannada publications of the Government of Karnataka: orders, notices, reports and assembly papers from state, district and department websites, most of them converted from legacy-font PDFs. Every 10th document by file name is held out: 77 documents, 283,726 tokens, 25,970 distinct word types. The guards in [building.md](building.md) were chosen on a development split of the training documents (every 10th of them), never on the held-out ones.
+
+Measured with `kspell eval --train data/build/gov-train.tsv --test data/build/gov-test.tsv`:
+
+| Measure | `kn_IN` with `kn_IN-wikipedia` | With `kn_IN-government` too |
+| --- | --- | --- |
+| Held-out tokens accepted | 75.2% | 76.0% |
+| Held-out word types accepted | 38.7% | 39.7% |
+| Held-out word types seen 5 or more times, accepted | 62.3% | 64.4% |
+| Tokens accepted in the 65 held-out documents with a clean conversion | 88.7% | 90.8% |
+
+A document counts as cleanly converted when `kn_IN` with `kn_IN-wikipedia` accepts 80% or more of its words. 1 long document converted from a legacy font holds 65% of the held-out tokens and has much damage, which is why the overall figures are low; it goes from 71.2% to 71.4%. The add-on holds 31 stems and 246 whole words.
+
+Most words still rejected in government text are not Kannada words at all:
+
+- Font conversion damage: words split by a stray space or a lost anusvara (ಮಂ ಜೂರು for ಮಂಜೂರು leaves ಜೂರು), letters lost or swapped (ವಿಷದ್ದೇಶ, ಮೇಲಲ್ಮನವಿ), and repeated letters or syllables (ವಿಷಯಯಯಯ, ಸಸಸಸ).
+- Abbreviations written as words, such as ಕ್ರ and ಪ್ರ (from ಕ್ರ.ಸಂ. and ಪ್ರ.), ಇಎಸ್ and ಡಿವಿಎಸ್.
+- Misspellings common in government writing, such as ಅಭಿವೃದ್ದಿ for ಅಭಿವೃದ್ಧಿ and ವಿರುದ್ದ for ವಿರುದ್ಧ. The add-on leaves these out on purpose.
+
+The rest are real words the add-on does not hold yet: office titles found in fewer than 3 training documents (ಪಶುವೈದ್ಯಾಧಿಕಾರಿಗಳು), titles with the honorific ರವರು (ಅಧ್ಯಕ್ಷರವರು), which the paradigms do not describe yet, and rare place names.
 
 ## Analyzer and stemmer
 

@@ -6,6 +6,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- `dict/kn_IN-government`, an add-on of office titles, scheme names, loanwords and other words of Karnataka government writing, induced from 774 government publications (CC BY 4.0). Both packages carry it. `kspell corpus --documents` reads a folder of documents, and `kspell induce` gained `--documents`, `--reference` and `--dropped-signs` to keep font conversion damage and misspellings out.
 - `CITATION.cff` and `SECURITY.md`.
 - LibreOffice extension and Firefox add-on, built by `scripts/package.sh` and checked by `scripts/package-check.sh`.
 - `kspell paradigm`, which lists every form of a lemma with its reading.
@@ -21,5 +22,6 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- `dict/kn_IN-wikipedia` no longer holds 6 malformed entries, such as ಏರ್್ಬಸ್ with a doubled virama: induced words must now be well-formed Kannada script.
 - Misspellings that write ೃ as ್ರು (ಕ್ರುಷಿ, ದ್ರುಷ್ಟಿ) now get the right word as the suggestion ([#10](https://github.com/openkannada/kannada-spell/issues/10)).
 - Old Kannada words no longer get a loanword declension, and adjectives no longer take every form of the copula.

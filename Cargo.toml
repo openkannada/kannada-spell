@@ -13,6 +13,7 @@ authors = ["The Open Kannada Authors"]
 [workspace.dependencies]
 kannada-morph = { path = "crates/kannada-morph" }
 kannada-phonetic = { path = "crates/kannada-phonetic" }
+kannadi = { git = "https://github.com/openkannada/kannadi", rev = "1a3f0b572d6ef9916f3659d0905a3ab75089f6f3" }
 unicode-normalization = "0.1.26"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_yaml_ng = "0.10.0"
