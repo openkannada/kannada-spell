@@ -213,6 +213,19 @@ pub struct Built {
     pub skipped: Vec<(Skip, usize)>,
 }
 
+/// Adds each spelling of the standard-spelling pairs that the lexicon lacks, as a noun that
+/// takes no suffix, so that neither is flagged even without the add-on word lists.
+pub fn add_spellings(lexicon: &mut Lexicon, pairs: &[(String, String)]) {
+    for word in pairs.iter().flat_map(|(a, b)| [a, b]) {
+        if !lexicon.entries().iter().any(|e| &e.stem == word) {
+            lexicon.insert(Entry {
+                pos: "n".to_string(),
+                ..Entry::new(word, Class::Fixed)
+            });
+        }
+    }
+}
+
 /// The lexicon: Alar headwords with corpus-chosen classes, the irregular verbs and the closed-class list.
 pub fn build(alar: &[AlarEntry], closed: Lexicon, counts: &Counts) -> Built {
     let closed_stems: HashSet<String> = closed.entries().iter().map(|e| e.stem.clone()).collect();
@@ -357,6 +370,18 @@ mod tests {
                 &missing[..missing.len().min(10)]
             );
         }
+    }
+
+    #[test]
+    fn adds_both_spellings_of_a_standard_pair_once() {
+        let mut lexicon = Lexicon::from_entries([Entry::new("ತಹಸೀಲ್ದಾರ್", Class::Fixed)]);
+        let pairs = [("ತಹಶೀಲ್ದಾರ್".to_string(), "ತಹಸೀಲ್ದಾರ್".to_string())];
+        add_spellings(&mut lexicon, &pairs);
+        let stems: Vec<&str> = lexicon.entries().iter().map(|e| e.stem.as_str()).collect();
+        assert_eq!(stems.len(), 2);
+        assert!(stems.contains(&"ತಹಶೀಲ್ದಾರ್"));
+        let analyzer = kannada_morph::Analyzer::new(lexicon);
+        assert!(analyzer.accepts("ತಹಶೀಲ್ದಾರ್") && analyzer.accepts("ತಹಸೀಲ್ದಾರ್"));
     }
 
     #[test]

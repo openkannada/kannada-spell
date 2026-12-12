@@ -6,12 +6,12 @@ set -eu
 # Usage: hunspell-smoke.sh [dictionary] [core|government]. With "core", skip names and loanwords that Alar
 # lacks; with "government", also check words of government writing.
 dict="${1:-dict/kn_IN}"
-good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ"
+good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್"
 if [ "${2:-}" != "core" ]; then
   good="$good ಬೆಂಗಳೂರಿನಲ್ಲಿ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ"
 fi
 if [ "${2:-}" = "government" ]; then
-  good="$good ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್ ಗ್ರಾಮಪಂಚಾಯಿತಿಯಲ್ಲಿ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು"
+  good="$good ಗ್ರಾಮಪಂಚಾಯಿತಿಯಲ್ಲಿ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು"
 fi
 bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು ಅಭಿವೃದ್ದಿ ನಿಗಧಿಪಡಿಸಿರುವ ಅಪೌಷ್ಠಿಕ ವೈದ್ಯಪದ್ದತಿ ಪ್ರೊಕ್ಯೂರಮೆಂಟ"
 rejected=$(printf '%s\n' $good $bad | hunspell -d "$dict" -l)
@@ -23,7 +23,7 @@ for w in $bad; do
   if ! printf '%s\n' "$rejected" | grep -qx "$w"; then echo "accepted a misspelling: $w"; status=1; fi
 done
 # A misspelling and the first suggestion it must get.
-for pair in ಕ್ರುಷಿ:ಕೃಷಿ ದ್ರುಷ್ಟಿ:ದೃಷ್ಟಿ ಸ್ರುಷ್ಟಿ:ಸೃಷ್ಟಿ ಪ್ರುಥ್ವಿ:ಪೃಥ್ವಿ; do
+for pair in ಕ್ರುಷಿ:ಕೃಷಿ ದ್ರುಷ್ಟಿ:ದೃಷ್ಟಿ ಸ್ರುಷ್ಟಿ:ಸೃಷ್ಟಿ ಪ್ರುಥ್ವಿ:ಪೃಥ್ವಿ ತಹಶಿಲ್ದಾರ್:ತಹಶೀಲ್ದಾರ್ ತಹಸಿಲ್ದಾರ್:ತಹಶೀಲ್ದಾರ್; do
   miss="${pair%%:*}" want="${pair#*:}"
   got=$(printf '%s\n' "$miss" | hunspell -d "$dict" -a | sed -n 's/^& [^:]*: \([^,]*\).*/\1/p')
   if [ "$got" != "$want" ]; then echo "first suggestion for $miss is '$got', not $want"; status=1; fi

@@ -62,8 +62,9 @@ const REPLACEMENTS: &[(&str, &str)] = &[
     ("ಜ್ಞ", "ಗ್ನ"),
 ];
 
-/// The `.aff` file. `try_chars` lists letters by frequency, for Hunspell's suggestions.
-pub fn affix_file(try_chars: &str, header: &[&str]) -> String {
+/// The `.aff` file. `try_chars` lists letters by frequency, for Hunspell's suggestions, and
+/// `whole_words` pairs a misspelling with the word Hunspell must suggest first for it.
+pub fn affix_file(try_chars: &str, header: &[&str], whole_words: &[(String, String)]) -> String {
     let mut out = String::new();
     for line in header {
         let _ = writeln!(out, "# {line}");
@@ -76,9 +77,12 @@ pub fn affix_file(try_chars: &str, header: &[&str]) -> String {
     for group in SIMILAR {
         let _ = writeln!(out, "MAP {group}");
     }
-    let _ = writeln!(out, "\nREP {}", REPLACEMENTS.len());
+    let _ = writeln!(out, "\nREP {}", REPLACEMENTS.len() + whole_words.len());
     for (from, to) in REPLACEMENTS {
         let _ = writeln!(out, "REP {from} {to}");
+    }
+    for (from, to) in whole_words {
+        let _ = writeln!(out, "REP ^{from}$ {to}");
     }
     for &class in ALL_CLASSES {
         let rules: Vec<Rule> = rules_for(class)
@@ -220,8 +224,17 @@ mod tests {
     use crate::noun::Declension;
 
     #[test]
+    fn writes_whole_word_replacements_after_the_others() {
+        let words = [("ತಹಸಿಲ್ದಾರ್".to_string(), "ತಹಶೀಲ್ದಾರ್".to_string())];
+        let aff = affix_file("ಅರ", &["header"], &words);
+        let count = format!("\nREP {}\n", REPLACEMENTS.len() + 1);
+        assert!(aff.contains(&count));
+        assert!(aff.contains("\nREP ಜ್ಞ ಗ್ನ\nREP ^ತಹಸಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್\n"));
+    }
+
+    #[test]
     fn affix_file_has_one_block_per_class() {
-        let aff = affix_file("ಅರ", &["header"]);
+        let aff = affix_file("ಅರ", &["header"], &[]);
         assert!(aff.starts_with("# header\nSET UTF-8\n"));
         assert!(aff.contains("\nSFX Nu ು ನ್ನು ು is:+acc\n"));
         assert!(aff.contains("\nSFX Na 0 ಗಳು [ಕ"));

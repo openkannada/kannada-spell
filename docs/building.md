@@ -4,7 +4,7 @@
 
 1. **Paradigms.** `crates/kannada-morph` describes 10 noun declensions (ಮರ, ಹುಡುಗ, ಮನೆ, ಹುಡುಗಿ, ಕಾಡು, ವಸ್ತು, ಇದು, plurals, and 2 for loanwords ending in a consonant such as ಬ್ಯಾಂಕ್ and ಬಸ್), regular verbs ending in ು, ಿ and ೆ, 42 irregular verbs and the compounds built on them (ಒಳಗೊಳ್ಳು like ಕೊಳ್ಳು), and the forms that fuse onto a word: the copula ಆಗು, ಇರು, the quotative ಎನ್ನು, ಅಲ್ಲ, the auxiliaries ಕೊಳ್ಳು and ಬಿಡು, and the clitics ಊ and ಏ. Sandhi is 1 function: elision, the ಯ and ವ glides, and the virama.
 2. **Rules.** Each class's affix rules are read off its paradigm by inflecting a sample stem and comparing each form with it. The analyzer and the Hunspell file use these same rules.
-3. **Stems from Alar.** Alar's single-word headwords become stems. Its part of speech gives noun, verb, adjective or particle. Old Kannada letters (ೞ, ಱ), Old Kannada endings not used in modern text, and headwords damaged by font conversion are left out.
+3. **Stems from Alar.** Alar's single-word headwords become stems. Its part of speech gives noun, verb, adjective or particle. Old Kannada letters (ೞ, ಱ), Old Kannada endings not used in modern text, and headwords damaged by font conversion are left out. Both spellings of each pair in `data/spelling-variants.tsv`, such as ತಹಶೀಲ್ದಾರ್ and its variant ತಹಸೀಲ್ದಾರ್, are added as words. Every misspelling 1 confusion from either spelling gets a whole-word `REP` rule to the standard one (`REP ^ತಹಸಿಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್`), which Hunspell tries before its other suggestions and kannada-spell-rs reads too.
 4. **Declension from the corpus.** Alar does not say whether ಕಾಡು declines as ಕಾಡನ್ನು or ಕಾಡುವನ್ನು, or whether ಹುಡುಗ takes ಹುಡುಗನನ್ನು. Each candidate declension is scored by how often its own forms occur in the training split, and the best one wins.
 5. **Induced stems** (the `kn_IN-wikipedia` add-on only). A name or loanword that Alar lacks is added when 3 or more distinct training words are its forms in 1 noun class. Frequent unexplained words are added whole. A word 1 confusion away from an accepted word 3 or more times as frequent is treated as a misspelling and left out, so ಹಾಗು (for ಹಾಗೂ) is not learned from Wikipedia's own errors.
 6. **Government words** (the `kn_IN-government` add-on only). The same induction runs on word counts of 774 Kannada publications of the Government of Karnataka, converted to Unicode text, with every 10th document by file name held out. Text converted from legacy fonts has damage that Wikipedia lacks, so the counts are guarded:
@@ -12,7 +12,7 @@
    - A word counts only when it stands between spaces or punctuation, is clean Kannada script (every akshara well formed, per [kannadi](https://github.com/openkannada/kannadi)), and occurs in 3 or more training documents.
    - A word that joins its neighbor into a known word, directly or with an anusvara (ವೆ ಕಟಪ್ಪ for ವೆಂಕಟಪ್ಪ), is a piece of a split word and does not count.
    - A word is a likely misspelling when a confusable accepted word is 3 or more times as frequent in the government counts, or when a confusable word is 3 or more times as frequent in the Wikipedia counts and is either accepted or well formed and used in the government text too (ನಿಗಧಿ for ನಿಗದಿ, ಅಪೌಷ್ಠಿಕ for ಅಪೌಷ್ಟಿಕ). Putting back a dropped ು, ಿ or virama counts as a confusion too (ಸಲ್ಲಿಸುವದು, ಮಾಹತಿ). A word is also a likely misspelling when putting back a virama gives a well-formed word found in at least as many training documents, since font conversion can lose a final virama more often than it keeps it (ಪ್ರೊಕ್ಯೂರಮೆಂಟ).
-   - `data/spelling-variants.tsv` lists pairs of spellings that are both standard, such as ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್. Neither is left out as a misspelling of the other. The list is kept by hand.
+   - `data/spelling-variants.tsv` lists standard spellings with an accepted variant, such as ತಹಶೀಲ್ದಾರ್ and ತಹಸೀಲ್ದಾರ್. Neither is left out as a misspelling of the other. The list is kept by hand.
 
 ## Rebuild the dictionaries
 
@@ -24,9 +24,9 @@ curl -L -o data/raw/knwiki-20261101-pages-articles.xml.bz2 \
 curl -L -o data/raw/alar.yml \
   https://raw.githubusercontent.com/alar-dict/data/8651ccf8e92184ca17e234eeb6c947d8d52dd5c4/alar.yml
 bzcat data/raw/knwiki-20261101-pages-articles.xml.bz2 | target/release/kspell corpus
-target/release/kspell lexicon
+target/release/kspell lexicon --variants data/spelling-variants.tsv
 target/release/kspell induce
-target/release/kspell hunspell
+target/release/kspell hunspell --variants data/spelling-variants.tsv
 target/release/kspell hunspell --lexicon data/build/lexicon.tsv --base data/build/lexicon-alar.tsv --out dict/kn_IN-wikipedia
 ```
 

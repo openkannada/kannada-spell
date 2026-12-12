@@ -119,18 +119,40 @@ impl Evidence<'_> {
 /// Pairs of spellings that are both standard, each pair in both orders.
 pub type Variants = std::collections::HashSet<(String, String)>;
 
-/// Reads `spelling<TAB>variant<TAB>reason` lines; `#` starts a comment line.
+/// Reads `standard<TAB>variant<TAB>reason` lines as (standard, variant) pairs; `#` starts a
+/// comment line.
+pub fn parse_standard_spellings(text: &str) -> Vec<(String, String)> {
+    text.lines()
+        .filter(|l| !l.starts_with('#'))
+        .filter_map(|line| {
+            let mut columns = line.split('\t');
+            Some((
+                normalize(columns.next()?.trim()),
+                normalize(columns.next()?.trim()),
+            ))
+        })
+        .collect()
+}
+
+/// The pairs of [`parse_standard_spellings`], each in both orders.
 pub fn parse_variants(text: &str) -> Variants {
-    let mut variants = Variants::new();
-    for line in text.lines().filter(|l| !l.starts_with('#')) {
-        let mut columns = line.split('\t');
-        if let (Some(a), Some(b)) = (columns.next(), columns.next()) {
-            let (a, b) = (normalize(a.trim()), normalize(b.trim()));
-            variants.insert((a.clone(), b.clone()));
-            variants.insert((b, a));
-        }
-    }
-    variants
+    parse_standard_spellings(text)
+        .into_iter()
+        .flat_map(|(a, b)| [(a.clone(), b.clone()), (b, a)])
+        .collect()
+}
+
+/// The misspellings 1 confusion from a standard spelling or its variant that `accepts`
+/// rejects: the ones for which a speller should suggest the standard spelling first.
+pub fn near_misses(standard: &str, variant: &str, accepts: &dyn Fn(&str) -> bool) -> Vec<String> {
+    let mut out: Vec<String> = confusions(standard)
+        .into_iter()
+        .chain(confusions(variant))
+        .filter(|m| !accepts(m))
+        .collect();
+    out.sort();
+    out.dedup();
+    out
 }
 
 /// True when `word` is Kannada script with every akshara well formed: no stray sign, no
@@ -540,6 +562,16 @@ mod tests {
     }
 
     #[test]
+    fn near_misses_of_both_spellings_that_are_not_words() {
+        let accepts = |w: &str| ["ತಹಶೀಲ್ದಾರ್", "ತಹಸೀಲ್ದಾರ್"].contains(&w);
+        let misses = near_misses("ತಹಶೀಲ್ದಾರ್", "ತಹಸೀಲ್ದಾರ್", &accepts);
+        assert!(misses.contains(&"ತಹಶಿಲ್ದಾರ್".to_string()));
+        assert!(misses.contains(&"ತಹಸಿಲ್ದಾರ್".to_string()));
+        assert!(misses.iter().all(|m| !accepts(m)));
+        assert!(misses.windows(2).all(|w| w[0] < w[1]));
+    }
+
+    #[test]
     fn the_committed_variants_are_clean_pairs() {
         let text = include_str!("../../../data/spelling-variants.tsv");
         let lines: Vec<&str> = text.lines().filter(|l| !l.starts_with('#')).collect();
@@ -550,6 +582,10 @@ mod tests {
         );
         let pairs = lines.len();
         assert_eq!(parse_variants(text).len(), 2 * pairs);
+        assert_eq!(
+            parse_standard_spellings(text)[0],
+            ("ತಹಶೀಲ್ದಾರ್".to_string(), "ತಹಸೀಲ್ದಾರ್".to_string())
+        );
         assert!(
             parse_variants(text)
                 .iter()
