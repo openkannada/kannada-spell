@@ -84,8 +84,8 @@ The sets sample 300 and 200 words. The annotation marks 8 and 4 of them as not w
 
 | Gold set | Dictionary | Readings precision | Readings recall | Lemma and part of speech, P / R | Stem correct |
 | --- | --- | --- | --- | --- | --- |
-| Development, 292 words (`data/gold/analyses.tsv`) | packaged | 74.3% | 75.2% | 74.4% / 75.7% | 92.5% |
-| Development | `kn_IN` alone | 85.1% | 68.2% | 85.6% / 68.4% | 92.1% |
+| Development, 292 words (`data/gold/analyses.tsv`) | packaged | 74.5% | 75.2% | 74.7% / 75.7% | 92.5% |
+| Development | `kn_IN` alone | 85.5% | 68.2% | 86.0% / 68.4% | 92.1% |
 | Test, 196 words (`data/gold/analyses-test.tsv`), first scoring | packaged | 64.7% | 71.7% | 67.3% / 71.5% | 88.3% |
 | Test, current | packaged | 68.0% | 73.1% | 68.8% / 73.4% | 91.8% |
 | Test, current | `kn_IN` alone | 75.1% | 64.2% | 75.9% / 63.8% | 89.8% |

@@ -30,6 +30,34 @@ impl fmt::Display for Analysis {
     }
 }
 
+impl Analysis {
+    /// The tags of ಇರು joined straight to a noun: "+pres.3sn" in ಮರವಿದೆ, "there is a tree".
+    fn noun_is(&self) -> Option<&str> {
+        (self.pos == "n")
+            .then(|| self.tags.strip_prefix("|ಇರು+v"))
+            .flatten()
+    }
+
+    /// The tags of ಇರು joined to a verb's participle: "+pres.3p" in ಬಂದಿದ್ದಾರೆ, "they have come".
+    fn verb_has(&self) -> Option<&str> {
+        (self.pos == "v")
+            .then(|| self.tags.strip_prefix("+cp|ಇರು+v"))
+            .flatten()
+    }
+}
+
+/// Drops "they are a strike" from ಬಂದಿದ್ದಾರೆ, "they have come": ಇದ್ದಾರೆ and ಇದ್ದರು are said of people,
+/// and the verb is meant wherever it fits.
+fn drop_nouns_as_people(found: &mut Vec<Analysis>) {
+    let people = |a: &Analysis| matches!(a.noun_is(), Some("+pres.3p" | "+past.3p"));
+    if found
+        .iter()
+        .any(|a| matches!(a.verb_has(), Some("+pres.3p" | "+past.3p")))
+    {
+        found.retain(|a| !people(a));
+    }
+}
+
 /// Classes the guesser may assign to an unknown stem: open noun classes. Unknown words are
 /// mostly names and loanwords; guessing verbs turned names such as ಕಜ್ವಿನಿ into participles.
 const GUESSABLE: &[Class] = &[
@@ -104,6 +132,7 @@ impl Analyzer {
                 found.push(analysis(entry, &rule.tags, false));
             }
         }
+        drop_nouns_as_people(&mut found);
         found.sort();
         found.dedup();
         found
@@ -140,6 +169,7 @@ impl Analyzer {
     }
 
     /// The lemma of `word`: from the analysis with the longest stem, or a guess, or the word itself.
+    /// On a tie, "has come" wins over "is a strike" for ಬಂದಿದೆ.
     pub fn stem(&self, word: &str) -> String {
         let mut analyses = self.analyze(word);
         if analyses.is_empty() {
@@ -147,7 +177,13 @@ impl Analyzer {
         }
         analyses
             .into_iter()
-            .max_by_key(|a| (a.stem.chars().count(), std::cmp::Reverse(a.tags.len())))
+            .max_by_key(|a| {
+                (
+                    a.stem.chars().count(),
+                    a.noun_is().is_none(),
+                    std::cmp::Reverse(a.tags.len()),
+                )
+            })
             .map_or_else(|| normalize(word), |a| a.lemma)
     }
 
@@ -287,6 +323,28 @@ mod tests {
         assert_eq!(readings(&a, "ಬಂದರು"), ["ಬರು+v+past.3p"]);
         assert_eq!(readings(&a, "ಬಂತು"), ["ಬರು+v+past.3sn"]);
         assert_eq!(readings(&a, "ಮರ"), ["ಮರ+n"]);
+    }
+
+    #[test]
+    fn a_verb_joined_to_to_be_wins_over_a_noun() {
+        let come = |stem, class| Entry {
+            lemma: "ಬರು".into(),
+            ..Entry::new(stem, class)
+        };
+        let a = Analyzer::new(Lexicon::from_entries([
+            Entry::new("ಬಂದ್", Class::Noun(Declension::Loan)),
+            Entry::new("ಡಾಕ್ಟರ್", Class::Noun(Declension::Loan)),
+            come("ಬಂದು", Class::VerbParticiple),
+        ]));
+        assert_eq!(readings(&a, "ಬಂದಿದ್ದಾರೆ"), ["ಬರು+v+cp|ಇರು+v+pres.3p"]);
+        assert_eq!(readings(&a, "ಬಂದಿದ್ದರು"), ["ಬರು+v+cp|ಇರು+v+past.3p"]);
+        assert_eq!(
+            readings(&a, "ಬಂದಿದೆ"),
+            ["ಬಂದ್+n|ಇರು+v+pres.3sn", "ಬರು+v+cp|ಇರು+v+pres.3sn"]
+        );
+        assert_eq!(readings(&a, "ಡಾಕ್ಟರಿದ್ದಾರೆ"), ["ಡಾಕ್ಟರ್+n|ಇರು+v+pres.3p"]);
+        assert_eq!(a.stem("ಬಂದಿದ್ದಾರೆ"), "ಬರು");
+        assert_eq!(a.stem("ಬಂದಿದೆ"), "ಬರು");
     }
 
     #[test]
