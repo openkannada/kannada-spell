@@ -652,10 +652,12 @@ fn phonetic(words: Vec<String>) -> Result<()> {
     Ok(())
 }
 
-/// The narrow, medium and broad keys. A word in Latin letters has no narrow key.
+/// The narrow, medium and broad keys. A word in Latin letters has no narrow key. A stray Latin
+/// letter in a Kannada word, as in "ಕನ್ನಡa", is ignored.
 fn phonetic_keys(word: &str) -> [String; 3] {
     use kannada_phonetic::{Level, keys, latin_key};
-    if word.contains(|c: char| c.is_ascii_alphabetic()) {
+    let latin_only = !word.contains(|c| matches!(c, '\u{0C80}'..='\u{0CFF}'));
+    if latin_only && word.contains(|c: char| c.is_ascii_alphabetic()) {
         let latin = |level| latin_key(word, level);
         [String::new(), latin(Level::Medium), latin(Level::Broad)]
     } else {
@@ -876,6 +878,11 @@ mod tests {
         let [narrow, medium, broad] = phonetic_keys("neeru");
         assert_eq!(narrow, "");
         assert_eq!([medium, broad], phonetic_keys("ನೀರು")[1..]);
+    }
+
+    #[test]
+    fn a_kannada_word_with_a_stray_latin_letter_keeps_its_kannada_keys() {
+        assert_eq!(phonetic_keys("ಕನ್ನಡa"), phonetic_keys("ಕನ್ನಡ"));
     }
 
     #[test]
