@@ -2,7 +2,7 @@
 
 A Kannada spelling dictionary for Hunspell, LibreOffice and Firefox, with a morphological analyzer, a stemmer and sound-alike keys built from the same rules.
 
-It accepts 90.0% of the words in held-out Kannada Wikipedia text, where the dictionary Fedora ships (`hunspell-kn` 1.0.3, from 2009) accepts 65.7%. Kannada joins case endings, auxiliaries and the copula to the word before them, so 1 noun has hundreds of written forms (ಮರ, ಮರವನ್ನು, ಮರಗಳಲ್ಲಿ, ಮರವಾಗಿದೆ); this project describes that inflection once, as paradigms with sandhi rules, and generates both the Hunspell affix file and the analyzer from it.
+It accepts 90.1% of the words in held-out Kannada Wikipedia text, where the dictionary Fedora ships (`hunspell-kn` 1.0.3, from 2009) accepts 65.7%. Kannada joins case endings, auxiliaries and the copula to the word before them, so 1 noun has hundreds of written forms (ಮರ, ಮರವನ್ನು, ಮರಗಳಲ್ಲಿ, ಮರವಾಗಿದೆ); this project describes that inflection once, as paradigms with sandhi rules, and generates both the Hunspell affix file and the analyzer from it.
 
 ## Quick start
 
@@ -20,11 +20,11 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 
 | Measure | Packaged (`kn_IN` with both add-ons) | `kn_IN` alone | Fedora `hunspell-kn` 1.0.3 |
 | --- | --- | --- | --- |
-| Held-out tokens accepted | 90.0% | 72.3% | 65.7% |
-| Held-out word types seen 5 or more times, accepted | 91.6% | 63.3% | 40.0% |
+| Held-out tokens accepted | 90.1% | 72.3% | 65.7% |
+| Held-out word types seen 5 or more times, accepted | 91.7% | 63.3% | 40.0% |
 | Sound-alike misspellings accepted, of 5,000 | 3.9% | 3.9% | 0.2% |
 | Typing slips accepted, of 5,000 | 3.5% | 3.3% | 0.1% |
-| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.3%, 97.3% | 83.9%, 97.5% | |
+| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.2%, 97.3% | 83.8%, 97.5% | |
 | Typing slips: intended word first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% | |
 
 The analyzer, on the 196-word gold test set (`data/gold/analyses-test.tsv`) with the packaged dictionary: readings precision 68.0%, recall 73.1%, stem correct 91.8%. The gold analyses were machine-annotated from [docs/tags.md](docs/tags.md) alone, without access to the analyzer or the dictionaries, and a Kannada reader has not checked them yet.

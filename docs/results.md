@@ -19,11 +19,11 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 90.0% | 72.3% |
-| Held-out word types seen 5 or more times, accepted | 91.6% | 63.3% |
+| Held-out tokens accepted | 90.1% | 72.3% |
+| Held-out word types seen 5 or more times, accepted | 91.7% | 63.3% |
 | Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.9% | 3.9% |
 | Typing slips accepted, of 5,000 | 3.5% | 3.3% |
-| Confusions: intended word suggested first, in top 5, of 2,000 | 82.3%, 97.3% | 83.9%, 97.5% |
+| Confusions: intended word suggested first, in top 5, of 2,000 | 82.2%, 97.3% | 83.8%, 97.5% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% |
 
 The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.
@@ -40,7 +40,7 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 90.0% | 91.6% | 3.9% | 3.5% |
+| Packaged, `kn_IN` with both add-ons (this project) | 90.1% | 91.7% | 3.9% | 3.5% |
 | `kn_IN` alone (this project) | 72.3% | 63.3% | 3.9% | 3.3% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |

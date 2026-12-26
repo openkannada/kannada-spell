@@ -58,6 +58,15 @@ fn drop_nouns_as_people(found: &mut Vec<Analysis>) {
     }
 }
 
+/// Drops "sugar" as people addressed: ರೆ also ends ಸಕ್ಕರೆ, "sugar", and ಅಂದರೆ, "that is", and any
+/// other reading is the likelier one.
+fn drop_unlikely_address(found: &mut Vec<Analysis>) {
+    let address = |a: &Analysis| a.tags.ends_with("+voc");
+    if !found.iter().all(address) {
+        found.retain(|a| !address(a));
+    }
+}
+
 /// Classes the guesser may assign to an unknown stem: open noun classes. Unknown words are
 /// mostly names and loanwords; guessing verbs turned names such as ಕಜ್ವಿನಿ into participles.
 const GUESSABLE: &[Class] = &[
@@ -133,6 +142,7 @@ impl Analyzer {
             }
         }
         drop_nouns_as_people(&mut found);
+        drop_unlikely_address(&mut found);
         found.sort();
         found.dedup();
         found
@@ -353,6 +363,21 @@ mod tests {
         assert_eq!(readings(&a, "ಡಾಕ್ಟರಿದ್ದಾರೆ"), ["ಡಾಕ್ಟರ್+n|ಇರು+v+pres.3p"]);
         assert_eq!(a.stem("ಬಂದಿದ್ದಾರೆ"), "ಬರು");
         assert_eq!(a.stem("ಬಂದಿದೆ"), "ಬರು");
+    }
+
+    #[test]
+    fn addressing_people_is_the_last_reading() {
+        let a = Analyzer::new(Lexicon::from_entries([
+            Entry::new("ಸಕ್ಕ", Class::Noun(Declension::Boy)),
+            Entry::new("ಸಕ್ಕರೆ", Class::Noun(Declension::House)),
+            Entry::new("ತಾಳು", Class::Verb),
+            Entry::new("ತಾಳಿದ", Class::Noun(Declension::Boy)),
+            Entry::new("ಮಾನ್ಯ", Class::Noun(Declension::Boy)),
+        ]));
+        assert_eq!(readings(&a, "ಸಕ್ಕರೆ"), ["ಸಕ್ಕರೆ+n"]);
+        assert_eq!(readings(&a, "ತಾಳಿದರೆ"), ["ತಾಳು+v+cond"]);
+        assert_eq!(a.stem("ತಾಳಿದರೆ"), "ತಾಳು");
+        assert_eq!(readings(&a, "ಮಾನ್ಯರೆ"), ["ಮಾನ್ಯ+n+pl+voc"]);
     }
 
     #[test]
