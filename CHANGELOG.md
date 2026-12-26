@@ -23,6 +23,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- `kspell phonetic` gives the medium and broad keys of a Latin word (`kspell phonetic neeru`) without a flag. Before, it printed 3 empty keys unless `--latin` was given; the flag is gone.
 - `dict/kn_IN-wikipedia` no longer holds 6 malformed entries, such as ಏರ್್ಬಸ್ with a doubled virama: induced words must now be well-formed Kannada script.
 - Misspellings that write ೃ as ್ರು (ಕ್ರುಷಿ, ದ್ರುಷ್ಟಿ) now get the right word as the suggestion ([#10](https://github.com/openkannada/kannada-spell/issues/10)).
 - Old Kannada words no longer get a loanword declension, and adjectives no longer take every form of the copula.
