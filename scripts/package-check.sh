@@ -42,7 +42,7 @@ grep -q '<name xlink:href="https://github.com/openkannada/kannada-spell" lang="e
 for f in META-INF/manifest.xml description.xml description-en.txt dictionaries.xcu NOTICE.md; do
   [ -f "$work/oxt/$f" ] || fail "the .oxt has no $f"
 done
-for text in "Open Database License (ODbL)" "opendatacommons.org/licenses/odbl" "Attribution 4.0 International" "Kannada Wikipedia" "Government of Karnataka" "Permission is hereby granted" "Apache License"; do
+for text in "Open Database License (ODbL)" "opendatacommons.org/licenses/odbl" "Attribution 4.0 International" "Kannada Wikipedia" "Government of Karnataka" "UNICODE LICENSE V3" "Permission is hereby granted" "Apache License"; do
   grep -q "$text" "$work/oxt/NOTICE.md" || fail "the .oxt NOTICE.md lacks $text"
   grep -q "$text" "$work/xpi/NOTICE.md" || fail "the .xpi NOTICE.md lacks $text"
 done

@@ -189,6 +189,10 @@ pub struct Induced {
 /// ವಿರುದಧ for ವಿರುದ್ಧ.
 const DROPPED_SIGNS: &[char] = &['ು', 'ಿ', VIRAMA];
 
+const VOWEL_SIGNS: &[char] = &[
+    'ಾ', 'ಿ', 'ೀ', 'ು', 'ೂ', 'ೃ', 'ೆ', 'ೇ', 'ೈ', 'ೊ', 'ೋ', 'ೌ',
+];
+
 /// Every spelling of `word` with 1 of `signs` put back after a bare consonant.
 fn with_a_dropped_sign(word: &str, signs: &[char]) -> Vec<String> {
     let chars: Vec<char> = word.chars().collect();
@@ -256,6 +260,21 @@ fn plausible_verb(root: &str, analyzer: &Analyzer) -> bool {
             .iter()
             .find_map(|maker| root.strip_suffix(maker))
             .is_none_or(|word| akshara_count(word) >= 2 && analyzer.accepts(word))
+}
+
+/// Every spelling of `word` with 1 vowel sign left out or put after a bare consonant.
+fn vowel_sign_slips(word: &str) -> Vec<String> {
+    let chars: Vec<char> = word.chars().collect();
+    let mut out = Vec::new();
+    for i in 0..chars.len() {
+        if is_vowel_sign(chars[i]) {
+            let mut edited = chars.clone();
+            edited.remove(i);
+            out.push(edited.into_iter().collect());
+        }
+    }
+    out.extend(with_a_dropped_sign(word, VOWEL_SIGNS));
+    out
 }
 
 /// True when a word that `known` accepts is at most `steps` confusions from `word`.
@@ -334,7 +353,9 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         if known(&root, &verbs) || !plausible_verb(&root, analyzer) {
             continue;
         }
-        if is_near(&root, 2, &|w| known(w, &verbs)) {
+        let near = is_near(&root, 2, &|w| known(w, &verbs))
+            || vowel_sign_slips(&root).iter().any(|w| known(w, &verbs));
+        if near {
             induced.likely_misspellings += 1;
             continue;
         }
@@ -470,6 +491,8 @@ mod tests {
             Entry::new("ಸಕ್ರಿಯ", Class::Adjective),
             Entry::new("ಪ್ರದರ್ಶನ", Class::Noun(Declension::Tree)),
             Entry::new("ಸಂಬಂಧಿಸು", Class::Verb),
+            Entry::new("ಪ್ರತಿಕ್ರಿಯಿಸು", Class::Verb),
+            Entry::new("ನೆರವೇರಿಸು", Class::Verb),
         ]));
         let train = counts(&[
             ("ಸಕ್ರಿಯಗೊಳಿಸಿ", 9),
@@ -490,6 +513,12 @@ mod tests {
             ("ಸಂಭಂದಿಸಿದ", 9),
             ("ಸಂಭಂದಿಸುವ", 9),
             ("ಸಂಭಂದಿಸಲು", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸಿದ", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸುವ", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸಲು", 9),
+            ("ನೆರೆವೇರಿಸಿದ", 9),
+            ("ನೆರೆವೇರಿಸುವ", 9),
+            ("ನೆರೆವೇರಿಸಲು", 9),
             ("ವೆನಿಸಿದ", 9),
             ("ವೆನಿಸುವ", 9),
             ("ವೆನಿಸಲು", 9),
