@@ -7,6 +7,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ### Added
 
 - The irregular pasts of 5 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು and ಕದ್ದು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
+- ಆಗು and ಇರು joined to ಅಂತೆ, after a verb or a noun: ಮಾಡುವಂತಿಲ್ಲ, ಮಾಡಿದಂತಾಯಿತು, ಮರದಂತಿದೆ. ಕೊಡು joined to a verb takes the perfect: ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ. ಬೇಕು joins ಇರು (ಬೇಕಿದೆ), and ಬಹಳಷ್ಟು, ಕೈಗೆತ್ತು and ಹೊರಗುಳಿ are listed words.
 - More endings on joined verbs: ಮಾಡಿದ್ದೇನು, ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಹೇಳಿರುವುದಾಗಿ, ಒಳಗೊಂಡಿರುವುದಲ್ಲದೆ, ಉಳಿಸಿಕೊಳ್ಳಬೇಕೆಂದು, ಉಳಿಸಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ, ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ.
 - `kspell induce` learns verbs that end in a known verb: ಕಂಡುಹಿಡಿ, ರದ್ದುಮಾಡು, ಮರೆತುಹೋಗು, ದೂರವಿಡು, ಕರೆದೊಯ್ಯು. ಮಾತನಾಡು is in the closed-class list, and any verb takes ಕೊಡು, "for someone" (ಮಾಡಿಕೊಡಿ, ಹುಡುಕಿಕೊಟ್ಟರು).
 - Words written joined to a noun: ಇರು in more forms (ಮರವಿರುವ, ಮರವಿದ್ದರೆ, ಮರವಿಲ್ಲದೆ), ಒಂದು and ಒಬ್ಬ (ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ), ಉಳ್ಳ, ಎಲ್ಲ, ಉಂಟು and ಏನು, the accusative with ಆಗಿ (ಮರವನ್ನಾಗಿ), and the endings of ನಗರದತ್ತ, ದೇಶದಾದ್ಯಂತ, ಮರದೊಡನೆ, ಮನೆಯೊಳಗಿನ and ಮರದವರೆಗಿನ.
@@ -35,7 +36,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Plurals of family words take the endings of people: ಅಣ್ಣಂದಿರ, ತಮ್ಮಂದಿರ and ಅಕ್ಕಂದಿರ were marked as mistakes, and ಅಣ್ಣಂದಿರಿನ was accepted.
 - 7 pieces of words are no longer accepted: ತಮ್ಮನ್, ನಂತ್, ನಿಂದ್, ಯರ್, ರಿಂದ್, ವಡೋದ and ವುಂಟ್.
 - 1,112 verbs in Alar that end in an irregular verb now conjugate like it. The checker marked ಹೊರಬಿದ್ದಿದೆ, ಹದಗೆಟ್ಟಿದೆ and ಮೀಸಲಿಟ್ಟಿದೆ, and accepted ಹೆಸರಿಡಿದ for ಹೆಸರಿಟ್ಟ.
-- `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.
+- `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಆದ್), or one with 2 vowel signs in a row (ಸಾಧ್ಯತೆಯಿು, ನಾನಿು), so the checker now marks those.
 - `kspell phonetic` reads a Kannada word with a stray Latin letter, such as "ಕನ್ನಡa", as Kannada. Before, it gave only the key of the Latin letter.
 - `kspell phonetic` gives the medium and broad keys of a Latin word (`kspell phonetic neeru`) without a flag. Before, it printed 3 empty keys unless `--latin` was given; the flag is gone.
 - `dict/kn_IN-wikipedia` no longer holds 6 malformed entries, such as ಏರ್್ಬಸ್ with a doubled virama: induced words must now be well-formed Kannada script.

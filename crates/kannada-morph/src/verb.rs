@@ -6,7 +6,7 @@
 use std::sync::OnceLock;
 
 use crate::form::{Form, extend};
-use crate::noun::{CLITICS, Declension, cases, fused_existential, predicates};
+use crate::noun::{CLITICS, Declension, after_similes, cases, fused_existential, predicates};
 use crate::sandhi::{Junction, join};
 use crate::script::{akshara_count, vowel_sign};
 
@@ -510,9 +510,9 @@ fn spell(verb: &IrregularVerb, prefix: &str, initial: Option<char>) -> Stems {
 enum Depth {
     /// As [`Depth::Base`], and no quotative either: the forms of ಎನ್ನು itself.
     Quoted,
-    /// No auxiliaries. The forms of ಇರು, ಎನ್ನು, ಕೊಳ್ಳು, ಬಿಡು and ಕೊಡು when they are fused to another word.
+    /// No auxiliaries. The forms of ಇರು and ಬಿಡು when they are fused to another word.
     Base,
-    /// Only ಇರು. Used for the copula ಆಗು, whose fused forms include ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
+    /// Only ಇರು. The fused forms of ಆಗು, ಕೊಳ್ಳು, ಕೊಡು and ಪಡು, such as ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
     Copula,
     /// Every auxiliary: perfect, progressive, reflexive, completive, passive. The forms of ordinary verbs.
     Full,
@@ -609,10 +609,11 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
 fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(root, root_junction(root));
     let mut forms = vec![host.clone().tagged("+imp.2s")];
-    forms.extend(with_clause_ends(
-        extend(std::slice::from_ref(&host), ROOT_ENDINGS),
-        depth,
-    ));
+    let endings = extend(std::slice::from_ref(&host), ROOT_ENDINGS);
+    if matches!(depth, Depth::Copula | Depth::Full) {
+        forms.extend(after_similes(&endings));
+    }
+    forms.extend(with_clause_ends(endings, depth));
     // The short plural imperative is standard only for roots in "ು": ಮಾಡಿ, but ಬರೆಯಿರಿ.
     if root.ends_with('ು') {
         forms.extend(host.then("ಇ", "+imp.2p"));
@@ -665,7 +666,12 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
 
 fn past_forms(past: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(past, Junction::Elide);
-    let mut forms = with_clause_ends(extend(std::slice::from_ref(&host), PAST_ENDINGS), depth);
+    let endings = extend(std::slice::from_ref(&host), PAST_ENDINGS);
+    let mut forms = Vec::new();
+    if matches!(depth, Depth::Copula | Depth::Full) {
+        forms.extend(after_similes(&endings));
+    }
+    forms.extend(with_clause_ends(endings, depth));
     // The bare stem also ends a sentence as "he did" (ಅವನು ಮಾಡಿದ), but not in a fused auxiliary.
     if depth == Depth::Full {
         forms.push(host.clone().tagged("+past.3sm"));
@@ -774,12 +780,12 @@ pub fn participle_stem_forms(participle: &str) -> Vec<Form> {
 }
 
 /// The auxiliaries fused to a participle or an infinitive, with the depth each is built to and
-/// whether its command forms are left out. ಕೊಳ್ಳು takes the perfect itself
-/// (ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ); the passive ಪಡು has no imperative or hortative (no ಮಾಡಲ್ಪಡು).
+/// whether its command forms are left out. ಕೊಳ್ಳು and ಕೊಡು take the perfect themselves
+/// (ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ, ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ); the passive ಪಡು has no imperative or hortative (no ಮಾಡಲ್ಪಡು).
 const AUXILIARIES: &[(&str, Depth, bool)] = &[
     ("ಕೊಳ್ಳು", Depth::Copula, false),
     ("ಬಿಡು", Depth::Base, false),
-    ("ಕೊಡು", Depth::Base, false),
+    ("ಕೊಡು", Depth::Copula, false),
     ("ಪಡು", Depth::Copula, true),
 ];
 
@@ -995,6 +1001,7 @@ mod tests {
             ("ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ", "+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+pres.3sm"),
             ("ಮಾಡಿಕೊಡಿ", "+cp|ಕೊಡು+v+imp.2p"),
             ("ಮಾಡಿಕೊಟ್ಟರು", "+cp|ಕೊಡು+v+past.3p"),
+            ("ಮಾಡಿಕೊಟ್ಟಿದೆ", "+cp|ಕೊಡು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡಲ್ಪಟ್ಟಿತು", "+pass|ಪಡು+v+past.3sn"),
             ("ಮಾಡಲ್ಪಟ್ಟಿದೆ", "+pass|ಪಡು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
@@ -1093,6 +1100,20 @@ mod tests {
         }
         assert!(!forms.iter().any(|f| f.text == "ಮಾಡುವಿಕೆಯೇನು"));
         assert!(!quotative().iter().any(|f| f.text == "ಎನ್ನುವುದಾಗಿ"));
+    }
+
+    #[test]
+    fn to_be_and_to_become_join_so_that() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವಂತಿಲ್ಲ", "+sim|ಇರು+v+neg"),
+            ("ಮಾಡುವಂತಿದೆ", "+sim|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಿದಂತಾಯಿತು", "+sim|ಆಗು+v+past.3sn"),
+            ("ಮಾಡದಂತಿರಬೇಕು", "+rel.neg+sim|ಇರು+v+deb"),
+            ("ಮಾಡಿಕೊಳ್ಳುವಂತಿಲ್ಲ", "+cp|ಕೊಳ್ಳು+v+sim|ಇರು+v+neg"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
     }
 
     #[test]

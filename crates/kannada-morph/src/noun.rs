@@ -504,6 +504,64 @@ const AFTER_GENITIVE: &[(&str, &str)] = &[
     ("ವರೆಗೂ", "+term+also"),
 ];
 
+/// What joins ಅಂತೆ, "like" or "so that", after a noun or a verb: ಹೂವಿನಂತಿರುವ, ಮಾಡುವಂತಿಲ್ಲ,
+/// ಮಾಡಿದಂತಾಯಿತು. Each occurs at least 20 times in Kannada Wikipedia and Wikisource.
+const AFTER_SIMILE: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಆಗಿತ್ತು", "|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಆಗಿವೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಆಗಲಿ", "|ಆಗು+v+hort"),
+    ("ಆಗಲು", "|ಆಗು+v+inf"),
+    ("ಆಗಬಹುದು", "|ಆಗು+v+perm"),
+    ("ಆಗಬೇಕು", "|ಆಗು+v+deb"),
+    ("ಆಗುತ್ತದೆ", "|ಆಗು+v+npst.3sn"),
+    ("ಆಗುತ್ತವೆ", "|ಆಗು+v+npst.3pn"),
+    ("ಆಗುತ್ತಿತ್ತು", "|ಆಗು+v+simul|ಇರು+v+past.3sn"),
+    ("ಆಗುವುದು", "|ಆಗು+v+vn"),
+    ("ಆಗುವುದಿಲ್ಲ", "|ಆಗು+v+npst.neg"),
+    ("ಆದ", "|ಆಗು+v+rel.past"),
+    ("ಆದರು", "|ಆಗು+v+past.3p"),
+    ("ಆದರೆ", "|ಆಗು+v+cond"),
+    ("ಆದವು", "|ಆಗು+v+past.3pn"),
+    ("ಆದಾಗ", "|ಆಗು+v+when"),
+    ("ಆಯಿತು", "|ಆಗು+v+past.3sn"),
+    ("ಇದೆ", "|ಇರು+v+pres.3sn"),
+    ("ಇವೆ", "|ಇರು+v+pres.3pn"),
+    ("ಇತ್ತು", "|ಇರು+v+past.3sn"),
+    ("ಇದ್ದ", "|ಇರು+v+rel.past"),
+    ("ಇದ್ದರೂ", "|ಇರು+v+conc"),
+    ("ಇದ್ದರೆ", "|ಇರು+v+cond"),
+    ("ಇದ್ದವು", "|ಇರು+v+past.3pn"),
+    ("ಇದ್ದು", "|ಇರು+v+cp"),
+    ("ಇರಬಹುದು", "|ಇರು+v+perm"),
+    ("ಇರಬಾರದು", "|ಇರು+v+proh"),
+    ("ಇರಬೇಕು", "|ಇರು+v+deb"),
+    ("ಇರಲಿ", "|ಇರು+v+hort"),
+    ("ಇರಲಿಲ್ಲ", "|ಇರು+v+past.neg"),
+    ("ಇರಲು", "|ಇರು+v+inf"),
+    ("ಇರುತ್ತದೆ", "|ಇರು+v+npst.3sn"),
+    ("ಇರುತ್ತವೆ", "|ಇರು+v+npst.3pn"),
+    ("ಇರುವ", "|ಇರು+v+rel.npst"),
+    ("ಇರುವುದರಿಂದ", "|ಇರು+v+vn+ins"),
+    ("ಇರುವುದಿಲ್ಲ", "|ಇರು+v+npst.neg"),
+    ("ಇರುವುದು", "|ಇರು+v+vn"),
+    ("ಇಲ್ಲ", "|ಇರು+v+neg"),
+];
+
+/// The words of [`AFTER_SIMILE`] joined to each form of `forms` that ends in ಅಂತೆ.
+pub(crate) fn after_similes(forms: &[Form]) -> Vec<Form> {
+    let similes: Vec<Form> = forms
+        .iter()
+        .filter(|f| f.tags.ends_with("+sim"))
+        .map(|f| Form {
+            next: Junction::Elide,
+            ..f.clone()
+        })
+        .collect();
+    extend(&similes, AFTER_SIMILE)
+}
+
 /// The words written joined to a noun: ವ್ಯವಸ್ಥೆಯೊಂದು, ಅಂಶವುಳ್ಳ, ನಗರದತ್ತ, ಅವುಗಳಲ್ಲೊಂದು.
 fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec<Form> {
     let after_case = |case: &str, endings| {
@@ -520,6 +578,7 @@ fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec
     let mut forms = after_case("+acc", AFTER_ACCUSATIVE);
     forms.extend(after_case("+dat", AFTER_DATIVE));
     forms.extend(after_case("+loc", AFTER_LOCATIVE));
+    forms.extend(after_similes(host_cases));
     forms.extend(
         after_case("+gen", AFTER_GENITIVE)
             .into_iter()
@@ -857,6 +916,8 @@ mod tests {
             ("ಮರವಿದ್ದರೂ", "|ಇರು+v+conc"),
             ("ಮರವಿದ್ದಾಗ", "|ಇರು+v+when"),
             ("ಮರವಿರುವಂತೆ", "|ಇರು+v+sim"),
+            ("ಮರದಂತಿದೆ", "+sim|ಇರು+v+pres.3sn"),
+            ("ಮರಗಳಂತಾಯಿತು", "+pl+sim|ಆಗು+v+past.3sn"),
             ("ಮರವಿರಬಹುದು", "|ಇರು+v+perm"),
             ("ಮರವಿರಬೇಕು", "|ಇರು+v+deb"),
             ("ಮರವಿರುವುದು", "|ಇರು+v+vn"),

@@ -435,8 +435,11 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         verbs.insert(root);
     }
     let nouns = by_support(&unknown, analyzer, |stem, rule| {
-        (INDUCIBLE.contains(&rule.class) && akshara_count(stem) >= 2 && shows_a_noun(rule))
-            .then(|| (stem.to_string(), rule.class))
+        (INDUCIBLE.contains(&rule.class)
+            && akshara_count(stem) >= 2
+            && is_clean(stem)
+            && shows_a_noun(rule))
+        .then(|| (stem.to_string(), rule.class))
     });
     for ((stem, class), ids) in nouns {
         let fresh: Vec<u32> = ids
@@ -606,6 +609,15 @@ mod tests {
             "{:?}",
             induced.stems
         );
+    }
+
+    #[test]
+    fn a_malformed_stem_is_not_learned() {
+        let analyzer = Analyzer::new(Lexicon::from_entries([]));
+        let forms = ["", "ದ", "ದೆ"].map(|end| format!("ಸಾಧ್ಯತೆಯಿಲ್ಲ{end}"));
+        let train = counts(&forms.each_ref().map(|form| (form.as_str(), 9)));
+        let stems = induce(&analyzer, &Evidence::of(&train)).stems;
+        assert!(stems.iter().all(|e| is_clean(&e.stem)), "{stems:?}");
     }
 
     #[test]

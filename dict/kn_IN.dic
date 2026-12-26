@@ -1,4 +1,4 @@
-144059
+144071
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -43825,6 +43825,7 @@
 ಕೈಗೆಟ್ಟು/Vc st:ಕೈಗೆಡು po:v
 ಕೈಗೆಡು/Vr po:v
 ಕೈಗೆಣ್ಣು/Nu po:n
+ಕೈಗೆತ್ತು/Vb po:v
 ಕೈಗೆಯಿಸು/Vb po:v
 ಕೈಗೆಯ್ಸು/Vb po:v
 ಕೈಗೆಲಸ/Na po:n
@@ -98277,6 +98278,8 @@
 ಬಹಲಿಕೆ/Ne po:n
 ಬಹಲು/Nu po:n
 ಬಹಳ/Px po:adv
+ಬಹಳಷ್ಟು/Px po:det
+ಬಹಳಷ್ಟು/Nu po:n
 ಬಹಳಿಕೆ/Ne po:n
 ಬಹಳಿತ/Aj po:adj
 ಬಹಳಿಸು/Vb po:v
@@ -101848,6 +101851,14 @@
 ಬೇಕಾಯ್ದೆಶೀರ/Aj po:adj
 ಬೇಕಾಯ್ದೆಶೀರ/Na po:n
 ಬೇಕಿ/Ne po:n
+ಬೇಕಿತ್ತು/Px st:ಬೇಕು po:v is:|ಇರು+v+past.3sn
+ಬೇಕಿದೆ/Px st:ಬೇಕು po:v is:|ಇರು+v+pres.3sn
+ಬೇಕಿದ್ದ st:ಬೇಕು po:v is:|ಇರು+v+rel.past
+ಬೇಕಿದ್ದರೂ st:ಬೇಕು po:v is:|ಇರು+v+conc
+ಬೇಕಿದ್ದರೆ st:ಬೇಕು po:v is:|ಇರು+v+cond
+ಬೇಕಿರಲಿಲ್ಲ/Px st:ಬೇಕು po:v is:|ಇರು+v+past.neg
+ಬೇಕಿರುವ st:ಬೇಕು po:v is:|ಇರು+v+rel.npst
+ಬೇಕಿಲ್ಲ/Px st:ಬೇಕು po:v is:|ಇರು+v+neg
 ಬೇಕು po:v
 ಬೇಕೂಪ/Na po:n
 ಬೇಕೂಫ/Na po:n
@@ -143537,6 +143548,7 @@
 ಹೊರಗಣ/Na po:n
 ಹೊರಗಣಿಸು/Vb po:v
 ಹೊರಗು/Nu po:n
+ಹೊರಗುಳಿ/Vb po:v
 ಹೊರಗೆ/Px po:postp
 ಹೊರಗೆಡವು/Vb po:v
 ಹೊರಗೆಡಹು/Vb po:v
