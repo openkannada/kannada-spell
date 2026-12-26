@@ -38,11 +38,11 @@ impl Analysis {
             .flatten()
     }
 
-    /// The tags of ಇರು joined to a verb's participle: "+pres.3p" in ಬಂದಿದ್ದಾರೆ, "they have come".
+    /// The tags of ಇರು joined to a verb: "+pres.3p" in ಬಂದಿದ್ದಾರೆ, "they have come", ಬರಲಿದ್ದಾರೆ,
+    /// "they will come", and "+past.3p" in ಕಾಣದಿದ್ದರು, "they did not see".
     fn verb_has(&self) -> Option<&str> {
-        (self.pos == "v")
-            .then(|| self.tags.strip_prefix("+cp|ಇರು+v"))
-            .flatten()
+        let (form, has) = self.tags.split_once("|ಇರು+v")?;
+        (self.pos == "v" && matches!(form, "+cp" | "+inf" | "+neg.cp")).then_some(has)
     }
 }
 
@@ -169,7 +169,8 @@ impl Analyzer {
     }
 
     /// The lemma of `word`: from the analysis with the longest stem, or a guess, or the word itself.
-    /// On a tie, "has come" wins over "is a strike" for ಬಂದಿದೆ.
+    /// "Those who came" wins over a longer noun ಬಂದವ. On a tie, "has come" wins over "is a strike"
+    /// for ಬಂದಿದೆ, and "their" over "younger brother" for ತಮ್ಮ.
     pub fn stem(&self, word: &str) -> String {
         let mut analyses = self.analyze(word);
         if analyses.is_empty() {
@@ -179,8 +180,10 @@ impl Analyzer {
             .into_iter()
             .max_by_key(|a| {
                 (
+                    a.pos == "v" && a.tags.starts_with("+ag"),
                     a.stem.chars().count(),
                     a.noun_is().is_none(),
+                    a.pos == "pron",
                     std::cmp::Reverse(a.tags.len()),
                 )
             })
@@ -335,9 +338,14 @@ mod tests {
             Entry::new("ಬಂದ್", Class::Noun(Declension::Loan)),
             Entry::new("ಡಾಕ್ಟರ್", Class::Noun(Declension::Loan)),
             come("ಬಂದು", Class::VerbParticiple),
+            Entry::new("ಕಾಣು", Class::Verb),
+            Entry::new("ಕಾಣಲು", Class::Noun(Declension::Forest)),
+            Entry::new("ಕಾಣದು", Class::Noun(Declension::Forest)),
         ]));
         assert_eq!(readings(&a, "ಬಂದಿದ್ದಾರೆ"), ["ಬರು+v+cp|ಇರು+v+pres.3p"]);
         assert_eq!(readings(&a, "ಬಂದಿದ್ದರು"), ["ಬರು+v+cp|ಇರು+v+past.3p"]);
+        assert_eq!(readings(&a, "ಕಾಣಲಿದ್ದಾರೆ"), ["ಕಾಣು+v+inf|ಇರು+v+pres.3p"]);
+        assert_eq!(readings(&a, "ಕಾಣದಿದ್ದರು"), ["ಕಾಣು+v+neg.cp|ಇರು+v+past.3p"]);
         assert_eq!(
             readings(&a, "ಬಂದಿದೆ"),
             ["ಬಂದ್+n|ಇರು+v+pres.3sn", "ಬರು+v+cp|ಇರು+v+pres.3sn"]
@@ -345,6 +353,26 @@ mod tests {
         assert_eq!(readings(&a, "ಡಾಕ್ಟರಿದ್ದಾರೆ"), ["ಡಾಕ್ಟರ್+n|ಇರು+v+pres.3p"]);
         assert_eq!(a.stem("ಬಂದಿದ್ದಾರೆ"), "ಬರು");
         assert_eq!(a.stem("ಬಂದಿದೆ"), "ಬರು");
+    }
+
+    #[test]
+    fn stem_prefers_the_common_reading() {
+        let form = |stem, lemma: &str, class, pos: &str, tags: &str| Entry {
+            lemma: lemma.into(),
+            pos: pos.into(),
+            tags: tags.into(),
+            ..Entry::new(stem, class)
+        };
+        let brother = Class::Noun(Declension::Boy);
+        let a = Analyzer::new(Lexicon::from_entries([
+            Entry::new("ತಮ್ಮ", brother),
+            form("ತಮ್ಮ", "ತಾವು", Class::Fixed, "pron", "+gen"),
+            Entry::new("ಬಂದವ", brother),
+            form("ಬಂದ", "ಬರು", Class::VerbPast, "v", ""),
+        ]));
+        assert_eq!(a.stem("ತಮ್ಮ"), "ತಾವು");
+        assert_eq!(a.stem("ತಮ್ಮನಿಗೆ"), "ತಮ್ಮ");
+        assert_eq!(a.stem("ಬಂದವರು"), "ಬರು");
     }
 
     #[test]

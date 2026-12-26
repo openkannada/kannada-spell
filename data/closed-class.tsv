@@ -436,6 +436,9 @@
 ಒಳಗೆ	Px	ಒಳಗೆ	postp
 ಹೊರಗೆ	Px	ಹೊರಗೆ	postp
 ಹತ್ತಿರ	Px	ಹತ್ತಿರ	postp
+ಹತ್ತಿರದ	Fx	ಹತ್ತಿರ	postp	+gen
+ಹತ್ತಿರದಲ್ಲಿ	Px	ಹತ್ತಿರ	postp	+loc
+ಹತ್ತಿರಕ್ಕೆ	Px	ಹತ್ತಿರ	postp	+dat
 ಜೊತೆ	Px	ಜೊತೆ	postp
 ಜೊತೆಗೆ	Px	ಜೊತೆ	postp	+dat
 ವಿರುದ್ಧ	Px	ವಿರುದ್ಧ	postp

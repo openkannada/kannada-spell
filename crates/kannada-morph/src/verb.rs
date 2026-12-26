@@ -385,6 +385,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಕೆಡು", &["ಕೆಟ್ಟ"], &["ಕೆಟ್ಟು"], &["ಕೆಟ್ಟಿತು"]),
     irregular("ಸಾಯು", &["ಸತ್ತ"], &["ಸತ್ತು"], &["ಸತ್ತಿತು"]),
     irregular("ಅಳು", &["ಅತ್ತ"], &["ಅತ್ತು"], &["ಅತ್ತಿತು"]),
+    // ಉಳಿದ is a form of ಉಳಿ, "to remain".
+    irregular("ಉಳು", &["ಉತ್ತ"], &["ಉತ್ತು"], &["ಉತ್ತಿತು"]),
     irregular("ಬೀಳು", &["ಬಿದ್ದ"], &["ಬಿದ್ದು"], &["ಬಿದ್ದಿತು"]),
     irregular("ಏಳು", &["ಎದ್ದ"], &["ಎದ್ದು"], &["ಎದ್ದಿತು"]),
     irregular("ಕೀಳು", &["ಕಿತ್ತ"], &["ಕಿತ್ತು"], &["ಕಿತ್ತಿತು"]),
@@ -1023,6 +1025,7 @@ mod tests {
             ("ಹೊರಹೊರಡು", "ಹೊರಹೊರಟರು"),
             ("ಮೇಯು", "ಮೇಯ್ದರು"),
             ("ಹೆರು", "ಹೆತ್ತರು"),
+            ("ಉಳು", "ಉತ್ತರು"),
             ("ಕದಿ", "ಕದ್ದರು"),
         ] {
             let stems = irregular_stems(root).unwrap();
@@ -1336,7 +1339,7 @@ mod tests {
 
     #[test]
     fn irregular_verb_count_matches_the_readme() {
-        assert_eq!(IRREGULAR_VERBS.len(), 49);
+        assert_eq!(IRREGULAR_VERBS.len(), 50);
     }
 
     #[test]

@@ -437,12 +437,64 @@ mod tests {
             "ನೀನಿನ್ನೂ",
             "ಹೇಗಿರಬೇಕೆಂಬುದನ್ನು",
             "ವಡೋದರಾದಲ್ಲಿ",
+            "ವಡೋದರಾದಿಂದ",
+            "ದೊರೆಯುವಂತಾದುದರಿಂದ",
             "ಹೊರಟನಾದರೂ",
             "ಹೆತ್ತವರೊಂದಿಗಿನ",
         ] {
             assert!(analyzer.accepts(form), "{form}");
         }
         assert!(!analyzer.accepts("ಅಣ್ಣಂದಿರಿನ"));
+        for near in ["ಹತ್ತಿರದ", "ಹತ್ತಿರದಲ್ಲಿ", "ಹತ್ತಿರದಲ್ಲಿಯೇ", "ಹತ್ತಿರಕ್ಕೆ"]
+        {
+            assert!(analyzer.accepts(near), "{near}");
+            assert_eq!(analyzer.stem(near), "ಹತ್ತಿರ");
+        }
+    }
+
+    /// "Has come", ಬಂದಿದ್ದಾರೆ, also fits a noun ಬಂದು or ಬಂದ್ joined to "they are".
+    #[test]
+    fn past_forms_of_irregular_verbs_win_over_nouns_spelled_like_them() {
+        let noun = |stem: String, declension| Entry::new(&stem, Class::Noun(declension));
+        let without_vowel = |past: &str| past[..past.len() - 'ು'.len_utf8()].to_string();
+        let mut entries = Vec::new();
+        for verb in IRREGULAR_VERBS {
+            let stems = irregular_stems(verb.root).unwrap();
+            entries.extend(irregular_entries(&stems));
+            for past in &stems.participle {
+                entries.push(noun(past.clone(), Declension::Forest));
+                entries.push(noun(
+                    format!("{}{VIRAMA}", without_vowel(past)),
+                    Declension::Loan,
+                ));
+            }
+            entries.extend(
+                stems
+                    .past
+                    .iter()
+                    .map(|past| noun(format!("{past}ವ"), Declension::Boy)),
+            );
+        }
+        let analyzer = Analyzer::new(Lexicon::from_entries(entries));
+        for verb in IRREGULAR_VERBS {
+            for past in verb.participle {
+                for are in ["ಿದ್ದಾರೆ", "ಿದ್ದರು"] {
+                    let word = without_vowel(past) + are;
+                    let found = analyzer.analyze(&word);
+                    assert!(found.iter().any(|a| a.lemma == verb.root), "{word}");
+                    assert!(found.iter().all(|a| a.pos == "v"), "{word}: {found:?}");
+                }
+            }
+            let has_come = verb.participle.iter().map(|p| without_vowel(p) + "ಿದೆ");
+            let who_came = verb.past.iter().map(|past| format!("{past}ವರು"));
+            for word in has_come.chain(who_came) {
+                let stem = analyzer.stem(&word);
+                assert!(
+                    IRREGULAR_VERBS.iter().any(|v| v.root == stem),
+                    "{word}: {stem}"
+                );
+            }
+        }
     }
 
     #[test]
