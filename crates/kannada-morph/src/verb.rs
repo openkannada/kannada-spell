@@ -6,7 +6,7 @@
 use std::sync::OnceLock;
 
 use crate::form::{Form, extend};
-use crate::noun::{CLITICS, Declension, cases, fused_existential, predicates};
+use crate::noun::{CLITICS, Declension, after_similes, cases, fused_existential, predicates};
 use crate::sandhi::{Junction, join};
 use crate::script::{akshara_count, vowel_sign};
 
@@ -203,6 +203,8 @@ const PAST_ENDINGS: &[(&str, &str)] = &[
     ("ಆಗ", "+when"),
     ("ಅಂತೆ", "+sim"),
     ("ಅಂತೆಯೇ", "+sim+emph"),
+    ("ಅಂತೆಲ್ಲ", "+sim|ಎಲ್ಲ+pron"),
+    ("ಅಂತೆಲ್ಲಾ", "+sim|ಎಲ್ಲ+pron"),
     ("ಅಂತಹ", "+like"),
     ("ಅಂಥ", "+like"),
     ("ಅನಂತರ", "+after"),
@@ -224,6 +226,72 @@ const PAST_NOUNS: &[(&str, &str, Declension)] = &[
     ("ಅವನು", "+ag.past.3sm", Declension::Plural),
     ("ಅವಳು", "+ag.past.3sf", Declension::Plural),
     ("ಅವರು", "+ag.past.3p", Declension::Plural),
+];
+
+/// What a fused auxiliary's modal takes: ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ, ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು, ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ.
+const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಆದ", "|ಆಗು+v+rel.past"),
+    ("ಆದರೆ", "|ಆಗು+v+cond"),
+    ("ಆದರೂ", "|ಆಗು+v+conc"),
+    ("ಆಯಿತು", "|ಆಗು+v+past.3sn"),
+    ("ಆಗುತ್ತದೆ", "|ಆಗು+v+npst.3sn"),
+    ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಆಗಿತ್ತು", "|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಆಗಿಲ್ಲ", "|ಆಗು+v+cp|ಇರು+v+neg"),
+    ("ಆಗಿರುತ್ತದೆ", "|ಆಗು+v+cp|ಇರು+v+npst.3sn"),
+    ("ಆಗಿದ್ದು", "|ಆಗು+v+cp|ಇರು+v+cp"),
+    ("ಆಗಿರುವ", "|ಆಗು+v+cp|ಇರು+v+rel.npst"),
+    ("ಆದುದು", "|ಆಗು+v+vn.past"),
+    ("ಆದದ್ದು", "|ಆಗು+v+vn.past"),
+    ("ಆಗುತ್ತಿತ್ತು", "|ಆಗು+v+simul|ಇರು+v+past.3sn"),
+    ("ಇದೆ", "|ಇರು+v+pres.3sn"),
+    ("ಇತ್ತು", "|ಇರು+v+past.3sn"),
+    ("ಇರುವ", "|ಇರು+v+rel.npst"),
+    ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
+    ("ಎಂದು", "|ಎನ್ನು+v+cp"),
+    ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
+    ("ಎಂಬ", "|ಎನ್ನು+v+rel.npst"),
+    ("ಎಂಬುದು", "|ಎನ್ನು+v+vn"),
+    ("ಎಂಬುದನ್ನು", "|ಎನ್ನು+v+vn+acc"),
+];
+
+/// What a fused auxiliary's ಉವುದು takes: ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಮಾಡಿರುವುದಲ್ಲದೆ.
+const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಆಗಿಯೂ", "|ಆಗು+v+cp+also"),
+    ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಎಂದು", "|ಎನ್ನು+v+cp"),
+    ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
+];
+
+/// The forms of ಆಗು in the passive of ಕೊಳ್ಳು and ಕೊಡು, as in ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು and ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ.
+/// Each occurs at least 8 times in Kannada Wikipedia and Wikisource.
+const FUSED_PASSIVE_TAGS: &[&str] = &[
+    "+past.3sn",
+    "+past.neg",
+    "+npst.3sn",
+    "+npst.neg",
+    "+rel.past",
+    "+rel.npst",
+    "+rel.neg",
+    "+neg.cp",
+    "+neg.3sn",
+    "+vn",
+    "+cp",
+    "+cp|ಇರು+v+cp",
+    "+cp|ಇರು+v+neg",
+    "+cp|ಇರು+v+npst.3sn",
+    "+cp|ಇರು+v+past.3sn",
+    "+cp|ಇರು+v+pres.3sn",
+    "+cp|ಇರು+v+rel.npst",
+    "+cp|ಇರು+v+rel.past",
+    "+simul|ಇರು+v+past.3sn",
+    "+cp|ಇರು+v+pres.3sn|ಎನ್ನು+v+cp",
+    "+simul|ಇರು+v+pres.3sn",
+    "+simul|ಇರು+v+rel.past",
 ];
 
 /// A verb whose past stem or participle does not follow the regular pattern.
@@ -303,6 +371,7 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
             ("ಇದ್ದಕ್ಕೆ", "+vn.past+dat"),
             ("ಇದ್ದಕ್ಕಾಗಿ", "+vn.past+purp"),
             ("ಇದ್ದರಿಂದ", "+vn.past+ins"),
+            ("ಇದ್ದೇನು", "+vn.past|ಏನು+pron"),
         ],
         nouns: &[],
     },
@@ -316,6 +385,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಕೆಡು", &["ಕೆಟ್ಟ"], &["ಕೆಟ್ಟು"], &["ಕೆಟ್ಟಿತು"]),
     irregular("ಸಾಯು", &["ಸತ್ತ"], &["ಸತ್ತು"], &["ಸತ್ತಿತು"]),
     irregular("ಅಳು", &["ಅತ್ತ"], &["ಅತ್ತು"], &["ಅತ್ತಿತು"]),
+    // ಉಳಿದ is a form of ಉಳಿ, "to remain".
+    irregular("ಉಳು", &["ಉತ್ತ"], &["ಉತ್ತು"], &["ಉತ್ತಿತು"]),
     irregular("ಬೀಳು", &["ಬಿದ್ದ"], &["ಬಿದ್ದು"], &["ಬಿದ್ದಿತು"]),
     irregular("ಏಳು", &["ಎದ್ದ"], &["ಎದ್ದು"], &["ಎದ್ದಿತು"]),
     irregular("ಕೀಳು", &["ಕಿತ್ತ"], &["ಕಿತ್ತು"], &["ಕಿತ್ತಿತು"]),
@@ -337,7 +408,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     },
     irregular("ಅನ್ನು", &["ಅಂದ"], &["ಅಂದು"], &["ಅಂದಿತು"]),
     irregular("ಕೊಳ್ಳು", &["ಕೊಂಡ"], &["ಕೊಂಡು"], &["ಕೊಂಡಿತು"]),
-    irregular("ನಿಲ್ಲು", &["ನಿಂತ"], &["ನಿಂತು"], &["ನಿಂತಿತು"]),
+    // The older past ನಿಂದ is left out: the ending of ಅವನಿಂದ, written apart, looks the same.
+    irregular("ನಿಲ್ಲು", &["ನಿಂತ"], &["ನಿಂತು", "ನಿಂದು"], &["ನಿಂತಿತು"]),
     irregular("ಗೆಲ್ಲು", &["ಗೆದ್ದ"], &["ಗೆದ್ದು"], &["ಗೆದ್ದಿತು"]),
     irregular("ಕೊಲ್ಲು", &["ಕೊಂದ"], &["ಕೊಂದು"], &["ಕೊಂದಿತು"]),
     irregular("ಕೂರು", &["ಕೂತ"], &["ಕೂತು"], &["ಕೂತಿತು"]),
@@ -355,6 +427,11 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಹೊಯ್ಯು", &["ಹೊಯ್ದ"], &["ಹೊಯ್ದು"], &["ಹೊಯ್ದಿತು"]),
     irregular("ತೊಯ್ಯು", &["ತೊಯ್ದ"], &["ತೊಯ್ದು"], &["ತೊಯ್ದಿತು"]),
     irregular("ಕಾಯು", &["ಕಾದ"], &["ಕಾದು"], &["ಕಾಯಿತು"]),
+    irregular("ಹಾಯು", &["ಹಾಯ್ದ", "ಹಾದ"], &["ಹಾಯ್ದು", "ಹಾದು"], &["ಹಾಯಿತು"]),
+    irregular("ಮೇಯು", &["ಮೇಯ್ದ", "ಮೇದ"], &["ಮೇಯ್ದು", "ಮೇದು"], &["ಮೇಯಿತು"]),
+    irregular("ಹೊರಡು", &["ಹೊರಟ"], &["ಹೊರಟು"], &["ಹೊರಟಿತು"]),
+    irregular("ಹೆರು", &["ಹೆತ್ತ"], &["ಹೆತ್ತು"], &["ಹೆತ್ತಿತು"]),
+    irregular("ಕದಿ", &["ಕದ್ದ"], &["ಕದ್ದು"], &["ಕದಿಯಿತು"]),
     irregular("ಸಲ್ಲು", &["ಸಂದ"], &["ಸಂದು"], &["ಸಂದಿತು"]),
     irregular("ಮೀಯು", &["ಮಿಂದ"], &["ಮಿಂದು"], &["ಮಿಂದಿತು"]),
 ];
@@ -387,6 +464,8 @@ const COMPOUND_HEADS: &[(&str, &str)] = &[
     ("ಸೋಲು", "ಸೋಲು"),
     ("ಹೊರು", "ಹೊರು"),
     ("ಕಾಯು", "ಕಾಯು"),
+    ("ಹಾಯು", "ಹಾಯು"),
+    ("ಹೊರಡು", "ಹೊರಡು"),
     ("ಗಾಯು", "ಕಾಯು"),
     ("ಮರೆ", "ಮರೆ"),
     ("ಕಲಿ", "ಕಲಿ"),
@@ -467,9 +546,9 @@ fn spell(verb: &IrregularVerb, prefix: &str, initial: Option<char>) -> Stems {
 enum Depth {
     /// As [`Depth::Base`], and no quotative either: the forms of ಎನ್ನು itself.
     Quoted,
-    /// No auxiliaries. The forms of ಇರು, ಎನ್ನು, ಕೊಳ್ಳು, ಬಿಡು and ಕೊಡು when they are fused to another word.
+    /// No auxiliaries. The forms of ಇರು and ಬಿಡು when they are fused to another word.
     Base,
-    /// Only ಇರು. Used for the copula ಆಗು, whose fused forms include ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
+    /// Only ಇರು. The fused forms of ಆಗು, ಕೊಳ್ಳು, ಕೊಡು and ಪಡು, such as ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
     Copula,
     /// Every auxiliary: perfect, progressive, reflexive, completive, passive. The forms of ordinary verbs.
     Full,
@@ -550,6 +629,12 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
             };
             if depth == Depth::Full {
                 forms.extend(predicates(&noun));
+                if *declension == Declension::This {
+                    forms.extend(noun.then("ಏನು", "|ಏನು+pron"));
+                    forms.extend(noun.then("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"));
+                }
+            } else if depth != Depth::Quoted && *tags == "+vn" {
+                forms.extend(extend(std::slice::from_ref(&noun), FUSED_VN_PREDICATES));
             }
             forms.extend(cases(&noun, *declension));
         }
@@ -560,10 +645,11 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
 fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(root, root_junction(root));
     let mut forms = vec![host.clone().tagged("+imp.2s")];
-    forms.extend(with_clause_ends(
-        extend(std::slice::from_ref(&host), ROOT_ENDINGS),
-        depth,
-    ));
+    let endings = extend(std::slice::from_ref(&host), ROOT_ENDINGS);
+    if matches!(depth, Depth::Copula | Depth::Full) {
+        forms.extend(after_similes(&endings));
+    }
+    forms.extend(with_clause_ends(endings, depth));
     // The short plural imperative is standard only for roots in "ು": ಮಾಡಿ, but ಬರೆಯಿರಿ.
     if root.ends_with('ು') {
         forms.extend(host.then("ಇ", "+imp.2p"));
@@ -582,6 +668,8 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
     for modal in extend(std::slice::from_ref(&host), MODALS) {
         if depth == Depth::Full {
             forms.extend(predicates(&modal));
+        } else if depth != Depth::Quoted && modal.tags != "+abil" {
+            forms.extend(extend(std::slice::from_ref(&modal), FUSED_MODAL_PREDICATES));
         }
         forms.extend(extend(std::slice::from_ref(&modal), CLITICS));
         forms.extend(with_clause_ends(vec![modal], depth));
@@ -614,7 +702,12 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
 
 fn past_forms(past: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(past, Junction::Elide);
-    let mut forms = with_clause_ends(extend(std::slice::from_ref(&host), PAST_ENDINGS), depth);
+    let endings = extend(std::slice::from_ref(&host), PAST_ENDINGS);
+    let mut forms = Vec::new();
+    if matches!(depth, Depth::Copula | Depth::Full) {
+        forms.extend(after_similes(&endings));
+    }
+    forms.extend(with_clause_ends(endings, depth));
     // The bare stem also ends a sentence as "he did" (ಅವನು ಮಾಡಿದ), but not in a fused auxiliary.
     if depth == Depth::Full {
         forms.push(host.clone().tagged("+past.3sm"));
@@ -723,12 +816,12 @@ pub fn participle_stem_forms(participle: &str) -> Vec<Form> {
 }
 
 /// The auxiliaries fused to a participle or an infinitive, with the depth each is built to and
-/// whether its command forms are left out. ಕೊಳ್ಳು takes the perfect itself
-/// (ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ); the passive ಪಡು has no imperative or hortative (no ಮಾಡಲ್ಪಡು).
+/// whether its command forms are left out. ಕೊಳ್ಳು and ಕೊಡು take the perfect themselves
+/// (ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ, ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ); the passive ಪಡು has no imperative or hortative (no ಮಾಡಲ್ಪಡು).
 const AUXILIARIES: &[(&str, Depth, bool)] = &[
     ("ಕೊಳ್ಳು", Depth::Copula, false),
     ("ಬಿಡು", Depth::Base, false),
-    ("ಕೊಡು", Depth::Base, false),
+    ("ಕೊಡು", Depth::Copula, false),
     ("ಪಡು", Depth::Copula, true),
 ];
 
@@ -738,6 +831,20 @@ fn is_command(tags: &str) -> bool {
     ["+imp", "+hort", "+proh."]
         .iter()
         .any(|t| tags.starts_with(t))
+}
+
+/// An auxiliary in the passive forms of [`FUSED_PASSIVE_TAGS`], and with ಎಂದು: ಮಾಡಿಕೊಳ್ಳಲೆಂದು.
+fn on_infinitive(root: &str) -> Vec<Form> {
+    let becoming = selected(copula(), |tags| FUSED_PASSIVE_TAGS.contains(&tags));
+    let host = Form::stem(root, root_junction(root));
+    let mut forms = Vec::new();
+    for infinitive in host.then("ಅಲು", "+pass") {
+        forms.extend(infinitive.compose("ಆಗು", &becoming));
+    }
+    for infinitive in host.then("ಅಲು", "+inf") {
+        forms.extend(infinitive.compose("ಎನ್ನು", quoted_purpose()));
+    }
+    forms
 }
 
 fn auxiliary_forms(root: &str) -> &'static [Form] {
@@ -752,6 +859,8 @@ fn auxiliary_forms(root: &str) -> &'static [Form] {
                 );
                 if no_commands {
                     forms.retain(|f| !is_command(&f.tags));
+                } else if depth == Depth::Copula {
+                    forms.extend(on_infinitive(aux));
                 }
                 (aux, forms)
             })
@@ -795,10 +904,10 @@ fn quoting() -> &'static [Form] {
     })
 }
 
-/// ಎಂದು after an infinitive: ನೋಡಲೆಂದು, "in order to see".
+/// ಎಂದು and ಎಂದೇ after an infinitive: ನೋಡಲೆಂದು, "in order to see".
 fn quoted_purpose() -> &'static [Form] {
     static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
-    FORMS.get_or_init(|| selected(quotative(), |tags| tags == "+cp"))
+    FORMS.get_or_init(|| selected(quotative(), |tags| matches!(tags, "+cp" | "+cp+emph")))
 }
 
 /// The forms of ಇರು that say what is about to happen: ಮಾಡಲಿದ್ದಾರೆ, ಮಾಡಲಿದೆಯೇ, ಮಾಡಲಿರುವ.
@@ -910,6 +1019,14 @@ mod tests {
             ("ಸೋಲು", "ಸೋತರು"),
             ("ಕೊಯ್ಯು", "ಕೊಯ್ದರು"),
             ("ಕಾಯು", "ಕಾದರು"),
+            ("ಹಾಯು", "ಹಾಯ್ದರು"),
+            ("ಹರಿಹಾಯು", "ಹರಿಹಾಯ್ದರು"),
+            ("ಹೊರಡು", "ಹೊರಟರು"),
+            ("ಹೊರಹೊರಡು", "ಹೊರಹೊರಟರು"),
+            ("ಮೇಯು", "ಮೇಯ್ದರು"),
+            ("ಹೆರು", "ಹೆತ್ತರು"),
+            ("ಉಳು", "ಉತ್ತರು"),
+            ("ಕದಿ", "ಕದ್ದರು"),
         ] {
             let stems = irregular_stems(root).unwrap();
             let forms = past_stem_forms(&stems.past[0]);
@@ -937,6 +1054,7 @@ mod tests {
             ("ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ", "+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+pres.3sm"),
             ("ಮಾಡಿಕೊಡಿ", "+cp|ಕೊಡು+v+imp.2p"),
             ("ಮಾಡಿಕೊಟ್ಟರು", "+cp|ಕೊಡು+v+past.3p"),
+            ("ಮಾಡಿಕೊಟ್ಟಿದೆ", "+cp|ಕೊಡು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡಲ್ಪಟ್ಟಿತು", "+pass|ಪಡು+v+past.3sn"),
             ("ಮಾಡಲ್ಪಟ್ಟಿದೆ", "+pass|ಪಡು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
@@ -1010,6 +1128,98 @@ mod tests {
         ] {
             assert!(has(existential(), text, tags), "{text} {tags}");
         }
+    }
+
+    #[test]
+    fn verbal_nouns_take_what_and_the_reporting_endings() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವುದೇನು", "+vn|ಏನು+pron"),
+            ("ಮಾಡಿದ್ದೇನು", "+cp|ಇರು+v+vn.past|ಏನು+pron"),
+            ("ಮಾಡುವುದಲ್ಲದೇ", "+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ", "+cp|ಕೊಳ್ಳು+v+vn|ಆಗು+v+cp"),
+            ("ಮಾಡಿರುವುದಾಗಿ", "+cp|ಇರು+v+vn|ಆಗು+v+cp"),
+            ("ಮಾಡಿರುವುದಾಗಿಯೂ", "+cp|ಇರು+v+vn|ಆಗು+v+cp+also"),
+            ("ಮಾಡಿರುವುದಲ್ಲದೆ", "+cp|ಇರು+v+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿರುವುದಲ್ಲದೇ", "+cp|ಇರು+v+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾದರೆ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cond"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾದ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು", "+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ", "+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past"),
+            ("ಮಾಡಿರಬೇಕಾಗಿಲ್ಲ", "+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg"),
+            ("ಮಾಡಿರುವುದೆಂದು", "+cp|ಇರು+v+vn|ಎನ್ನು+v+cp"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡುವಿಕೆಯೇನು"));
+        assert!(!quotative().iter().any(|f| f.text == "ಎನ್ನುವುದಾಗಿ"));
+    }
+
+    #[test]
+    fn to_be_and_to_become_join_so_that() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವಂತಿಲ್ಲ", "+sim|ಇರು+v+neg"),
+            ("ಮಾಡುವಂತಿದೆ", "+sim|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಿದಂತಾಯಿತು", "+sim|ಆಗು+v+past.3sn"),
+            ("ಮಾಡದಂತಿರಬೇಕು", "+rel.neg+sim|ಇರು+v+deb"),
+            ("ಮಾಡಿಕೊಳ್ಳುವಂತಿಲ್ಲ", "+cp|ಕೊಳ್ಳು+v+sim|ಇರು+v+neg"),
+            ("ಮಾಡುವಂತಾದುದು", "+sim|ಆಗು+v+vn.past"),
+            ("ಮಾಡುವಂತಾಗಲಿಲ್ಲ", "+sim|ಆಗು+v+past.neg"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn all_joins_so_that_after_a_past() {
+        for (verb, text) in [("ಬರು", "ಬಂದಂತೆಲ್ಲ"), ("ಬರು", "ಬಂದಂತೆಲ್ಲಾ")]
+        {
+            let forms = irregular_verb_forms(&irregular_stems(verb).unwrap());
+            assert!(has(&forms, text, "+sim|ಎಲ್ಲ+pron"), "{text}");
+        }
+        let forms = regular_forms("ಮಾಡು");
+        assert!(has(&forms, "ಮಾಡಿದಂತೆಲ್ಲ", "+sim|ಎಲ್ಲ+pron"));
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡುವಂತೆಲ್ಲ"));
+    }
+
+    #[test]
+    fn joined_verbs_take_more_of_to_become() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಿರಬಹುದಾಗಿದ್ದು", "+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾಗಿರುವ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+rel.npst"),
+            ("ಮಾಡಿರಬೇಕಾದುದು", "+cp|ಇರು+v+deb|ಆಗು+v+vn.past"),
+            ("ಮಾಡಿರಬೇಕಾದದ್ದು", "+cp|ಇರು+v+deb|ಆಗು+v+vn.past"),
+            ("ಮಾಡಿರುವುದಾಗಿದೆ", "+cp|ಇರು+v+vn|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn joined_verbs_take_the_passive_and_a_purpose() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು", "+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+past.3sn"),
+            ("ಮಾಡಿಕೊಳ್ಳಲಾಗಿತ್ತು", "+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+            ("ಮಾಡಿಕೊಡಲಾಗುತ್ತಿದೆ", "+cp|ಕೊಡು+v+pass|ಆಗು+v+simul|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಿಕೊಳ್ಳಲೆಂದು", "+cp|ಕೊಳ್ಳು+v+inf|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಲೆಂದೇ", "+inf|ಎನ್ನು+v+cp+emph"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡಲ್ಪಡಲಾಯಿತು"));
+        for tags in FUSED_PASSIVE_TAGS {
+            assert!(copula().iter().any(|f| f.tags == *tags), "{tags}");
+        }
+    }
+
+    #[test]
+    fn to_stand_keeps_its_older_participle() {
+        let forms = irregular_verb_forms(&irregular_stems("ನಿಲ್ಲು").unwrap());
+        assert!(has(&forms, "ನಿಂತು", "+cp") && has(&forms, "ನಿಂದು", "+cp"));
+        assert!(!forms.iter().any(|f| f.text == "ನಿಂದ"));
     }
 
     #[test]
@@ -1129,7 +1339,7 @@ mod tests {
 
     #[test]
     fn irregular_verb_count_matches_the_readme() {
-        assert_eq!(IRREGULAR_VERBS.len(), 44);
+        assert_eq!(IRREGULAR_VERBS.len(), 50);
     }
 
     #[test]

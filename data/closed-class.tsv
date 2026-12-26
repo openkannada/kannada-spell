@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
 # SPDX-FileCopyrightText: 2004-2026 Unicode, Inc.
 # SPDX-License-Identifier: CC-BY-4.0 AND Unicode-3.0
-# Pronouns, numerals, determiners, function words and common verbs that Alar has no entry for,
+# Pronouns, numerals, determiners, function words, and common verbs and names that Alar lacks,
 # written for this project.
 # Columns: form, class flag, lemma, part of speech, tags. See docs/tags.md.
 # Np and Nd stems decline (ಅವನು: ಅವನನ್ನು, ಅವನಿಗೆ, ಅವನ). Aj forms take the copula and clitics (ನಾನಾಗಿ),
@@ -436,6 +436,9 @@
 ಒಳಗೆ	Px	ಒಳಗೆ	postp
 ಹೊರಗೆ	Px	ಹೊರಗೆ	postp
 ಹತ್ತಿರ	Px	ಹತ್ತಿರ	postp
+ಹತ್ತಿರದ	Fx	ಹತ್ತಿರ	postp	+gen
+ಹತ್ತಿರದಲ್ಲಿ	Px	ಹತ್ತಿರ	postp	+loc
+ಹತ್ತಿರಕ್ಕೆ	Px	ಹತ್ತಿರ	postp	+dat
 ಜೊತೆ	Px	ಜೊತೆ	postp
 ಜೊತೆಗೆ	Px	ಜೊತೆ	postp	+dat
 ವಿರುದ್ಧ	Px	ವಿರುದ್ಧ	postp
@@ -523,3 +526,60 @@
 ಹಲವರು	Np	ಹಲವರು	pron	
 ಎಲ್ಲ	Px	ಎಲ್ಲ	det	
 ಮಾತನಾಡು	Vb	ಮಾತನಾಡು	v
+ಚೆಲ್ಸಿ	Ne	ಚೆಲ್ಸಿ	n
+ತಮ್ಮ	Nm	ತಮ್ಮ	n
+ಪ್ರತಿ	Ne	ಪ್ರತಿ	n
+ಅಕ್ಕಂದಿರು	Np	ಅಕ್ಕ	n	+pl
+ಅಜ್ಜಂದಿರು	Np	ಅಜ್ಜ	n	+pl
+ಅಣ್ಣಂದಿರು	Np	ಅಣ್ಣ	n	+pl
+ಅಣ್ಣತಮ್ಮಂದಿರು	Np	ಅಣ್ಣತಮ್ಮಂದಿರು	n	+pl
+ಅಪ್ಪಂದಿರು	Np	ಅಪ್ಪ	n	+pl
+ಅಮ್ಮಂದಿರು	Np	ಅಮ್ಮ	n	+pl
+ಅಳಿಯಂದಿರು	Np	ಅಳಿಯ	n	+pl
+ಗಂಡಂದಿರು	Np	ಗಂಡ	n	+pl
+ಚಿಕ್ಕಪ್ಪಂದಿರು	Np	ಚಿಕ್ಕಪ್ಪ	n	+pl
+ತಂದೆತಾಯಂದಿರು	Np	ತಂದೆತಾಯಂದಿರು	n	+pl
+ತಮ್ಮಂದಿರು	Np	ತಮ್ಮ	n	+pl
+ತಾತಂದಿರು	Np	ತಾತ	n	+pl
+ತಾಯಂದಿರು	Np	ತಾಯಿ	n	+pl
+ಮಾವಂದಿರು	Np	ಮಾವ	n	+pl
+ಸೊಸೆಯಂದಿರು	Np	ಸೊಸೆ	n	+pl
+ಸೋದರಮಾವಂದಿರು	Np	ಸೋದರಮಾವ	n	+pl
+ಪ್ರತಿಯೊಂದು	Nd	ಪ್ರತಿಯೊಂದು	pron
+ಒಂದೊಂದು	Nd	ಒಂದೊಂದು	num
+ಬೇಕಿದೆ	Px	ಬೇಕು	v	|ಇರು+v+pres.3sn
+ಬೇಕಿಲ್ಲ	Px	ಬೇಕು	v	|ಇರು+v+neg
+ಬೇಕಿತ್ತು	Px	ಬೇಕು	v	|ಇರು+v+past.3sn
+ಬೇಕಿರಲಿಲ್ಲ	Px	ಬೇಕು	v	|ಇರು+v+past.neg
+ಬೇಕಿದ್ದರೆ	Fx	ಬೇಕು	v	|ಇರು+v+cond
+ಬೇಕಿದ್ದರೂ	Fx	ಬೇಕು	v	|ಇರು+v+conc
+ಬೇಕಿದ್ದ	Fx	ಬೇಕು	v	|ಇರು+v+rel.past
+ಬೇಕಿರುವ	Fx	ಬೇಕು	v	|ಇರು+v+rel.npst
+ಬಹಳಷ್ಟು	Nu	ಬಹಳಷ್ಟು	n
+ಬಹಳಷ್ಟು	Px	ಬಹಳಷ್ಟು	det
+ಕೈಗೆತ್ತು	Vb	ಕೈಗೆತ್ತು	v
+ಹೊರಗುಳಿ	Vb	ಹೊರಗುಳಿ	v
+ನಾನಿಲ್ಲ	Px	ನಾನು	pron	|ಇರು+v+neg
+ನಾನಿಲ್ಲದ	Fx	ನಾನು	pron	|ಇರು+v+rel.neg
+ನಾನಿಲ್ಲದೆ	Fx	ನಾನು	pron	|ಇರು+v+neg.cp
+ನಾನಿನ್ನು	Fx	ನಾನು	pron	|ಇನ್ನು+adv
+ನಾನಿನ್ನೂ	Fx	ನಾನು	pron	|ಇನ್ನು+adv+also
+ನೀನಿಲ್ಲ	Px	ನೀನು	pron	|ಇರು+v+neg
+ನೀನಿಲ್ಲದ	Fx	ನೀನು	pron	|ಇರು+v+rel.neg
+ನೀನಿಲ್ಲದೆ	Fx	ನೀನು	pron	|ಇರು+v+neg.cp
+ನೀನಿನ್ನು	Fx	ನೀನು	pron	|ಇನ್ನು+adv
+ನೀನಿನ್ನೂ	Fx	ನೀನು	pron	|ಇನ್ನು+adv+also
+ಹೇಗಿರಬೇಕೆಂಬುದು	Nd	ಹೇಗೆ	adv	|ಇರು+v+deb|ಎನ್ನು+v+vn
+ವಡೋದರಾ	Nv	ವಡೋದರಾ	n
+ವಡೋದರಾದ	Fx	ವಡೋದರಾ	n	+gen
+ವಡೋದರಾದಲ್ಲಿ	Px	ವಡೋದರಾ	n	+loc
+ವಡೋದರಾದಿಂದ	Fx	ವಡೋದರಾ	n	+ins
+ದೊರೆಯುವಂತಾದುದರಿಂದ	Fx	ದೊರೆ	v	+sim|ಆಗು+v+vn.past+ins
+ದೊರೆಯುವಂತಾದದ್ದನ್ನು	Fx	ದೊರೆ	v	+sim|ಆಗು+v+vn.past+acc
+ಸಿಕ್ಕಿದಂತಾಯಿತೆಂದು	Fx	ಸಿಕ್ಕು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
+ಸಾಧಿಸಿದಂತಾಯಿತೆಂದು	Fx	ಸಾಧಿಸು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
+ಹೊರಟಿದ್ದರಿಂದಾಗಿ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp
+ಹೊರಟಿದ್ದರಲ್ಲಿಯೇ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+loc+emph
+ಹೊರಟನಾದರೂ	Fx	ಹೊರಡು	v	+past.3sm|ಆಗು+v+conc
+ಹೆತ್ತವರೊಂದಿಗಿನ	Fx	ಹೆರು	v	+ag.past.3p+soc+gen
+ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿರುವ	Fx	ಅರ್ಥಮಾಡು	v	+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+simul|ಇರು+v+rel.npst

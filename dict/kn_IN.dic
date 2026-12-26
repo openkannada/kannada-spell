@@ -1,4 +1,4 @@
-143909
+144110
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -1668,6 +1668,7 @@
 ಅಕೋನಕ/Aj po:adj
 ಅಕೌಶಲ/Na po:n
 ಅಕ್ಕ/Nm po:n
+ಅಕ್ಕಂದಿರು/Np st:ಅಕ್ಕ po:n is:+pl
 ಅಕ್ಕಕ್ಕ/Px po:intj
 ಅಕ್ಕಕ್ಕನೆ/Px po:adv
 ಅಕ್ಕಚ್ಚಲು/Nu po:n
@@ -3090,6 +3091,7 @@
 ಅಜೈವಿಕ/Aj po:adj
 ಅಜೈವಿಕ/Na po:n
 ಅಜ್ಜ/Nm po:n
+ಅಜ್ಜಂದಿರು/Np st:ಅಜ್ಜ po:n is:+pl
 ಅಜ್ಜಂಪಟ್ಟೆ/Ne po:n
 ಅಜ್ಜಗಳ್ಳ/Na po:n
 ಅಜ್ಜಗಾಪು/Nu po:n
@@ -4358,7 +4360,9 @@
 ಅಣ್ಕು/Vb po:v
 ಅಣ್ಕೆ/Ne po:n
 ಅಣ್ಣ/Nm po:n
+ಅಣ್ಣಂದಿರು/Np st:ಅಣ್ಣ po:n is:+pl
 ಅಣ್ಣಗಾರ/Na po:n
+ಅಣ್ಣತಮ್ಮಂದಿರು/Np po:n is:+pl
 ಅಣ್ಣನೆ/Px po:adv
 ಅಣ್ಣಪ್ಪ/Nm po:n
 ಅಣ್ಣಯ್ಯ/Nm po:n
@@ -7892,6 +7896,7 @@
 ಅಪ್ಪಂತತನ/Na po:n
 ಅಪ್ಪಂತೆ/Px po:adv
 ಅಪ್ಪಂತೆ/Ne po:n
+ಅಪ್ಪಂದಿರು/Np st:ಅಪ್ಪ po:n is:+pl
 ಅಪ್ಪಕಣಿಸು/Vb po:v
 ಅಪ್ಪಟ/Aj po:adj
 ಅಪ್ಪಟೆ/Aj po:adj
@@ -9436,6 +9441,7 @@
 ಅಮ್ಮ/Nm po:n
 ಅಮ್ಮಂಗೊಡಲಿ/Ne po:n
 ಅಮ್ಮಂಡಲ/Na po:n
+ಅಮ್ಮಂದಿರು/Np st:ಅಮ್ಮ po:n is:+pl
 ಅಮ್ಮಟೆ/Ne po:n
 ಅಮ್ಮಣ/Nm po:n
 ಅಮ್ಮಣಿ/Ne po:n
@@ -10723,6 +10729,7 @@
 ಅರ್ಥಪ್ರಯೋಗ/Na po:n
 ಅರ್ಥಪ್ರವರ್ತನ/Na po:n
 ಅರ್ಥಪ್ರಾಶಸ್ತ್ಯ/Na po:n
+ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿರುವ st:ಅರ್ಥಮಾಡು po:v is:+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+simul|ಇರು+v+rel.npst
 ಅರ್ಥಮಾಪನಶಾಸ್ತ್ರ/Na po:n
 ಅರ್ಥಮಾಪನಶಾಸ್ತ್ರಿ/Ne po:n
 ಅರ್ಥಮಿತಿಶಾಸ್ತ್ರ/Na po:n
@@ -11570,6 +11577,7 @@
 ಅಳಿಮನ/Na po:n
 ಅಳಿಮಾಳು/Nu po:n
 ಅಳಿಯ/Nm po:n
+ಅಳಿಯಂದಿರು/Np st:ಅಳಿಯ po:n is:+pl
 ಅಳಿಯಕಟ್ಟು/Nu po:n
 ಅಳಿಯಕ್ಕರ/Na po:n
 ಅಳಿಯಡಕೆ/Ne po:n
@@ -18532,6 +18540,7 @@
 ಇದ್ದುಗ/Na po:n
 ಇದ್ದುಗೆ/Ne po:n
 ಇದ್ದೆಸೆ/Ne po:n
+ಇದ್ದೇನು st:ಇರು po:v is:+vn.past|ಏನು+pron
 ಇದ್ದೇನೆ st:ಇರು po:v is:+pres.1s
 ಇದ್ದೇನೆಂದು st:ಇರು po:v is:+pres.1s|ಎನ್ನು+v+cp
 ಇದ್ದೇನೆಂದೂ st:ಇರು po:v is:+pres.1s|ಎನ್ನು+v+cp+also
@@ -20627,6 +20636,7 @@
 ಉತ್ಖಾತ/Na po:n
 ಉತ್ತ/Nm po:n
 ಉತ್ತ/Px po:x
+ಉತ್ತ/Vp st:ಉಳು po:v
 ಉತ್ತಂಡ/Na po:n
 ಉತ್ತಂಭಿತ/Aj po:adj
 ಉತ್ತಂಸ/Na po:n
@@ -20797,9 +20807,20 @@
 ಉತ್ತಾಳ/Na po:n
 ಉತ್ತಾಳಗಮನ/Na po:n
 ಉತ್ತಾಳತೆ/Ne po:n
+ಉತ್ತಿತಂತೆ st:ಉಳು po:v is:+past.3sn+hearsay
+ಉತ್ತಿತು st:ಉಳು po:v is:+past.3sn
+ಉತ್ತಿತೆಂದು st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಉತ್ತಿತೆಂದೂ st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಉತ್ತಿತೆಂಬ st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಉತ್ತಿತೆಂಬುದನ್ನು st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಉತ್ತಿತೆನ್ನುವ st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಉತ್ತಿತೆನ್ನುವುದನ್ನು st:ಉಳು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಉತ್ತಿತೇ st:ಉಳು po:v is:+past.3sn+emph
+ಉತ್ತಿತೋ st:ಉಳು po:v is:+past.3sn+doubt
 ಉತ್ತೀರ್ಣ/Na po:n
 ಉತ್ತೀರ್ಣತೆ/Ne po:n
 ಉತ್ತು/Px po:x
+ಉತ್ತು/Vc st:ಉಳು po:v
 ಉತ್ತುಂಗ/Aj po:adj
 ಉತ್ತುಂಗ/Na po:n
 ಉತ್ತುಂಗಕುಚೆ/Ne po:n
@@ -23208,7 +23229,7 @@
 ಉಳಿಸು/Vb po:v
 ಉಳಿಸೆಂಡು/Nu po:n
 ಉಳಿಹು/Vb po:v
-ಉಳು/Vb po:v
+ಉಳು/Vr po:v
 ಉಳುಂದೋಗರೆ/Ne po:n
 ಉಳುಕ/Na po:n
 ಉಳುಕಲು/Nu po:n
@@ -24830,6 +24851,7 @@
 ಎದೆಗೊಟ್ಟುನಿಂತ/Vp st:ಎದೆಗೊಟ್ಟುನಿಲ್ಲು po:v
 ಎದೆಗೊಟ್ಟುನಿಂತಿತು st:ಎದೆಗೊಟ್ಟುನಿಲ್ಲು po:v is:+past.3sn
 ಎದೆಗೊಟ್ಟುನಿಂತು/Vc st:ಎದೆಗೊಟ್ಟುನಿಲ್ಲು po:v
+ಎದೆಗೊಟ್ಟುನಿಂದು/Vc st:ಎದೆಗೊಟ್ಟುನಿಲ್ಲು po:v
 ಎದೆಗೊಟ್ಟುನಿಲ್ಲು/Vr po:v
 ಎದೆಗೊಡು/Vr po:v
 ಎದೆಗೊಯಿಕ/Na po:n
@@ -26718,6 +26740,7 @@
 ಒಂದೆಲೆವೊನ್ನೆ/Ne po:n
 ಒಂದೆಲೆಹೊನ್ನೆ/Ne po:n
 ಒಂದೆಸೆ/Ne po:n
+ಒಂದೊಂದು/Nd po:num
 ಒಂಬತು/Aj po:adj
 ಒಂಬತು/Nu po:n
 ಒಂಬತ್ತನೆಯ st:ಒಂಬತ್ತು po:num is:+ord
@@ -27160,8 +27183,13 @@
 ಒಡವೆಳೆ/Vb po:v
 ಒಡವೋಗು/Vb po:v
 ಒಡಸಲ್ಲು/Vb po:v
+ಒಡಹಾದ/Vp st:ಒಡಹಾಯು po:v
+ಒಡಹಾದು/Vc st:ಒಡಹಾಯು po:v
+ಒಡಹಾಯಿತು st:ಒಡಹಾಯು po:v is:+past.3sn
 ಒಡಹಾಯಿಸು/Vb po:v
-ಒಡಹಾಯು/Vb po:v
+ಒಡಹಾಯು/Vr po:v
+ಒಡಹಾಯ್ದ/Vp st:ಒಡಹಾಯು po:v
+ಒಡಹಾಯ್ದು/Vc st:ಒಡಹಾಯು po:v
 ಒಡಹಾಯ್ಸು/Vb po:v
 ಒಡಹುಟ್ಟು/Nu po:n
 ಒಡಹುಟ್ಟು/Vb po:v
@@ -31065,8 +31093,13 @@
 ಕಡೆಸಿಲ್ಕು/Vb po:v
 ಕಡೆಹ/Na po:n
 ಕಡೆಹರಿ/Vb po:v
+ಕಡೆಹಾದ/Vp st:ಕಡೆಹಾಯು po:v
+ಕಡೆಹಾದು/Vc st:ಕಡೆಹಾಯು po:v
+ಕಡೆಹಾಯಿತು st:ಕಡೆಹಾಯು po:v is:+past.3sn
 ಕಡೆಹಾಯಿಸು/Vb po:v
-ಕಡೆಹಾಯು/Vb po:v
+ಕಡೆಹಾಯು/Vr po:v
+ಕಡೆಹಾಯ್ದ/Vp st:ಕಡೆಹಾಯು po:v
+ಕಡೆಹಾಯ್ದು/Vc st:ಕಡೆಹಾಯು po:v
 ಕಡೆಹಾಸು/Vb po:v
 ಕಡೆಹುಟ್ಟು/Nu po:n
 ಕಡೆಹೊಲ್ಲದು/Aj po:adj
@@ -31807,12 +31840,22 @@
 ಕದಹು/Vb po:v
 ಕದಾಪಿ/Px po:adv
 ಕದಾಯಿ/Ne po:n
-ಕದಿ/Vb po:v
+ಕದಿ/Vr po:v
 ಕದಿಕ/Na po:n
 ಕದಿಕಿ/Ne po:n
 ಕದಿಕೆ/Ne po:n
 ಕದಿನ/Na po:n
 ಕದಿನಿ/Ne po:n
+ಕದಿಯಿತಂತೆ st:ಕದಿ po:v is:+past.3sn+hearsay
+ಕದಿಯಿತು st:ಕದಿ po:v is:+past.3sn
+ಕದಿಯಿತೆಂದು st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಕದಿಯಿತೆಂದೂ st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಕದಿಯಿತೆಂಬ st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಕದಿಯಿತೆಂಬುದನ್ನು st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಕದಿಯಿತೆನ್ನುವ st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಕದಿಯಿತೆನ್ನುವುದನ್ನು st:ಕದಿ po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಕದಿಯಿತೇ st:ಕದಿ po:v is:+past.3sn+emph
+ಕದಿಯಿತೋ st:ಕದಿ po:v is:+past.3sn+doubt
 ಕದಿರ/Na po:n
 ಕದಿರು/Nu po:n
 ಕದಿರು/Vb po:v
@@ -31837,6 +31880,7 @@
 ಕದುರು/Nu po:n
 ಕದುಷ್ಣ/Aj po:adj
 ಕದೆ/Vb po:v
+ಕದ್ದ/Vp st:ಕದಿ po:v
 ಕದ್ದಳಿಗ/Na po:n
 ಕದ್ದಾರು/Nu po:n
 ಕದ್ದಾಲಿಕೆ/Ne po:n
@@ -31844,6 +31888,7 @@
 ಕದ್ದಾಳೆ/Ne po:n
 ಕದ್ದಿ/Ne po:n
 ಕದ್ದಿಂಗಳು/Nu po:n
+ಕದ್ದು/Vc st:ಕದಿ po:v
 ಕದ್ದೆಯಿಸು/Vb po:v
 ಕದ್ದೆಹ/Na po:n
 ಕದ್ದೈಸು/Vb po:v
@@ -43793,6 +43838,7 @@
 ಕೈಗೆಟ್ಟು/Vc st:ಕೈಗೆಡು po:v
 ಕೈಗೆಡು/Vr po:v
 ಕೈಗೆಣ್ಣು/Nu po:n
+ಕೈಗೆತ್ತು/Vb po:v
 ಕೈಗೆಯಿಸು/Vb po:v
 ಕೈಗೆಯ್ಸು/Vb po:v
 ಕೈಗೆಲಸ/Na po:n
@@ -43945,6 +43991,7 @@
 ಕೈನಿಂತ/Vp st:ಕೈನಿಲ್ಲು po:v
 ಕೈನಿಂತಿತು st:ಕೈನಿಲ್ಲು po:v is:+past.3sn
 ಕೈನಿಂತು/Vc st:ಕೈನಿಲ್ಲು po:v
+ಕೈನಿಂದು/Vc st:ಕೈನಿಲ್ಲು po:v
 ಕೈನಿಲುಕು/Vb po:v
 ಕೈನಿಲ್ಲು/Vr po:v
 ಕೈನಿಳ್ಕು/Vb po:v
@@ -48333,6 +48380,7 @@
 ಗಂಟೆಹೂ/Nv po:n
 ಗಂಟೊಡೆ/Vb po:v
 ಗಂಡ/Nm po:n
+ಗಂಡಂದಿರು/Np st:ಗಂಡ po:n is:+pl
 ಗಂಡಕ/Na po:n
 ಗಂಡಕಾಭರಣ/Na po:n
 ಗಂಡಕಾರಿ/Ne po:n
@@ -50013,6 +50061,7 @@
 ಗರ್ಭನಿಂತ/Vp st:ಗರ್ಭನಿಲ್ಲು po:v
 ಗರ್ಭನಿಂತಿತು st:ಗರ್ಭನಿಲ್ಲು po:v is:+past.3sn
 ಗರ್ಭನಿಂತು/Vc st:ಗರ್ಭನಿಲ್ಲು po:v
+ಗರ್ಭನಿಂದು/Vc st:ಗರ್ಭನಿಲ್ಲು po:v
 ಗರ್ಭನಿರೋಧ/Na po:n
 ಗರ್ಭನಿರೋಧಕ/Aj po:adj
 ಗರ್ಭನಿರೋಧಕ/Na po:n
@@ -50953,7 +51002,12 @@
 ಗಿಜುಗಾರ/Na po:n
 ಗಿಜುಗು/Nu po:n
 ಗಿಟಕು/Nu po:n
-ಗಿಟಕುಹಾಯು/Vb po:v
+ಗಿಟಕುಹಾದ/Vp st:ಗಿಟಕುಹಾಯು po:v
+ಗಿಟಕುಹಾದು/Vc st:ಗಿಟಕುಹಾಯು po:v
+ಗಿಟಕುಹಾಯಿತು st:ಗಿಟಕುಹಾಯು po:v is:+past.3sn
+ಗಿಟಕುಹಾಯು/Vr po:v
+ಗಿಟಕುಹಾಯ್ದ/Vp st:ಗಿಟಕುಹಾಯು po:v
+ಗಿಟಕುಹಾಯ್ದು/Vc st:ಗಿಟಕುಹಾಯು po:v
 ಗಿಟಗಿರಿ/Vb po:v
 ಗಿಟಿಗಿಟಿಜಂತ್ರ/Na po:n
 ಗಿಟುಕು/Nu po:n
@@ -56870,6 +56924,7 @@
 ಚಿಕ್ಕನೇರಳೆ/Ne po:n
 ಚಿಕ್ಕನೇರಿಲು/Nu po:n
 ಚಿಕ್ಕಪ್ಪ/Nm po:n
+ಚಿಕ್ಕಪ್ಪಂದಿರು/Np st:ಚಿಕ್ಕಪ್ಪ po:n is:+pl
 ಚಿಕ್ಕಪ್ರಾಯ/Na po:n
 ಚಿಕ್ಕಬಳ್ಳೆ/Ne po:n
 ಚಿಕ್ಕಬೇವು/Nu po:n
@@ -58388,6 +58443,7 @@
 ಚೆಲ್ವೆಸೆ/Vb po:v
 ಚೆಲ್ವೊಗೆ/Vb po:v
 ಚೆಲ್ವೊಡರಿಸು/Vb po:v
+ಚೆಲ್ಸಿ/Ne po:n
 ಚೆಳವರಿ/Ne po:n
 ಚೆಳಾವರಿ/Ne po:n
 ಚೆಳೆ/Ne po:n
@@ -63007,6 +63063,7 @@
 ಟಪ್ಪೆನಿಂತ/Vp st:ಟಪ್ಪೆನಿಲ್ಲು po:v
 ಟಪ್ಪೆನಿಂತಿತು st:ಟಪ್ಪೆನಿಲ್ಲು po:v is:+past.3sn
 ಟಪ್ಪೆನಿಂತು/Vc st:ಟಪ್ಪೆನಿಲ್ಲು po:v
+ಟಪ್ಪೆನಿಂದು/Vc st:ಟಪ್ಪೆನಿಲ್ಲು po:v
 ಟಪ್ಪೆನಿಲ್ಲು/Vr po:v
 ಟಪ್ಪೆಯಿಟ್ಟ/Vp st:ಟಪ್ಪೆಯಿಡು po:v
 ಟಪ್ಪೆಯಿಟ್ಟಿತು st:ಟಪ್ಪೆಯಿಡು po:v is:+past.3sn
@@ -63928,7 +63985,12 @@
 ಡೊಗರುಬಿದ್ದಿತು st:ಡೊಗರುಬೀಳು po:v is:+past.3sn
 ಡೊಗರುಬಿದ್ದು/Vc st:ಡೊಗರುಬೀಳು po:v
 ಡೊಗರುಬೀಳು/Vr po:v
-ಡೊಗರುಹಾಯು/Vb po:v
+ಡೊಗರುಹಾದ/Vp st:ಡೊಗರುಹಾಯು po:v
+ಡೊಗರುಹಾದು/Vc st:ಡೊಗರುಹಾಯು po:v
+ಡೊಗರುಹಾಯಿತು st:ಡೊಗರುಹಾಯು po:v is:+past.3sn
+ಡೊಗರುಹಾಯು/Vr po:v
+ಡೊಗರುಹಾಯ್ದ/Vp st:ಡೊಗರುಹಾಯು po:v
+ಡೊಗರುಹಾಯ್ದು/Vc st:ಡೊಗರುಹಾಯು po:v
 ಡೊಗೆ/Ne po:n
 ಡೊಗೆ/Vb po:v
 ಡೊಗ್ಗಾಲಿಕ್ಕು/Vb po:v
@@ -64298,6 +64360,7 @@
 ತಂದು/Vc st:ತರು po:v
 ತಂದುರಿ/Ne po:n
 ತಂದೆ/NeNf po:n
+ತಂದೆತಾಯಂದಿರು/Np po:n is:+pl
 ತಂದ್ರ/Aj po:adj
 ತಂದ್ರ/Na po:n
 ತಂದ್ರತೆ/Ne po:n
@@ -64639,8 +64702,13 @@
 ತಟಸ್ಥ/Aj po:adj
 ತಟಸ್ಥ/Na po:n
 ತಟಸ್ಥತೆ/Ne po:n
+ತಟಹಾದ/Vp st:ತಟಹಾಯು po:v
+ತಟಹಾದು/Vc st:ತಟಹಾಯು po:v
+ತಟಹಾಯಿತು st:ತಟಹಾಯು po:v is:+past.3sn
 ತಟಹಾಯಿಸು/Vb po:v
-ತಟಹಾಯು/Vb po:v
+ತಟಹಾಯು/Vr po:v
+ತಟಹಾಯ್ದ/Vp st:ತಟಹಾಯು po:v
+ತಟಹಾಯ್ದು/Vc st:ತಟಹಾಯು po:v
 ತಟಹೊಟನೆ/Px po:adv
 ತಟಾಕ/Na po:n
 ತಟಾಯಿಸು/Vb po:v
@@ -64799,7 +64867,12 @@
 ತಡಸು/Nu po:n
 ತಡಹ/Na po:n
 ತಡಹರ/Na po:n
-ತಡಹಾಯು/Vb po:v
+ತಡಹಾದ/Vp st:ತಡಹಾಯು po:v
+ತಡಹಾದು/Vc st:ತಡಹಾಯು po:v
+ತಡಹಾಯಿತು st:ತಡಹಾಯು po:v is:+past.3sn
+ತಡಹಾಯು/Vr po:v
+ತಡಹಾಯ್ದ/Vp st:ತಡಹಾಯು po:v
+ತಡಹಾಯ್ದು/Vc st:ತಡಹಾಯು po:v
 ತಡಹಿಟ್ಟ/Vp st:ತಡಹಿಡು po:v
 ತಡಹಿಟ್ಟಿತು st:ತಡಹಿಡು po:v is:+past.3sn
 ತಡಹಿಟ್ಟು/Vc st:ತಡಹಿಡು po:v
@@ -65549,7 +65622,9 @@
 ತಮೋಮಯ/Aj po:adj
 ತಮೋರಿ/Ne po:n
 ತಮೋಲೋಕ/Na po:n
+ತಮ್ಮ/Nm po:n
 ತಮ್ಮ st:ತಾವು po:pron is:+gen
+ತಮ್ಮಂದಿರು/Np st:ತಮ್ಮ po:n is:+pl
 ತಮ್ಮಟ/Na po:n
 ತಮ್ಮಟೆ/Ne po:n
 ತಮ್ಮಟ್ಟೆ/Ne po:n
@@ -66024,6 +66099,7 @@
 ತಲೆನಿಂತ/Vp st:ತಲೆನಿಲ್ಲು po:v
 ತಲೆನಿಂತಿತು st:ತಲೆನಿಲ್ಲು po:v is:+past.3sn
 ತಲೆನಿಂತು/Vc st:ತಲೆನಿಲ್ಲು po:v
+ತಲೆನಿಂದು/Vc st:ತಲೆನಿಲ್ಲು po:v
 ತಲೆನಿಲ್ಲು/Vr po:v
 ತಲೆನೀರು/Nu po:n
 ತಲೆನೀರ್ಮೀ/Px po:v
@@ -66170,7 +66246,12 @@
 ತಲೆಹರುಕತನ/Na po:n
 ತಲೆಹಾಕು/Vb po:v
 ತಲೆಹಾಕುತನ/Na po:n
-ತಲೆಹಾಯು/Vb po:v
+ತಲೆಹಾದ/Vp st:ತಲೆಹಾಯು po:v
+ತಲೆಹಾದು/Vc st:ತಲೆಹಾಯು po:v
+ತಲೆಹಾಯಿತು st:ತಲೆಹಾಯು po:v is:+past.3sn
+ತಲೆಹಾಯು/Vr po:v
+ತಲೆಹಾಯ್ದ/Vp st:ತಲೆಹಾಯು po:v
+ತಲೆಹಾಯ್ದು/Vc st:ತಲೆಹಾಯು po:v
 ತಲೆಹಾರಿಸು/Vb po:v
 ತಲೆಹಿಡಿ/Vb po:v
 ತಲೆಹಿಡಿಕ/Na po:n
@@ -66782,6 +66863,7 @@
 ತಾಣು/Nd po:n
 ತಾಣ್ಯ/Na po:n
 ತಾತ/Nm po:n
+ತಾತಂದಿರು/Np st:ತಾತ po:n is:+pl
 ತಾತಪಾದ/Na po:n
 ತಾತಿ/Ne po:n
 ತಾತಿವರ/Na po:n
@@ -66927,6 +67009,7 @@
 ತಾಮ್ರಶಿಖಿ/Ne po:n
 ತಾಮ್ರಶಿರ/Na po:n
 ತಾಮ್ರಾಕ್ಷ/Na po:n
+ತಾಯಂದಿರು/Np st:ತಾಯಿ po:n is:+pl
 ತಾಯಚ್ಚು/Nu po:n
 ತಾಯತ/Na po:n
 ತಾಯತಿ/Ne po:n
@@ -69021,7 +69104,12 @@
 ತೆಕ್ಕೆಯಿಸು/Nu po:n
 ತೆಕ್ಕೆಯ್ಸು/Vb po:v
 ತೆಕ್ಕೆವರಿ/Vb po:v
-ತೆಕ್ಕೆಹಾಯು/Vb po:v
+ತೆಕ್ಕೆಹಾದ/Vp st:ತೆಕ್ಕೆಹಾಯು po:v
+ತೆಕ್ಕೆಹಾದು/Vc st:ತೆಕ್ಕೆಹಾಯು po:v
+ತೆಕ್ಕೆಹಾಯಿತು st:ತೆಕ್ಕೆಹಾಯು po:v is:+past.3sn
+ತೆಕ್ಕೆಹಾಯು/Vr po:v
+ತೆಕ್ಕೆಹಾಯ್ದ/Vp st:ತೆಕ್ಕೆಹಾಯು po:v
+ತೆಕ್ಕೆಹಾಯ್ದು/Vc st:ತೆಕ್ಕೆಹಾಯು po:v
 ತೆಗಪು/Vb po:v
 ತೆಗಲಮುಗು/Nu po:n
 ತೆಗಲೆ/Ne po:n
@@ -69086,6 +69174,7 @@
 ತೆನೆನಿಂತ/Vp st:ತೆನೆನಿಲ್ಲು po:v
 ತೆನೆನಿಂತಿತು st:ತೆನೆನಿಲ್ಲು po:v is:+past.3sn
 ತೆನೆನಿಂತು/Vc st:ತೆನೆನಿಲ್ಲು po:v
+ತೆನೆನಿಂದು/Vc st:ತೆನೆನಿಲ್ಲು po:v
 ತೆನೆನಿಲ್ಲು/Vr po:v
 ತೆನೆಬಲಿ/Vb po:v
 ತೆನೆಬಿಟ್ಟ/Vp st:ತೆನೆಬಿಡು po:v
@@ -75025,6 +75114,8 @@
 ದೊರೆಯ/Na po:n
 ದೊರೆಯಕ್ಕರ/Na po:n
 ದೊರೆಯಿಸು/Vb po:v
+ದೊರೆಯುವಂತಾದದ್ದನ್ನು st:ದೊರೆ po:v is:+sim|ಆಗು+v+vn.past+acc
+ದೊರೆಯುವಂತಾದುದರಿಂದ st:ದೊರೆ po:v is:+sim|ಆಗು+v+vn.past+ins
 ದೊರೆಯೆಣಿಸು/Vb po:v
 ದೊರೆವಕ್ಕಿ/Ne po:n
 ದೊರೆವಟ್ಟೆ/Ne po:n
@@ -78847,6 +78938,11 @@
 ನಾನಾದೇಸಿ/Ne po:n
 ನಾನಾಲಿಂಗ/Na po:n
 ನಾನಾವಚನ/Na po:n
+ನಾನಿನ್ನು st:ನಾನು po:pron is:|ಇನ್ನು+adv
+ನಾನಿನ್ನೂ st:ನಾನು po:pron is:|ಇನ್ನು+adv+also
+ನಾನಿಲ್ಲ/Px st:ನಾನು po:pron is:|ಇರು+v+neg
+ನಾನಿಲ್ಲದ st:ನಾನು po:pron is:|ಇರು+v+rel.neg
+ನಾನಿಲ್ಲದೆ st:ನಾನು po:pron is:|ಇರು+v+neg.cp
 ನಾನು/Aj po:pron
 ನಾನೂರ st:ನಾನೂರು po:num
 ನಾನೂರನೆಯ st:ನಾನೂರು po:num is:+ord
@@ -79379,6 +79475,7 @@
 ನಿಂದಿರಿಕೆ/Ne po:n
 ನಿಂದಿರಿಸು/Vb po:v
 ನಿಂದಿಸು/Vb po:v
+ನಿಂದು/Vc st:ನಿಲ್ಲು po:v
 ನಿಂದೆ/Ne po:n
 ನಿಂದೋಪಮೆ/Ne po:n
 ನಿಂದ್ಯ/Aj po:adj
@@ -82227,6 +82324,11 @@
 ನೀತಿಹೀನ/Na po:n
 ನೀತಿಹೀನೆ/Ne po:n
 ನೀಧ್ರ/Na po:n
+ನೀನಿನ್ನು st:ನೀನು po:pron is:|ಇನ್ನು+adv
+ನೀನಿನ್ನೂ st:ನೀನು po:pron is:|ಇನ್ನು+adv+also
+ನೀನಿಲ್ಲ/Px st:ನೀನು po:pron is:|ಇರು+v+neg
+ನೀನಿಲ್ಲದ st:ನೀನು po:pron is:|ಇರು+v+rel.neg
+ನೀನಿಲ್ಲದೆ st:ನೀನು po:pron is:|ಇರು+v+neg.cp
 ನೀನು/Aj po:pron
 ನೀನ್ po:x
 ನೀಪ/Aj po:adj
@@ -82417,6 +82519,7 @@
 ನೀರುನಿಂತ/Vp st:ನೀರುನಿಲ್ಲು po:v
 ನೀರುನಿಂತಿತು st:ನೀರುನಿಲ್ಲು po:v is:+past.3sn
 ನೀರುನಿಂತು/Vc st:ನೀರುನಿಲ್ಲು po:v
+ನೀರುನಿಂದು/Vc st:ನೀರುನಿಲ್ಲು po:v
 ನೀರುನಿಲ್ಲು/Vr po:v
 ನೀರುನೆತ್ತಿ/Ne po:n
 ನೀರುನೇರಳೆ/Ne po:n
@@ -83704,6 +83807,7 @@
 ನೆಲೆನಿಂತ/Vp st:ನೆಲೆನಿಲ್ಲು po:v
 ನೆಲೆನಿಂತಿತು st:ನೆಲೆನಿಲ್ಲು po:v is:+past.3sn
 ನೆಲೆನಿಂತು/Vc st:ನೆಲೆನಿಲ್ಲು po:v
+ನೆಲೆನಿಂದು/Vc st:ನೆಲೆನಿಲ್ಲು po:v
 ನೆಲೆನಿಲ್ಲು/Vr po:v
 ನೆಲೆಬಿದ್ದ/Vp st:ನೆಲೆಬೀಳು po:v
 ನೆಲೆಬಿದ್ದಿತು st:ನೆಲೆಬೀಳು po:v is:+past.3sn
@@ -94071,6 +94175,7 @@
 ಪ್ರತಾರಣ/Na po:n
 ಪ್ರತಾರಿಸು/Vb po:v
 ಪ್ರತಿ/Px po:det
+ಪ್ರತಿ/Ne po:n
 ಪ್ರತಿಕಕ್ಷಿ/Ne po:n
 ಪ್ರತಿಕರ್ಮ/Na po:n
 ಪ್ರತಿಕಾಯ/Na po:n
@@ -94273,6 +94378,7 @@
 ಪ್ರತಿಯಿಟ್ಟು/Vc st:ಪ್ರತಿಯಿಡು po:v
 ಪ್ರತಿಯಿಡು/Vr po:v
 ಪ್ರತಿಯಿನ/Na po:n
+ಪ್ರತಿಯೊಂದು/Nd po:pron
 ಪ್ರತಿಯೋಗ/Na po:n
 ಪ್ರತಿಯೋಗಿ/Aj po:adj
 ಪ್ರತಿಯೋಗಿ/Ne po:n
@@ -98197,6 +98303,8 @@
 ಬಹಲಿಕೆ/Ne po:n
 ಬಹಲು/Nu po:n
 ಬಹಳ/Px po:adv
+ಬಹಳಷ್ಟು/Px po:det
+ಬಹಳಷ್ಟು/Nu po:n
 ಬಹಳಿಕೆ/Ne po:n
 ಬಹಳಿತ/Aj po:adj
 ಬಹಳಿಸು/Vb po:v
@@ -101768,6 +101876,14 @@
 ಬೇಕಾಯ್ದೆಶೀರ/Aj po:adj
 ಬೇಕಾಯ್ದೆಶೀರ/Na po:n
 ಬೇಕಿ/Ne po:n
+ಬೇಕಿತ್ತು/Px st:ಬೇಕು po:v is:|ಇರು+v+past.3sn
+ಬೇಕಿದೆ/Px st:ಬೇಕು po:v is:|ಇರು+v+pres.3sn
+ಬೇಕಿದ್ದ st:ಬೇಕು po:v is:|ಇರು+v+rel.past
+ಬೇಕಿದ್ದರೂ st:ಬೇಕು po:v is:|ಇರು+v+conc
+ಬೇಕಿದ್ದರೆ st:ಬೇಕು po:v is:|ಇರು+v+cond
+ಬೇಕಿರಲಿಲ್ಲ/Px st:ಬೇಕು po:v is:|ಇರು+v+past.neg
+ಬೇಕಿರುವ st:ಬೇಕು po:v is:|ಇರು+v+rel.npst
+ಬೇಕಿಲ್ಲ/Px st:ಬೇಕು po:v is:|ಇರು+v+neg
 ಬೇಕು po:v
 ಬೇಕೂಪ/Na po:n
 ಬೇಕೂಫ/Na po:n
@@ -105869,6 +105985,7 @@
 ಮದುವೆನಿಂತ/Vp st:ಮದುವೆನಿಲ್ಲು po:v
 ಮದುವೆನಿಂತಿತು st:ಮದುವೆನಿಲ್ಲು po:v is:+past.3sn
 ಮದುವೆನಿಂತು/Vc st:ಮದುವೆನಿಲ್ಲು po:v
+ಮದುವೆನಿಂದು/Vc st:ಮದುವೆನಿಲ್ಲು po:v
 ಮದುವೆನಿಲಿಸು/Vb po:v
 ಮದುವೆನಿಲ್ಲು/Vr po:v
 ಮದುವೆನೆರೆ/Vb po:v
@@ -108849,6 +108966,7 @@
 ಮಾವ/Nm po:n
 ಮಾವಂತ/Na po:n
 ಮಾವಂತಿಗ/Na po:n
+ಮಾವಂದಿರು/Np st:ಮಾವ po:n is:+pl
 ಮಾವಟಿ/Ne po:n
 ಮಾವಟಿಗ/Na po:n
 ಮಾವಡು/Nu po:n
@@ -112539,6 +112657,7 @@
 ಮೇಥಿಕೆ/Ne po:n
 ಮೇಥಿನಿ/Ne po:n
 ಮೇದ/Nm po:n
+ಮೇದ/Vp st:ಮೇಯು po:v
 ಮೇದಕ/Na po:n
 ಮೇದನಾ/Nv po:n
 ಮೇದರ/Na po:n
@@ -112552,6 +112671,7 @@
 ಮೇದಿನೀಪಾಲ/Na po:n
 ಮೇದಿಸು/Vb po:v
 ಮೇದು/Vb po:v
+ಮೇದು/Vc st:ಮೇಯು po:v
 ಮೇದುರ/Aj po:adj
 ಮೇದುರ/Na po:n
 ಮೇದೆ/Ne po:n
@@ -112589,8 +112709,20 @@
 ಮೇಯ/Na po:n
 ಮೇಯರು/Nu po:n
 ಮೇಯರ್/Nl po:n
+ಮೇಯಿತಂತೆ st:ಮೇಯು po:v is:+past.3sn+hearsay
+ಮೇಯಿತು st:ಮೇಯು po:v is:+past.3sn
+ಮೇಯಿತೆಂದು st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಮೇಯಿತೆಂದೂ st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಮೇಯಿತೆಂಬ st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಮೇಯಿತೆಂಬುದನ್ನು st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಮೇಯಿತೆನ್ನುವ st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಮೇಯಿತೆನ್ನುವುದನ್ನು st:ಮೇಯು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಮೇಯಿತೇ st:ಮೇಯು po:v is:+past.3sn+emph
+ಮೇಯಿತೋ st:ಮೇಯು po:v is:+past.3sn+doubt
 ಮೇಯಿಸು/Vb po:v
-ಮೇಯು/Vb po:v
+ಮೇಯು/Vr po:v
+ಮೇಯ್ದ/Vp st:ಮೇಯು po:v
+ಮೇಯ್ದು/Vc st:ಮೇಯು po:v
 ಮೇರು/NuNv po:n
 ಮೇರುದಂಡ/Na po:n
 ಮೇರುದಂಡೆ/Ne po:n
@@ -118833,6 +118965,10 @@
 ವಡುವಿನಗಿಡ/Na po:n
 ವಡೆ/Ne po:n
 ವಡೆಮೂಡಿಗೆ/Ne po:n
+ವಡೋದರಾ/Nv po:n
+ವಡೋದರಾದ st:ವಡೋದರಾ po:n is:+gen
+ವಡೋದರಾದಲ್ಲಿ/Px st:ವಡೋದರಾ po:n is:+loc
+ವಡೋದರಾದಿಂದ st:ವಡೋದರಾ po:n is:+ins
 ವಡ್ಡ/Aj po:adj
 ವಡ್ಡ/Nm po:n
 ವಡ್ಡಂತಿ/Ne po:n
@@ -132393,6 +132529,7 @@
 ಸಾಧಿತನಾಮಪ್ರಕೃತಿ/Ne po:n
 ಸಾಧಿತಶಬ್ದ/Na po:n
 ಸಾಧಿಷ್ಠಿತ/Na po:n
+ಸಾಧಿಸಿದಂತಾಯಿತೆಂದು st:ಸಾಧಿಸು po:v is:+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
 ಸಾಧಿಸು/Vb po:v
 ಸಾಧಿಸುಹ/Na po:n
 ಸಾಧು/Aj po:adj
@@ -133316,6 +133453,7 @@
 ಸಿಕ್ಕಿತೇ st:ಸಿಗು po:v is:+past.3sn+emph
 ಸಿಕ್ಕಿತೋ st:ಸಿಗು po:v is:+past.3sn+doubt
 ಸಿಕ್ಕಿದ/Vp st:ಸಿಗು po:v
+ಸಿಕ್ಕಿದಂತಾಯಿತೆಂದು st:ಸಿಕ್ಕು po:v is:+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
 ಸಿಕ್ಕಿಸು/Vb po:v
 ಸಿಕ್ಕು/Nd po:n
 ಸಿಕ್ಕು/Vc st:ಸಿಗು po:v
@@ -136528,6 +136666,7 @@
 ಸೊಸನಕಬ್ಬೆ/Ne po:n
 ಸೊಸೆ/Nf po:n
 ಸೊಸೆತನ/Na po:n
+ಸೊಸೆಯಂದಿರು/Np st:ಸೊಸೆ po:n is:+pl
 ಸೊಸ್ತ/Na po:n
 ಸೊಸ್ತಿ/Ne po:n
 ಸೊಸ್ಥಿರ/Na po:n
@@ -136669,6 +136808,7 @@
 ಸೋದರಭಾವ/Na po:n
 ಸೋದರಮಯ್ದುನ/Na po:n
 ಸೋದರಮಾವ/Nm po:n
+ಸೋದರಮಾವಂದಿರು/Np st:ಸೋದರಮಾವ po:n is:+pl
 ಸೋದರಳಿಯ/Nm po:n
 ಸೋದರಸೊಸೆ/Nf po:n
 ಸೋದರಸ್ನೇಹ/Na po:n
@@ -138514,6 +138654,9 @@
 ಹತ್ತಿಟ್ಟು/Vc st:ಹತ್ತಿಡು po:v
 ಹತ್ತಿಡು/Vr po:v
 ಹತ್ತಿರ/Px po:postp
+ಹತ್ತಿರಕ್ಕೆ/Px st:ಹತ್ತಿರ po:postp is:+dat
+ಹತ್ತಿರದ st:ಹತ್ತಿರ po:postp is:+gen
+ಹತ್ತಿರದಲ್ಲಿ/Px st:ಹತ್ತಿರ po:postp is:+loc
 ಹತ್ತಿರು/Aj po:adj
 ಹತ್ತಿರು/Nd po:n
 ಹತ್ತಿರೆ/Aj po:adj
@@ -139204,8 +139347,13 @@
 ಹರಿಹಯ/Na po:n
 ಹರಿಹರ/NaNm po:n
 ಹರಿಹಲಗೆ/Ne po:n
+ಹರಿಹಾದ/Vp st:ಹರಿಹಾಯು po:v
+ಹರಿಹಾದು/Vc st:ಹರಿಹಾಯು po:v
 ಹರಿಹಾಯಿ/Vb po:v
-ಹರಿಹಾಯು/Vb po:v
+ಹರಿಹಾಯಿತು st:ಹರಿಹಾಯು po:v is:+past.3sn
+ಹರಿಹಾಯು/Vr po:v
+ಹರಿಹಾಯ್ದ/Vp st:ಹರಿಹಾಯು po:v
+ಹರಿಹಾಯ್ದು/Vc st:ಹರಿಹಾಯು po:v
 ಹರಿಹು/Nd po:n
 ಹರಿಹುಗಿಲು/Nu po:n
 ಹರಿಹೊನಲು/Nu po:n
@@ -139812,6 +139960,7 @@
 ಹಸೆನಿಂತ/Vp st:ಹಸೆನಿಲ್ಲು po:v
 ಹಸೆನಿಂತಿತು st:ಹಸೆನಿಲ್ಲು po:v is:+past.3sn
 ಹಸೆನಿಂತು/Vc st:ಹಸೆನಿಲ್ಲು po:v
+ಹಸೆನಿಂದು/Vc st:ಹಸೆನಿಲ್ಲು po:v
 ಹಸೆನಿಲ್ಲು/Vr po:v
 ಹಸೆಮಣೆ/Ne po:n
 ಹಸೆಯೀ/Px po:v
@@ -139961,6 +140110,7 @@
 ಹಾತೆ/Ne po:n
 ಹಾತೆಹುಳು/Nu po:n
 ಹಾತೊರೆ/Vb po:v
+ಹಾದ/Vp st:ಹಾಯು po:v
 ಹಾದರ/Na po:n
 ಹಾದರಗಿತ್ತಿ/Ne po:n
 ಹಾದರವಿದ್ದೆ/Ne po:n
@@ -140000,6 +140150,7 @@
 ಹಾದಿಹಿಡಿ/Vb po:v
 ಹಾದಿಹೋಕ/Na po:n
 ಹಾದಿಹೋಕೆ/Ne po:n
+ಹಾದು/Vc st:ಹಾಯು po:v
 ಹಾನ/Na po:n
 ಹಾನಂಜಿ/Ne po:n
 ಹಾನಿ/Ne po:n
@@ -140017,11 +140168,21 @@
 ಹಾಯಿಕ್ಕು/Vb po:v
 ಹಾಯಿಗಡ/Na po:n
 ಹಾಯಿಚಲ/Na po:n
+ಹಾಯಿತಂತೆ st:ಹಾಯು po:v is:+past.3sn+hearsay
+ಹಾಯಿತು st:ಹಾಯು po:v is:+past.3sn
+ಹಾಯಿತೆಂದು st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಹಾಯಿತೆಂದೂ st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಹಾಯಿತೆಂಬ st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹಾಯಿತೆಂಬುದನ್ನು st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹಾಯಿತೆನ್ನುವ st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹಾಯಿತೆನ್ನುವುದನ್ನು st:ಹಾಯು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹಾಯಿತೇ st:ಹಾಯು po:v is:+past.3sn+emph
+ಹಾಯಿತೋ st:ಹಾಯು po:v is:+past.3sn+doubt
 ಹಾಯಿದೋಣಿ/Ne po:n
 ಹಾಯಿಪಟ/Na po:n
 ಹಾಯಿಸು/Vb po:v
 ಹಾಯಿಹಡಗು/Nu po:n
-ಹಾಯು/Vb po:v
+ಹಾಯು/Vr po:v
 ಹಾಯೆನಿಸು/Vb po:v
 ಹಾಯ್ po:adj
 ಹಾಯ್/Nl po:n
@@ -140030,8 +140191,10 @@
 ಹಾಯ್ಗಡ/Na po:n
 ಹಾಯ್ಗುಳಿ/Ne po:n
 ಹಾಯ್ಗೂಳಿ/Ne po:n
+ಹಾಯ್ದ/Vp st:ಹಾಯು po:v
 ಹಾಯ್ದಾಟ/Na po:n
 ಹಾಯ್ದಾಡು/Vb po:v
+ಹಾಯ್ದು/Vc st:ಹಾಯು po:v
 ಹಾಯ್ಸು/Vb po:v
 ಹಾರ/Na po:n
 ಹಾರಂಗಿ/Ne po:n
@@ -142384,11 +142547,24 @@
 ಹೆಣ್ಣುಹೂವು/Nu po:n
 ಹೆಣ್ತಾಳೆ/Ne po:n
 ಹೆಣ್ಮರುಳ/Na po:n
+ಹೆತ್ತ/Vp st:ಹೆರು po:v
 ಹೆತ್ತಪ್ಪ/Na po:n
 ಹೆತ್ತಬ್ಬೆ/Ne po:n
 ಹೆತ್ತಯ್ಯ/Na po:n
 ಹೆತ್ತರಾಣಿಕೆ/Ne po:n
 ಹೆತ್ತರಿಮುಳ್ಳು/Nu po:n
+ಹೆತ್ತವರೊಂದಿಗಿನ st:ಹೆರು po:v is:+ag.past.3p+soc+gen
+ಹೆತ್ತಿತಂತೆ st:ಹೆರು po:v is:+past.3sn+hearsay
+ಹೆತ್ತಿತು st:ಹೆರು po:v is:+past.3sn
+ಹೆತ್ತಿತೆಂದು st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಹೆತ್ತಿತೆಂದೂ st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಹೆತ್ತಿತೆಂಬ st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹೆತ್ತಿತೆಂಬುದನ್ನು st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹೆತ್ತಿತೆನ್ನುವ st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹೆತ್ತಿತೆನ್ನುವುದನ್ನು st:ಹೆರು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹೆತ್ತಿತೇ st:ಹೆರು po:v is:+past.3sn+emph
+ಹೆತ್ತಿತೋ st:ಹೆರು po:v is:+past.3sn+doubt
+ಹೆತ್ತು/Vc st:ಹೆರು po:v
 ಹೆತ್ತುಟ್ಟಿ/Ne po:n
 ಹೆತ್ತುತ್ತಿ/Ne po:n
 ಹೆತ್ತೇಗ/Na po:n
@@ -142589,7 +142765,7 @@
 ಹೆರಹಿಂಗು/Vb po:v
 ಹೆರಿಗೆ/Ne po:n
 ಹೆರಿಸು/Vb po:v
-ಹೆರು/Vb po:v
+ಹೆರು/Vr po:v
 ಹೆರುಗೆ/Ne po:n
 ಹೆರುಳಿ/Ne po:n
 ಹೆರೆ/Ne po:n
@@ -142661,6 +142837,7 @@
 ಹೇಕುಳಿ/Ne po:n
 ಹೇಗ/Na po:n
 ಹೇಗತನ/Na po:n
+ಹೇಗಿರಬೇಕೆಂಬುದು/Nd st:ಹೇಗೆ po:adv is:|ಇರು+v+deb|ಎನ್ನು+v+vn
 ಹೇಗೆ/Pq po:adv
 ಹೇಜಿಬ/Na po:n
 ಹೇಜೀಬ/Na po:n
@@ -143407,6 +143584,7 @@
 ಹೊರಗಣ/Na po:n
 ಹೊರಗಣಿಸು/Vb po:v
 ಹೊರಗು/Nu po:n
+ಹೊರಗುಳಿ/Vb po:v
 ಹೊರಗೆ/Px po:postp
 ಹೊರಗೆಡವು/Vb po:v
 ಹೊರಗೆಡಹು/Vb po:v
@@ -143419,8 +143597,23 @@
 ಹೊರಜೀಬಿ/Ne po:n
 ಹೊರಜೆ/Ne po:n
 ಹೊರಜೆಗಟ್ಟು/Vb po:v
+ಹೊರಟ/Vp st:ಹೊರಡು po:v
+ಹೊರಟನಾದರೂ st:ಹೊರಡು po:v is:+past.3sm|ಆಗು+v+conc
+ಹೊರಟಿತಂತೆ st:ಹೊರಡು po:v is:+past.3sn+hearsay
+ಹೊರಟಿತು st:ಹೊರಡು po:v is:+past.3sn
+ಹೊರಟಿತೆಂದು st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+cp
+ಹೊರಟಿತೆಂದೂ st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+cp+also
+ಹೊರಟಿತೆಂಬ st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹೊರಟಿತೆಂಬುದನ್ನು st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹೊರಟಿತೆನ್ನುವ st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+rel.npst
+ಹೊರಟಿತೆನ್ನುವುದನ್ನು st:ಹೊರಡು po:v is:+past.3sn|ಎನ್ನು+v+vn+acc
+ಹೊರಟಿತೇ st:ಹೊರಡು po:v is:+past.3sn+emph
+ಹೊರಟಿತೋ st:ಹೊರಡು po:v is:+past.3sn+doubt
+ಹೊರಟಿದ್ದರಲ್ಲಿಯೇ st:ಹೊರಡು po:v is:+cp|ಇರು+v+vn.past+loc+emph
+ಹೊರಟಿದ್ದರಿಂದಾಗಿ st:ಹೊರಡು po:v is:+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp
+ಹೊರಟು/Vc st:ಹೊರಡು po:v
 ಹೊರಡಿಸು/Vb po:v
-ಹೊರಡು/Vb po:v
+ಹೊರಡು/Vr po:v
 ಹೊರಣಿ/Ne po:n
 ಹೊರಣೆ/Ne po:n
 ಹೊರತಂತು st:ಹೊರತರು po:v is:+past.3sn
@@ -143493,13 +143686,21 @@
 ಹೊರಸು/Vb po:v
 ಹೊರಸೂಸು/Vb po:v
 ಹೊರಹಾಕು/Vb po:v
-ಹೊರಹಾಯು/Vb po:v
+ಹೊರಹಾದ/Vp st:ಹೊರಹಾಯು po:v
+ಹೊರಹಾದು/Vc st:ಹೊರಹಾಯು po:v
+ಹೊರಹಾಯಿತು st:ಹೊರಹಾಯು po:v is:+past.3sn
+ಹೊರಹಾಯು/Vr po:v
+ಹೊರಹಾಯ್ದ/Vp st:ಹೊರಹಾಯು po:v
+ಹೊರಹಾಯ್ದು/Vc st:ಹೊರಹಾಯು po:v
 ಹೊರಹು/Nu po:n
 ಹೊರಹೊಂಡು/Vb po:v
 ಹೊರಹೊಮ್ಮಿಸು/Vb po:v
 ಹೊರಹೊಮ್ಮು/Vb po:v
+ಹೊರಹೊರಟ/Vp st:ಹೊರಹೊರಡು po:v
+ಹೊರಹೊರಟಿತು st:ಹೊರಹೊರಡು po:v is:+past.3sn
+ಹೊರಹೊರಟು/Vc st:ಹೊರಹೊರಡು po:v
 ಹೊರಹೊರಡಿಸು/Vb po:v
-ಹೊರಹೊರಡು/Vb po:v
+ಹೊರಹೊರಡು/Vr po:v
 ಹೊರಾಂಗಣ/Na po:n
 ಹೊರಿಗೆ/Ne po:n
 ಹೊರಿಗೆವಾಳ/Na po:n
