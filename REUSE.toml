@@ -14,8 +14,8 @@ SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = "dict/kn_IN.dic"
-SPDX-FileCopyrightText = ["V. Krishna, Alar (https://alar.ink)", "2026 The Open Kannada Authors"]
-SPDX-License-Identifier = "ODbL-1.0"
+SPDX-FileCopyrightText = ["V. Krishna, Alar (https://alar.ink)", "2004-2026 Unicode, Inc.", "2026 The Open Kannada Authors"]
+SPDX-License-Identifier = "ODbL-1.0 AND Unicode-3.0"
 
 [[annotations]]
 path = "dict/kn_IN-wikipedia.dic"

@@ -415,9 +415,9 @@ mod tests {
     }
 
     #[test]
-    fn to_speak_is_closed_class_with_its_verb_forms() {
+    fn listed_verbs_and_names_take_their_endings() {
         let analyzer = closed_class();
-        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು"]
+        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು", "ಚೆಲ್ಸಿಯಲ್ಲಿ"]
         {
             assert!(analyzer.accepts(form), "{form}");
         }

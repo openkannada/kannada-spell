@@ -121,7 +121,7 @@ Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+ac
 | `|ಒಂದು+num…`, `|ಒಬ್ಬ+pron`, `|ಒಬ್ಬರು+pron` after a noun | "a", "one of" | ಮರವೊಂದು, ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ |
 | `|ಉಳ್ಳ+adj` after a noun | "having" | ಮರಗಳುಳ್ಳ |
 | `|ಎಲ್ಲ+pron` after a noun | "all" | ಮರಗಳೆಲ್ಲ, ಮರಗಳನ್ನೆಲ್ಲ |
-| `|ಏನು+pron` after a noun | "what is" | ಉದ್ದೇಶವೇನು |
+| `|ಏನು+pron` after a noun or a verbal noun | "what is", "what someone did" | ಉದ್ದೇಶವೇನು, ಮಾಡಿದ್ದೇನು |
 | `|ಉಂಟು+v` after a noun | "there is" | ಮರಗಳುಂಟು |
 | `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect and the progressive itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ |
 | `|ಪಡು+v+…` after `pass` | formal passive | ಮಾಡಲ್ಪಟ್ಟಿದೆ |

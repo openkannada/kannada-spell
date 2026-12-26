@@ -230,6 +230,14 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
 }
 
+/// Pieces of words that 3 or more forms happen to support: ನಿಂದ್ of ನಿಂದ, ವಡೋದ of ವಡೋದರಾ. No
+/// ratio tells them from names such as ಗೋವಿಂದ್ beside ಗೋವಿಂದ. Listed without a final ್ or ು.
+const PIECES: &[&str] = &["ತಮ್ಮನ", "ನಂತ", "ನಿಂದ", "ಯರ", "ರಿಂದ", "ವಡೋದ", "ವುಂಟ"];
+
+fn is_piece(stem: &str) -> bool {
+    PIECES.contains(&stem.trim_end_matches([VIRAMA, 'ು']))
+}
+
 /// The known word that `stem` is with a virama or "ು" added, when `stem` is hardly ever written.
 fn known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts) -> Option<String> {
     let word = stem.strip_suffix([VIRAMA, 'ು'])?;
@@ -435,7 +443,10 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
             .into_iter()
             .filter(|&i| !explained[i as usize])
             .collect();
-        if fresh.len() < MIN_FORMS || !plausible_loan(&stem, class, analyzer, train) {
+        if fresh.len() < MIN_FORMS
+            || is_piece(&stem)
+            || !plausible_loan(&stem, class, analyzer, train)
+        {
             continue;
         }
         // A stem that is already a word, such as the verb form ಮುಖ್ಯವಾದುದು, is not a new noun,
@@ -595,6 +606,23 @@ mod tests {
             "{:?}",
             induced.stems
         );
+    }
+
+    #[test]
+    fn listed_pieces_of_words_are_not_stems() {
+        let analyzer = Analyzer::new(Lexicon::from_entries([]));
+        for (piece, name) in [("ನಿಂದ್", "ಗಿಂದ್"), ("ವಡೋದ", "ಗಡೋದ")]
+        {
+            let learned = |stem: &str| {
+                let forms = ["", "ನ", "ನಲ್ಲಿ", "ನಿಂದ"].map(|end| format!("{stem}{end}"));
+                let train = counts(&forms.each_ref().map(|form| (form.as_str(), 9)));
+                let stems = induce(&analyzer, &Evidence::of(&train)).stems;
+                stems.iter().any(|e| e.stem == stem)
+            };
+            assert!(learned(name), "{name}");
+            assert!(!learned(piece), "{piece}");
+        }
+        assert!(is_piece("ನಿಂದು") && !is_piece("ಗೋವಿಂದ್"));
     }
 
     #[test]

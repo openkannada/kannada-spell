@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- The irregular pasts of 5 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು and ಕದ್ದು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
+- More endings on joined verbs: ಮಾಡಿದ್ದೇನು, ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಹೇಳಿರುವುದಾಗಿ, ಒಳಗೊಂಡಿರುವುದಲ್ಲದೆ, ಉಳಿಸಿಕೊಳ್ಳಬೇಕೆಂದು, ಉಳಿಸಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ, ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ.
 - `kspell induce` learns verbs that end in a known verb: ಕಂಡುಹಿಡಿ, ರದ್ದುಮಾಡು, ಮರೆತುಹೋಗು, ದೂರವಿಡು, ಕರೆದೊಯ್ಯು. ಮಾತನಾಡು is in the closed-class list, and any verb takes ಕೊಡು, "for someone" (ಮಾಡಿಕೊಡಿ, ಹುಡುಕಿಕೊಟ್ಟರು).
 - Words written joined to a noun: ಇರು in more forms (ಮರವಿರುವ, ಮರವಿದ್ದರೆ, ಮರವಿಲ್ಲದೆ), ಒಂದು and ಒಬ್ಬ (ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ), ಉಳ್ಳ, ಎಲ್ಲ, ಉಂಟು and ಏನು, the accusative with ಆಗಿ (ಮರವನ್ನಾಗಿ), and the endings of ನಗರದತ್ತ, ದೇಶದಾದ್ಯಂತ, ಮರದೊಡನೆ, ಮನೆಯೊಳಗಿನ and ಮರದವರೆಗಿನ.
 - More written verb forms: the older future (ಮಾಡುವರು, ಮಾಡುವುವು), ಮಾಡಿದುವು, the noun ಮಾಡುವಿಕೆ with its cases, ಮಾಡಿದ್ದರಿಂದ, ಮಾಡುವಂಥ, ಮಾಡಿದಂತೆಯೇ, ಮಾಡುವಲ್ಲಿನ, ಇಲ್ಲದಿದ್ದರೆ, and the commands ತನ್ನಿ and ಬನ್ನಿ in compounds.
@@ -29,6 +31,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- 7 pieces of words are no longer accepted: ತಮ್ಮನ್, ನಂತ್, ನಿಂದ್, ಯರ್, ರಿಂದ್, ವಡೋದ and ವುಂಟ್.
 - 1,112 verbs in Alar that end in an irregular verb now conjugate like it. The checker marked ಹೊರಬಿದ್ದಿದೆ, ಹದಗೆಟ್ಟಿದೆ and ಮೀಸಲಿಟ್ಟಿದೆ, and accepted ಹೆಸರಿಡಿದ for ಹೆಸರಿಟ್ಟ.
 - `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.
 - `kspell phonetic` reads a Kannada word with a stray Latin letter, such as "ಕನ್ನಡa", as Kannada. Before, it gave only the key of the Latin letter.

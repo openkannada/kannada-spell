@@ -226,6 +226,34 @@ const PAST_NOUNS: &[(&str, &str, Declension)] = &[
     ("ಅವರು", "+ag.past.3p", Declension::Plural),
 ];
 
+/// What a fused auxiliary's modal takes: ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ, ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು, ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ.
+const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಆದ", "|ಆಗು+v+rel.past"),
+    ("ಆದರೆ", "|ಆಗು+v+cond"),
+    ("ಆದರೂ", "|ಆಗು+v+conc"),
+    ("ಆಯಿತು", "|ಆಗು+v+past.3sn"),
+    ("ಆಗುತ್ತದೆ", "|ಆಗು+v+npst.3sn"),
+    ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಆಗಿತ್ತು", "|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಇದೆ", "|ಇರು+v+pres.3sn"),
+    ("ಇತ್ತು", "|ಇರು+v+past.3sn"),
+    ("ಇರುವ", "|ಇರು+v+rel.npst"),
+    ("ಎಂದು", "|ಎನ್ನು+v+cp"),
+    ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
+    ("ಎಂಬ", "|ಎನ್ನು+v+rel.npst"),
+    ("ಎಂಬುದು", "|ಎನ್ನು+v+vn"),
+    ("ಎಂಬುದನ್ನು", "|ಎನ್ನು+v+vn+acc"),
+];
+
+/// What a fused auxiliary's ಉವುದು takes: ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಮಾಡಿರುವುದಲ್ಲದೆ.
+const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಆಗಿಯೂ", "|ಆಗು+v+cp+also"),
+    ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
+];
+
 /// A verb whose past stem or participle does not follow the regular pattern.
 pub struct IrregularVerb {
     pub root: &'static str,
@@ -303,6 +331,7 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
             ("ಇದ್ದಕ್ಕೆ", "+vn.past+dat"),
             ("ಇದ್ದಕ್ಕಾಗಿ", "+vn.past+purp"),
             ("ಇದ್ದರಿಂದ", "+vn.past+ins"),
+            ("ಇದ್ದೇನು", "+vn.past|ಏನು+pron"),
         ],
         nouns: &[],
     },
@@ -337,7 +366,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     },
     irregular("ಅನ್ನು", &["ಅಂದ"], &["ಅಂದು"], &["ಅಂದಿತು"]),
     irregular("ಕೊಳ್ಳು", &["ಕೊಂಡ"], &["ಕೊಂಡು"], &["ಕೊಂಡಿತು"]),
-    irregular("ನಿಲ್ಲು", &["ನಿಂತ"], &["ನಿಂತು"], &["ನಿಂತಿತು"]),
+    // The older past ನಿಂದ is left out: the ending of ಅವನಿಂದ, written apart, looks the same.
+    irregular("ನಿಲ್ಲು", &["ನಿಂತ"], &["ನಿಂತು", "ನಿಂದು"], &["ನಿಂತಿತು"]),
     irregular("ಗೆಲ್ಲು", &["ಗೆದ್ದ"], &["ಗೆದ್ದು"], &["ಗೆದ್ದಿತು"]),
     irregular("ಕೊಲ್ಲು", &["ಕೊಂದ"], &["ಕೊಂದು"], &["ಕೊಂದಿತು"]),
     irregular("ಕೂರು", &["ಕೂತ"], &["ಕೂತು"], &["ಕೂತಿತು"]),
@@ -355,6 +385,11 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಹೊಯ್ಯು", &["ಹೊಯ್ದ"], &["ಹೊಯ್ದು"], &["ಹೊಯ್ದಿತು"]),
     irregular("ತೊಯ್ಯು", &["ತೊಯ್ದ"], &["ತೊಯ್ದು"], &["ತೊಯ್ದಿತು"]),
     irregular("ಕಾಯು", &["ಕಾದ"], &["ಕಾದು"], &["ಕಾಯಿತು"]),
+    irregular("ಹಾಯು", &["ಹಾಯ್ದ", "ಹಾದ"], &["ಹಾಯ್ದು", "ಹಾದು"], &["ಹಾಯಿತು"]),
+    irregular("ಮೇಯು", &["ಮೇಯ್ದ", "ಮೇದ"], &["ಮೇಯ್ದು", "ಮೇದು"], &["ಮೇಯಿತು"]),
+    irregular("ಹೊರಡು", &["ಹೊರಟ"], &["ಹೊರಟು"], &["ಹೊರಟಿತು"]),
+    irregular("ಹೆರು", &["ಹೆತ್ತ"], &["ಹೆತ್ತು"], &["ಹೆತ್ತಿತು"]),
+    irregular("ಕದಿ", &["ಕದ್ದ"], &["ಕದ್ದು"], &["ಕದಿಯಿತು"]),
     irregular("ಸಲ್ಲು", &["ಸಂದ"], &["ಸಂದು"], &["ಸಂದಿತು"]),
     irregular("ಮೀಯು", &["ಮಿಂದ"], &["ಮಿಂದು"], &["ಮಿಂದಿತು"]),
 ];
@@ -387,6 +422,8 @@ const COMPOUND_HEADS: &[(&str, &str)] = &[
     ("ಸೋಲು", "ಸೋಲು"),
     ("ಹೊರು", "ಹೊರು"),
     ("ಕಾಯು", "ಕಾಯು"),
+    ("ಹಾಯು", "ಹಾಯು"),
+    ("ಹೊರಡು", "ಹೊರಡು"),
     ("ಗಾಯು", "ಕಾಯು"),
     ("ಮರೆ", "ಮರೆ"),
     ("ಕಲಿ", "ಕಲಿ"),
@@ -550,6 +587,12 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
             };
             if depth == Depth::Full {
                 forms.extend(predicates(&noun));
+                if tags.starts_with("+vn") && *declension == Declension::This {
+                    forms.extend(noun.then("ಏನು", "|ಏನು+pron"));
+                    forms.extend(noun.then("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"));
+                }
+            } else if depth != Depth::Quoted && *tags == "+vn" {
+                forms.extend(extend(std::slice::from_ref(&noun), FUSED_VN_PREDICATES));
             }
             forms.extend(cases(&noun, *declension));
         }
@@ -582,6 +625,8 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
     for modal in extend(std::slice::from_ref(&host), MODALS) {
         if depth == Depth::Full {
             forms.extend(predicates(&modal));
+        } else if depth != Depth::Quoted && modal.tags != "+abil" {
+            forms.extend(extend(std::slice::from_ref(&modal), FUSED_MODAL_PREDICATES));
         }
         forms.extend(extend(std::slice::from_ref(&modal), CLITICS));
         forms.extend(with_clause_ends(vec![modal], depth));
@@ -910,6 +955,13 @@ mod tests {
             ("ಸೋಲು", "ಸೋತರು"),
             ("ಕೊಯ್ಯು", "ಕೊಯ್ದರು"),
             ("ಕಾಯು", "ಕಾದರು"),
+            ("ಹಾಯು", "ಹಾಯ್ದರು"),
+            ("ಹರಿಹಾಯು", "ಹರಿಹಾಯ್ದರು"),
+            ("ಹೊರಡು", "ಹೊರಟರು"),
+            ("ಹೊರಹೊರಡು", "ಹೊರಹೊರಟರು"),
+            ("ಮೇಯು", "ಮೇಯ್ದರು"),
+            ("ಹೆರು", "ಹೆತ್ತರು"),
+            ("ಕದಿ", "ಕದ್ದರು"),
         ] {
             let stems = irregular_stems(root).unwrap();
             let forms = past_stem_forms(&stems.past[0]);
@@ -1010,6 +1062,36 @@ mod tests {
         ] {
             assert!(has(existential(), text, tags), "{text} {tags}");
         }
+    }
+
+    #[test]
+    fn verbal_nouns_take_what_and_the_reporting_endings() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವುದೇನು", "+vn|ಏನು+pron"),
+            ("ಮಾಡಿದ್ದೇನು", "+cp|ಇರು+v+vn.past|ಏನು+pron"),
+            ("ಮಾಡುವುದಲ್ಲದೇ", "+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ", "+cp|ಕೊಳ್ಳು+v+vn|ಆಗು+v+cp"),
+            ("ಮಾಡಿರುವುದಾಗಿ", "+cp|ಇರು+v+vn|ಆಗು+v+cp"),
+            ("ಮಾಡಿರುವುದಾಗಿಯೂ", "+cp|ಇರು+v+vn|ಆಗು+v+cp+also"),
+            ("ಮಾಡಿರುವುದಲ್ಲದೆ", "+cp|ಇರು+v+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿರುವುದಲ್ಲದೇ", "+cp|ಇರು+v+vn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾದರೆ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cond"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾದ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು", "+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ", "+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡುವಿಕೆಯೇನು"));
+        assert!(!quotative().iter().any(|f| f.text == "ಎನ್ನುವುದಾಗಿ"));
+    }
+
+    #[test]
+    fn to_stand_keeps_its_older_participle() {
+        let forms = irregular_verb_forms(&irregular_stems("ನಿಲ್ಲು").unwrap());
+        assert!(has(&forms, "ನಿಂತು", "+cp") && has(&forms, "ನಿಂದು", "+cp"));
+        assert!(!forms.iter().any(|f| f.text == "ನಿಂದ"));
     }
 
     #[test]
@@ -1129,7 +1211,7 @@ mod tests {
 
     #[test]
     fn irregular_verb_count_matches_the_readme() {
-        assert_eq!(IRREGULAR_VERBS.len(), 44);
+        assert_eq!(IRREGULAR_VERBS.len(), 49);
     }
 
     #[test]
