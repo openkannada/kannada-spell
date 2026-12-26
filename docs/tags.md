@@ -54,7 +54,7 @@ The lemma is the dictionary form: the nominative singular for nouns, the root (t
 | `through` | "throughout" | ದೇಶದಾದ್ಯಂತ |
 | `also` | clitic ಊ, "also", "even" | ಮರವೂ |
 | `emph` | clitic ಏ, "itself", "only" | ಮರವೇ |
-| `voc` | addressing people, after `pl` | ಸ್ನೇಹಿತರೆ |
+| `voc` | addressing people, after `pl`, when a word has no other reading | ಸ್ನೇಹಿತರೆ |
 
 ## Verbs
 
