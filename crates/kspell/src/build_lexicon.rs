@@ -452,7 +452,7 @@ mod tests {
                 assert!(analyzer.accepts(&form), "{form}");
             }
         }
-        for form in ["ಒಂಬೈನೂರು", "ಒಂಬೈನೂರ", "ಏಳನೇ", "ನೂರನೇ"]
+        for form in ["ಒಂಬೈನೂರು", "ಒಂಬೈನೂರ", "ಏಳನೇ", "ನೂರನೇ", "ಐದನೆ", "ಇಪ್ಪತ್ತನೆ"]
         {
             assert!(analyzer.accepts(form), "{form}");
         }

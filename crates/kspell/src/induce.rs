@@ -193,6 +193,8 @@ pub struct Induced {
 /// ವಿರುದಧ for ವಿರುದ್ಧ.
 const DROPPED_SIGNS: &[char] = &['ು', 'ಿ', VIRAMA];
 
+const VOWEL_SIGNS: &[char] = &['ಾ', 'ಿ', 'ೀ', 'ು', 'ೂ', 'ೃ', 'ೆ', 'ೇ', 'ೈ', 'ೊ', 'ೋ', 'ೌ'];
+
 /// Every spelling of `word` with 1 of `signs` put back after a bare consonant.
 fn with_a_dropped_sign(word: &str, signs: &[char]) -> Vec<String> {
     let chars: Vec<char> = word.chars().collect();
@@ -226,11 +228,11 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
 }
 
-/// True when `stem` is a known word with a virama or "ು" added, and is hardly ever written.
-fn is_a_known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts) -> bool {
-    stem.strip_suffix([VIRAMA, 'ು']).is_some_and(|word| {
-        train.get(word) >= STRAY_SIGN_RATIO * train.get(stem).max(1) && analyzer.accepts(word)
-    })
+/// The known word that `stem` is with a virama or "ು" added, when `stem` is hardly ever written.
+fn known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts) -> Option<String> {
+    let word = stem.strip_suffix([VIRAMA, 'ು'])?;
+    (train.get(word) >= STRAY_SIGN_RATIO * train.get(stem).max(1) && analyzer.accepts(word))
+        .then(|| word.to_string())
 }
 
 /// False for a word that also joins adverbs and pieces of verbs: ಹಾಗಿದ್ದ, ಹಾಗೊಂದು and ಹೊರಬಿದ್ದ
@@ -267,15 +269,34 @@ fn verb_root(stem: &str, class: Class) -> Option<String> {
         .find_map(|(_, ending, root)| Some(format!("{}{root}", stem.strip_suffix(ending)?)))
 }
 
+fn word_before_maker(root: &str) -> Option<&str> {
+    VERB_MAKERS
+        .iter()
+        .find_map(|maker| root.strip_suffix(maker))
+}
+
 /// A verb made with 1 of [`VERB_MAKERS`] needs a known word before it, so that a misspelled
 /// noun (ಅಭಿವೃದ್ದಿಗೊಳಿಸು) does not become a verb. Alar has the short verbs, so a short new one is
 /// a piece of a word, such as ವೆನಿಸು.
 fn plausible_verb(root: &str, analyzer: &Analyzer) -> bool {
     akshara_count(root) >= 4
-        && VERB_MAKERS
-            .iter()
-            .find_map(|maker| root.strip_suffix(maker))
+        && word_before_maker(root)
             .is_none_or(|word| akshara_count(word) >= 2 && analyzer.accepts(word))
+}
+
+/// Every spelling of `word` with 1 vowel sign left out or put after a bare consonant.
+fn vowel_sign_slips(word: &str) -> Vec<String> {
+    let chars: Vec<char> = word.chars().collect();
+    let mut out = Vec::new();
+    for i in 0..chars.len() {
+        if is_vowel_sign(chars[i]) {
+            let mut edited = chars.clone();
+            edited.remove(i);
+            out.push(edited.into_iter().collect());
+        }
+    }
+    out.extend(with_a_dropped_sign(word, VOWEL_SIGNS));
+    out
 }
 
 /// True when a word that `known` accepts is at most `steps` confusions from `word`.
@@ -326,6 +347,17 @@ fn by_support<K: Clone + Ord + Hash>(
     candidates
 }
 
+/// The noun in ಆ whose forms were read as `stem` joined to ಆದ or ಆಗಿ: ಸಿನಿಮಾ for ಸಿನಿಮು
+/// (ಸಿನಿಮಾದ), ಇಂಡಿಯಾ for ಇಂಡಿ (ಇಂಡಿಯಾದ).
+fn hidden_noun_in_long_a(stem: &str, train: &Counts) -> Option<String> {
+    let noun = match stem.strip_suffix(['ು', VIRAMA]) {
+        Some(bare) => format!("{bare}ಾ"),
+        None if stem.ends_with('ಿ') => format!("{stem}ಯಾ"),
+        None => return None,
+    };
+    (train.get(&noun) >= train.get(stem).max(1) * MISSPELLING_RATIO).then_some(noun)
+}
+
 pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
     let train = evidence.train;
     let mut likely_misspellings = 0;
@@ -343,6 +375,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         .collect();
 
     let mut explained = vec![false; unknown.len()];
+    let mut inflected = vec![false; unknown.len()];
     let mut induced = Induced {
         stems: Vec::new(),
         whole_words: Vec::new(),
@@ -354,7 +387,11 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         if known(&root, &verbs) || !plausible_verb(&root, analyzer) {
             continue;
         }
-        if is_near(&root, 2, &|w| known(w, &verbs)) {
+        let near = is_near(&root, 2, &|w| known(w, &verbs))
+            // ಮಿತಗೊಳಿಸು and ಮಿತಿಗೊಳಿಸು are 2 verbs, made of ಮಿತ and ಮಿತಿ.
+            || (word_before_maker(&root).is_none()
+                && vowel_sign_slips(&root).iter().any(|w| known(w, &verbs)));
+        if near {
             induced.likely_misspellings += 1;
             continue;
         }
@@ -373,12 +410,23 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
             .into_iter()
             .filter(|&i| !explained[i as usize])
             .collect();
-        // A stem that is already a word, such as the verb form ಮಾಡಬಹುದು, is not a new noun.
-        if fresh.len() < MIN_FORMS
-            || analyzer.accepts(&stem)
-            || !plausible_loan(&stem, class, analyzer, train)
-            || is_a_known_word_with_a_stray_sign(&stem, analyzer, train)
-        {
+        if fresh.len() < MIN_FORMS || !plausible_loan(&stem, class, analyzer, train) {
+            continue;
+        }
+        // A stem that is already a word, such as the verb form ಮುಖ್ಯವಾದುದು, is not a new noun,
+        // but the noun forms it is written in are words: ಮುಖ್ಯವಾದುದೆಂದರೆ.
+        let known = if analyzer.accepts(&stem) {
+            Some(String::new())
+        } else {
+            hidden_noun_in_long_a(&stem, train)
+                .or_else(|| known_word_with_a_stray_sign(&stem, analyzer, train))
+        };
+        if let Some(known) = known {
+            for i in fresh {
+                // ನಟ್ನ starts with ನಟ but is not a form of it.
+                let rest = unknown[i as usize].0.strip_prefix(known.as_str());
+                inflected[i as usize] |= rest.is_some_and(|r| !r.starts_with(VIRAMA));
+            }
             continue;
         }
         if evidence.looks_misspelled(&stem, analyzer) {
@@ -391,7 +439,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         induced.stems.push(Entry::new(&stem, class));
     }
     for (i, &(word, n)) in unknown.iter().enumerate() {
-        if explained[i] || n < MIN_WHOLE_WORD {
+        if explained[i] || (n < MIN_WHOLE_WORD && !inflected[i]) {
             continue;
         }
         induced.whole_words.push(Entry {
@@ -441,11 +489,17 @@ mod tests {
             ("ಬ್ಯಾಂಕ್ನ", 9),
             ("ಬ್ಯಾಂಕ್ನಲ್ಲಿ", 9),
         ]);
-        let stems: Vec<String> = induce(&analyzer, &Evidence::of(&train))
-            .stems
-            .into_iter()
-            .map(|e| e.stem)
+        let induced = induce(&analyzer, &Evidence::of(&train));
+        let kept: Vec<&str> = induced
+            .whole_words
+            .iter()
+            .map(|e| e.stem.as_str())
             .collect();
+        assert!(
+            kept.contains(&"ನಟಿನಿಂದ") && !kept.contains(&"ನಟ್ನ"),
+            "{kept:?}"
+        );
+        let stems: Vec<String> = induced.stems.into_iter().map(|e| e.stem).collect();
         assert!(stems.contains(&"ಬ್ಯಾಂಕ್".to_string()), "{stems:?}");
         assert!(!stems.contains(&"ನಟರ್".to_string()), "hides ನಟರು: {stems:?}");
         for stray in ["ನಟ್", "ನಟು"] {
@@ -455,6 +509,49 @@ mod tests {
             !stems.contains(&"ಗಿಗ್".to_string()),
             "never written alone: {stems:?}"
         );
+    }
+
+    #[test]
+    fn does_not_induce_a_stem_from_the_forms_of_a_noun_in_long_a() {
+        let analyzer = Analyzer::new(Lexicon::from_entries(std::iter::empty()));
+        let stems = |noun: &str, uses: u64, stem: &str| {
+            let base = stem.trim_end_matches(['ು', VIRAMA]);
+            let glide = if base.ends_with('ಿ') { "ಯ" } else { "" };
+            let mut train = counts(&[(noun, uses), (stem, 3)]);
+            for end in ["ಾದ", "ಾಗಿ", "ಾಗಿದೆ", "ಾದರೆ"] {
+                train.add(format!("{base}{glide}{end}"), 9);
+            }
+            induce(&analyzer, &Evidence::of(&train))
+                .stems
+                .into_iter()
+                .any(|e| e.stem == stem)
+        };
+        for (noun, stem) in [("ಸಿನಿಮಾ", "ಸಿನಿಮು"), ("ಇಂಡಿಯಾ", "ಇಂಡಿ")]
+        {
+            assert!(!stems(noun, 9, stem), "{stem} hides {noun}");
+            assert!(stems(noun, 8, stem), "{stem} beside a rare {noun}");
+        }
+    }
+
+    #[test]
+    fn keeps_the_noun_forms_of_a_word_that_is_not_a_new_noun() {
+        let words = |lexicon: &[(&str, Class)], train: &[(&str, u64)]| {
+            let mut kept = whole_words(&Evidence::of(&counts(train)), lexicon);
+            kept.sort();
+            kept
+        };
+        let known = [("ಅನೇಕ", Class::Fixed), ("ಅನೇಕರು", Class::Fixed)];
+        let forms = [("ಅನೇಕರಿಗೆ", 9), ("ಅನೇಕರನ್ನು", 9), ("ಅನೇಕರಲ್ಲಿ", 9), ("ಅಪರೂಪ", 9)];
+        assert_eq!(words(&known, &forms), ["ಅನೇಕರನ್ನು", "ಅನೇಕರಲ್ಲಿ", "ಅನೇಕರಿಗೆ"]);
+        assert!(words(&known, &forms[..2]).is_empty(), "too few forms");
+        let film = [
+            ("ಸಿನಿಮಾ", 90),
+            ("ಸಿನಿಮು", 3),
+            ("ಸಿನಿಮಾದ", 9),
+            ("ಸಿನಿಮಾಗಿದೆ", 9),
+            ("ಸಿನಿಮಾದರೆ", 9),
+        ];
+        assert_eq!(words(&[], &film), ["ಸಿನಿಮಾ", "ಸಿನಿಮಾಗಿದೆ", "ಸಿನಿಮಾದ", "ಸಿನಿಮಾದರೆ"]);
     }
 
     #[test]
@@ -503,6 +600,10 @@ mod tests {
             Entry::new("ಸಕ್ರಿಯ", Class::Adjective),
             Entry::new("ಪ್ರದರ್ಶನ", Class::Noun(Declension::Tree)),
             Entry::new("ಸಂಬಂಧಿಸು", Class::Verb),
+            Entry::new("ಪ್ರತಿಕ್ರಿಯಿಸು", Class::Verb),
+            Entry::new("ನೆರವೇರಿಸು", Class::Verb),
+            Entry::new("ಮಿತಿಗೊಳಿಸು", Class::Verb),
+            Entry::new("ಮಿತ", Class::Adjective),
         ]));
         let train = counts(&[
             ("ಸಕ್ರಿಯಗೊಳಿಸಿ", 9),
@@ -523,6 +624,15 @@ mod tests {
             ("ಸಂಭಂದಿಸಿದ", 9),
             ("ಸಂಭಂದಿಸುವ", 9),
             ("ಸಂಭಂದಿಸಲು", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸಿದ", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸುವ", 9),
+            ("ಪ್ರತಿಕ್ರಯಿಸಲು", 9),
+            ("ನೆರೆವೇರಿಸಿದ", 9),
+            ("ನೆರೆವೇರಿಸುವ", 9),
+            ("ನೆರೆವೇರಿಸಲು", 9),
+            ("ಮಿತಗೊಳಿಸಿದ", 9),
+            ("ಮಿತಗೊಳಿಸುವ", 9),
+            ("ಮಿತಗೊಳಿಸಲು", 9),
             ("ವೆನಿಸಿದ", 9),
             ("ವೆನಿಸುವ", 9),
             ("ವೆನಿಸಲು", 9),
@@ -534,7 +644,7 @@ mod tests {
             .filter(|e| matches!(e.class, Class::Verb | Class::VerbRoot))
             .map(|e| e.stem.as_str())
             .collect();
-        assert_eq!(verbs, ["ಚಿತ್ರೀಕರಿಸು", "ಪ್ರದರ್ಶನಗೊಳ್ಳು", "ಸಕ್ರಿಯಗೊಳಿಸು"]);
+        assert_eq!(verbs, ["ಚಿತ್ರೀಕರಿಸು", "ಪ್ರದರ್ಶನಗೊಳ್ಳು", "ಮಿತಗೊಳಿಸು", "ಸಕ್ರಿಯಗೊಳಿಸು"]);
         let learned = Analyzer::new(Lexicon::from_entries(induced.stems));
         for form in ["ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ", "ಪ್ರದರ್ಶನಗೊಳ್ಳುತ್ತಿದೆ", "ಪ್ರದರ್ಶನಗೊಂಡಿತ್ತು", "ಚಿತ್ರೀಕರಿಸಿದರು"]
         {

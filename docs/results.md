@@ -19,12 +19,12 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 89.8% | 72.1% |
-| Held-out word types seen 5 or more times, accepted | 91.5% | 63.0% |
-| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.8% | 3.7% |
+| Held-out tokens accepted | 89.9% | 72.1% |
+| Held-out word types seen 5 or more times, accepted | 91.6% | 63.0% |
+| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 4.0% | 3.9% |
 | Typing slips accepted, of 5,000 | 3.5% | 3.3% |
 | Confusions: intended word suggested first, in top 5, of 2,000 | 81.0%, 97.5% | 83.0%, 97.8% |
-| Typing slips: intended word suggested first, in top 5, of 2,000 | 70.2%, 96.3% | 72.5%, 96.8% |
+| Typing slips: intended word suggested first, in top 5, of 2,000 | 70.1%, 96.3% | 72.4%, 96.8% |
 
 The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.
 
@@ -40,8 +40,8 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 89.8% | 91.5% | 3.8% | 3.5% |
-| `kn_IN` alone (this project) | 72.1% | 63.0% | 3.7% | 3.3% |
+| Packaged, `kn_IN` with both add-ons (this project) | 89.9% | 91.6% | 4.0% | 3.5% |
+| `kn_IN` alone (this project) | 72.1% | 63.0% | 3.9% | 3.3% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
 
@@ -102,9 +102,9 @@ Measured with `kspell phonetic-eval`:
 
 | Measure | Narrow | Medium | Broad |
 | --- | --- | --- | --- |
-| Confusion misspellings that keep the intended word's key, of 5,000 | 57.2% | 95.0% | 96.2% |
+| Confusion misspellings that keep the intended word's key, of 5,000 | 57.2% | 95.1% | 96.2% |
 | Typing slips that keep the key, of 5,000 | 5.4% | 5.5% | 83.9% |
-| Other dictionary stems sharing a stem's key, mean (139,875 stems) | 0.23 | 0.40 | 9.2 |
+| Other dictionary stems sharing a stem's key, mean (139,885 stems) | 0.23 | 0.40 | 9.2 |
 | Informal Latin spellings with the Kannada word's key, of 60 (`informal.tsv`) | | 96.7% | 98.3% |
 
 - The confusion row is high by design: the confusions are the substitutions the medium key folds. The typing slips are random edits and the fairer test of the broad key.
