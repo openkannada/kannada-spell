@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- Words written joined to a noun: ಇರು in more forms (ಮರವಿರುವ, ಮರವಿದ್ದರೆ, ಮರವಿಲ್ಲದೆ), ಒಂದು and ಒಬ್ಬ (ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ), ಉಳ್ಳ, ಎಲ್ಲ, ಉಂಟು and ಏನು, the accusative with ಆಗಿ (ಮರವನ್ನಾಗಿ), and the endings of ನಗರದತ್ತ, ದೇಶದಾದ್ಯಂತ, ಮರದೊಡನೆ, ಮನೆಯೊಳಗಿನ and ಮರದವರೆಗಿನ.
+- More written verb forms: the older future (ಮಾಡುವರು, ಮಾಡುವುವು), ಮಾಡಿದುವು, the noun ಮಾಡುವಿಕೆ with its cases, ಮಾಡಿದ್ದರಿಂದ, ಮಾಡುವಂಥ, ಮಾಡಿದಂತೆಯೇ, ಮಾಡುವಲ್ಲಿನ, ಇಲ್ಲದಿದ್ದರೆ, and the commands ತನ್ನಿ and ಬನ್ನಿ in compounds.
 - Number words from 21 to 99 and the hundreds, with their case forms and ordinals (ಅರವತ್ತನಾಲ್ಕು, ಇಪ್ಪತ್ತೈದರಂದು, ಐವತ್ತೊಂದನೇ), as Unicode CLDR spells them. 59 of the 72 compound numbers were marked as mistakes.
 - `kspell induce` learns verbs as well as names: ಸಕ್ರಿಯಗೊಳಿಸು, ಚಿತ್ರೀಕರಿಸು and ಪ್ರದರ್ಶನಗೊಳ್ಳು, in all their forms, from their use in Kannada Wikipedia.
 - Written grammar the paradigms lacked: the progressive of the passive, of ಕೊಳ್ಳು and of the copula (ಬಳಸಲಾಗುತ್ತಿದೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ, ಮಳೆಯಾಗುತ್ತಿದೆ), "is about to" (ಮಾಡಲಿದೆ, ಮಾಡಲಿದ್ದಾರೆ), "can" and "cannot" in every person (ಮಾಡಬಲ್ಲರು, ಮಾಡಲಾರೆ), endings on a finite verb (ಮಾಡುತ್ತೀರಾ, ಮಾಡುತ್ತಾರೆಯೇ, ಮಾಡಿದರಂತೆ, ಮಾಡುತ್ತಾರೆಂದು), and ಇರು in every person after a question word (ಹೇಗಿದ್ದೀರಿ, ಎಲ್ಲಿದ್ದಾರೆ). A participle noun fused to a noun takes its case endings (ಮರವಾಗುವುದರಲ್ಲಿ, ಮರವಾದವರಿಗೆ), and ಮುಂತಾದವು, ಮೊದಲಾದವು and their forms are core words.
@@ -26,6 +28,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.
 - `kspell phonetic` reads a Kannada word with a stray Latin letter, such as "ಕನ್ನಡa", as Kannada. Before, it gave only the key of the Latin letter.
 - `kspell phonetic` gives the medium and broad keys of a Latin word (`kspell phonetic neeru`) without a flag. Before, it printed 3 empty keys unless `--latin` was given; the flag is gone.
 - `dict/kn_IN-wikipedia` no longer holds 6 malformed entries, such as ಏರ್್ಬಸ್ with a doubled virama: induced words must now be well-formed Kannada script.

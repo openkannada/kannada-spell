@@ -39,7 +39,7 @@ pub enum Declension {
 }
 
 impl Declension {
-    fn junction(self) -> Junction {
+    pub(crate) fn junction(self) -> Junction {
         match self {
             Declension::Tree
             | Declension::Boy
@@ -357,6 +357,9 @@ const FUSED_EXISTENTIAL_TAGS: &[&str] = &[
     "+vn+ins",
     "+vn+gen",
     "+vn+emph",
+    "+vn.past+acc",
+    "+vn.past+ins",
+    "+vn.past+purp",
     "+ag.past.3p",
     "+pres.3sn+q",
     "+pres.3p+q",
@@ -419,9 +422,128 @@ pub(crate) fn fused_existential() -> &'static [Form] {
     fused(&EXISTENTIAL, existential, fuses)
 }
 
-/// "There is" and "there was" after a bare noun: ಮರವಿದೆ, ಮರವಿತ್ತು, ಮರವಿಲ್ಲ.
-/// Other forms of ಇರು follow a locative or participle, not a bare noun.
-const BARE_EXISTENTIAL_TAGS: &[&str] = &["+pres.3sn", "+pres.3pn", "+past.3sn", "+neg"];
+/// The forms of ಇರು that writers join to a bare noun, as [`FUSED_TAGS`] are chosen: ಮರವಿದೆ,
+/// ಮರವಿರುವ, ಮರವಿಲ್ಲದೆ. The questions (ಮರವಿದೆಯೇ) are here too, though an encyclopedia asks few.
+const BARE_EXISTENTIAL_TAGS: &[&str] = &[
+    "+pres.3sn",
+    "+pres.3pn",
+    "+pres.3p",
+    "+pres.3sn+emph",
+    "+pres.3pn+emph",
+    "+past.3sn",
+    "+past.3pn",
+    "+past.3p",
+    "+past.neg",
+    "+npst.3sn",
+    "+npst.3pn",
+    "+npst.neg",
+    "+neg",
+    "+neg.cp",
+    "+cp",
+    "+rel.past",
+    "+rel.npst",
+    "+rel.neg",
+    "+rel.neg+sim",
+    "+neg.cp|ಇರು+v+cond",
+    "+cond",
+    "+conc",
+    "+when",
+    "+sim",
+    "+perm",
+    "+deb",
+    "+vn",
+    "+vn+ins",
+];
+
+/// Words joined to a case form of a noun, each written so with at least 20 different nouns in
+/// Kannada Wikipedia.
+const AFTER_NOMINATIVE: &[(&str, &str)] = &[
+    ("ಉಳ್ಳ", "|ಉಳ್ಳ+adj"),
+    ("ಉಂಟು", "|ಉಂಟು+v"),
+    ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
+    ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
+    ("ಏನು", "|ಏನು+pron"),
+];
+const AFTER_SINGULAR: &[(&str, &str)] = &[
+    ("ಒಂದು", "|ಒಂದು+num"),
+    ("ಒಂದನ್ನು", "|ಒಂದು+num+acc"),
+    ("ಒಂದಕ್ಕೆ", "|ಒಂದು+num+dat"),
+    ("ಒಂದರ", "|ಒಂದು+num+gen"),
+    ("ಒಂದರಲ್ಲಿ", "|ಒಂದು+num+loc"),
+];
+const AFTER_ACCUSATIVE: &[(&str, &str)] = &[
+    ("ಆಗಿ", "|ಆಗು+v+cp"),
+    ("ಉಂಟು", "|ಉಂಟು+v"),
+    ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
+    ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
+    ("ಒಳಗೊಂಡ", "|ಒಳಗೊಳ್ಳು+v+rel.past"),
+];
+const AFTER_DATIVE: &[(&str, &str)] = &[("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"), ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron")];
+const AFTER_LOCATIVE: &[(&str, &str)] = &[
+    ("ಯ", "+attr"),
+    ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
+    ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
+    ("ಒಂದು", "|ಒಂದು+num"),
+    ("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"),
+];
+/// These replace the genitive's tag, as the other endings on the oblique stem do.
+const AFTER_GENITIVE: &[(&str, &str)] = &[
+    ("ಅಂಥ", "+like"),
+    ("ಅತ್ತ", "+toward"),
+    ("ಆದ್ಯಂತ", "+through"),
+    ("ಒಂದಿಗಿನ", "+soc+attr"),
+    ("ಒಡನೆ", "+soc"),
+    ("ಒಳಗಿನ", "+in+attr"),
+    ("ವರೆಗಿನ", "+term+attr"),
+    ("ವರೆಗೂ", "+term+also"),
+];
+
+/// The words written joined to a noun: ವ್ಯವಸ್ಥೆಯೊಂದು, ಅಂಶವುಳ್ಳ, ನಗರದತ್ತ, ಅವುಗಳಲ್ಲೊಂದು.
+fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec<Form> {
+    let after_case = |case: &str, endings| {
+        let hosts: Vec<Form> = host_cases
+            .iter()
+            .filter(|f| f.tags.strip_prefix(host.tags.as_str()) == Some(case))
+            .map(|f| Form {
+                next: Junction::Elide,
+                ..f.clone()
+            })
+            .collect();
+        extend(&hosts, endings)
+    };
+    let mut forms = after_case("+acc", AFTER_ACCUSATIVE);
+    forms.extend(after_case("+dat", AFTER_DATIVE));
+    forms.extend(after_case("+loc", AFTER_LOCATIVE));
+    forms.extend(
+        after_case("+gen", AFTER_GENITIVE)
+            .into_iter()
+            .map(|f| Form {
+                tags: f.tags.replacen("+gen", "", 1),
+                ..f
+            }),
+    );
+    match declension {
+        // A person is counted with ಒಬ್ಬ: ರಾಜನೊಬ್ಬ, ಸ್ನೇಹಿತರೊಬ್ಬರು.
+        Declension::Boy => {
+            for nominative in host.then("ನು", "") {
+                forms.extend(nominative.then("ಒಬ್ಬ", "|ಒಬ್ಬ+pron"));
+            }
+        }
+        // ಬ್ಯಾಂಕ್ takes them through ಬ್ಯಾಂಕು: ಬ್ಯಾಂಕೊಂದು.
+        Declension::Loan | Declension::LoanDoubled => {}
+        Declension::Plural => {
+            forms.extend(extend(std::slice::from_ref(host), AFTER_NOMINATIVE));
+            if host.text.ends_with("ರು") {
+                forms.extend(host.then("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"));
+            }
+        }
+        _ => {
+            forms.extend(extend(std::slice::from_ref(host), AFTER_NOMINATIVE));
+            forms.extend(extend(std::slice::from_ref(host), AFTER_SINGULAR));
+        }
+    }
+    forms
+}
 
 fn bare_existential() -> &'static [Form] {
     static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
@@ -485,6 +607,9 @@ pub fn noun_forms(stem: &str, declension: Declension) -> Vec<Form> {
         }
         for locative in host_cases.iter().filter(|f| f.tags.ends_with("+loc")) {
             forms.extend(locative.compose("ಇರು", fused_existential()));
+        }
+        if declension != Declension::She {
+            forms.extend(joined_words(&host, host_declension, &host_cases));
         }
         forms.extend(host_cases);
     }
@@ -685,13 +810,115 @@ mod tests {
             ("ಮರವಿದೆ", "|ಇರು+v+pres.3sn"),
             ("ಮರವಾಗಿದ್ದನು", "|ಆಗು+v+cp|ಇರು+v+past.3sm"),
             ("ಮರದಲ್ಲಿದ್ದ", "+loc|ಇರು+v+rel.past"),
+            ("ಮರವಾಗಿದ್ದನ್ನು", "|ಆಗು+v+cp|ಇರು+v+vn.past+acc"),
+            ("ಮರವಾಗಿದ್ದರಿಂದ", "|ಆಗು+v+cp|ಇರು+v+vn.past+ins"),
+            ("ಮರವಾಗಿದ್ದಕ್ಕಾಗಿ", "|ಆಗು+v+cp|ಇರು+v+vn.past+purp"),
         ] {
             assert!(has(&forms, text, tags), "{text} {tags}");
         }
+    }
+
+    #[test]
+    fn iru_joins_a_bare_noun() {
+        let forms = noun_forms("ಮರ", Declension::Tree);
+        for (text, tags) in [
+            ("ಮರವಿರುವ", "|ಇರು+v+rel.npst"),
+            ("ಮರವಿದ್ದು", "|ಇರು+v+cp"),
+            ("ಮರವಿಲ್ಲದೆ", "|ಇರು+v+neg.cp"),
+            ("ಮರಗಳಿರುತ್ತವೆ", "+pl|ಇರು+v+npst.3pn"),
+            ("ಮರವಿದೆಯೇ", "|ಇರು+v+pres.3sn+emph"),
+            ("ಮರಗಳಿವೆ", "+pl|ಇರು+v+pres.3pn"),
+            ("ಮರಗಳಿವೆಯೇ", "+pl|ಇರು+v+pres.3pn+emph"),
+            ("ಮರಗಳಿದ್ದಾರೆ", "+pl|ಇರು+v+pres.3p"),
+            ("ಮರವಿತ್ತು", "|ಇರು+v+past.3sn"),
+            ("ಮರಗಳಿದ್ದವು", "+pl|ಇರು+v+past.3pn"),
+            ("ಮರಗಳಿದ್ದರು", "+pl|ಇರು+v+past.3p"),
+            ("ಮರವಿರಲಿಲ್ಲ", "|ಇರು+v+past.neg"),
+            ("ಮರವಿರುತ್ತದೆ", "|ಇರು+v+npst.3sn"),
+            ("ಮರವಿರುವುದಿಲ್ಲ", "|ಇರು+v+npst.neg"),
+            ("ಮರವಿಲ್ಲ", "|ಇರು+v+neg"),
+            ("ಮರವಿದ್ದ", "|ಇರು+v+rel.past"),
+            ("ಮರವಿಲ್ಲದ", "|ಇರು+v+rel.neg"),
+            ("ಮರವಿಲ್ಲದಂತೆ", "|ಇರು+v+rel.neg+sim"),
+            ("ಮರವಿಲ್ಲದಿದ್ದರೆ", "|ಇರು+v+neg.cp|ಇರು+v+cond"),
+            ("ಮರವಿದ್ದರೆ", "|ಇರು+v+cond"),
+            ("ಮರವಿದ್ದರೂ", "|ಇರು+v+conc"),
+            ("ಮರವಿದ್ದಾಗ", "|ಇರು+v+when"),
+            ("ಮರವಿರುವಂತೆ", "|ಇರು+v+sim"),
+            ("ಮರವಿರಬಹುದು", "|ಇರು+v+perm"),
+            ("ಮರವಿರಬೇಕು", "|ಇರು+v+deb"),
+            ("ಮರವಿರುವುದು", "|ಇರು+v+vn"),
+            ("ಮರವಿರುವುದರಿಂದ", "|ಇರು+v+vn+ins"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!forms.iter().any(|f| f.text == "ಮರವಿದ್ದೇನೆ"));
+    }
+
+    #[test]
+    fn words_joined_to_a_noun() {
+        for (stem, declension, text, tags) in [
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದು", "|ಒಂದು+num"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದನ್ನು", "|ಒಂದು+num+acc"),
+            ("ಮರ", Declension::Tree, "ಮರವುಳ್ಳ", "|ಉಳ್ಳ+adj"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳೆಲ್ಲ", "+pl|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳುಂಟು", "+pl|ಉಂಟು+v"),
+            ("ಮರ", Declension::Tree, "ಮರವನ್ನಾಗಿ", "+acc|ಆಗು+v+cp"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದಕ್ಕೆ", "|ಒಂದು+num+dat"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದರ", "|ಒಂದು+num+gen"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳೆಲ್ಲಾ", "+pl|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರವೇನು", "|ಏನು+pron"),
+            ("ಮರ", Declension::Tree, "ಮರವನ್ನುಂಟು", "+acc|ಉಂಟು+v"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳನ್ನೆಲ್ಲ", "+pl+acc|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳನ್ನೆಲ್ಲಾ", "+pl+acc|ಎಲ್ಲ+pron"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನೊಳಗೊಂಡ",
+                "+acc|ಒಳಗೊಳ್ಳು+v+rel.past",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರಗಳಿಗೆಲ್ಲಾ", "+pl+dat|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರದಲ್ಲೆಲ್ಲ", "+loc|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರದಲ್ಲೆಲ್ಲಾ", "+loc|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರದಂಥ", "+like"),
+            ("ಮರ", Declension::Tree, "ಮರದಾದ್ಯಂತ", "+through"),
+            ("ಮರ", Declension::Tree, "ಮರದವರೆಗೂ", "+term+also"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳಿಗೆಲ್ಲ", "+pl+dat|ಎಲ್ಲ+pron"),
+            ("ಮರ", Declension::Tree, "ಮರಗಳಲ್ಲೊಂದು", "+pl+loc|ಒಂದು+num"),
+            ("ಮರ", Declension::Tree, "ಮರದಲ್ಲಿಯ", "+loc+attr"),
+            ("ಮರ", Declension::Tree, "ಮರದತ್ತ", "+toward"),
+            ("ಮರ", Declension::Tree, "ಮರದೊಡನೆ", "+soc"),
+            ("ಮರ", Declension::Tree, "ಮರದವರೆಗಿನ", "+term+attr"),
+            ("ಮನೆ", Declension::House, "ಮನೆಯೊಂದರಲ್ಲಿ", "|ಒಂದು+num+loc"),
+            ("ಮನೆ", Declension::House, "ಮನೆಯೊಳಗಿನ", "+in+attr"),
+            ("ಕಾಡು", Declension::Forest, "ಕಾಡಿನತ್ತ", "+toward"),
+            ("ಕಾಡು", Declension::Forest, "ಕಾಡೊಂದು", "|ಒಂದು+num"),
+            ("ಹುಡುಗ", Declension::Boy, "ಹುಡುಗನೊಬ್ಬ", "|ಒಬ್ಬ+pron"),
+            ("ಹುಡುಗ", Declension::Boy, "ಹುಡುಗರೊಬ್ಬರು", "+pl|ಒಬ್ಬರು+pron"),
+            (
+                "ಹುಡುಗ",
+                Declension::Boy,
+                "ಹುಡುಗರಲ್ಲೊಬ್ಬರು",
+                "+pl+loc|ಒಬ್ಬರು+pron",
+            ),
+            ("ಬ್ಯಾಂಕ್", Declension::Loan, "ಬ್ಯಾಂಕೊಂದು", "|ಒಂದು+num"),
+            ("ಬ್ಯಾಂಕ್", Declension::Loan, "ಬ್ಯಾಂಕ್ನೊಂದಿಗಿನ", "+soc+attr"),
+        ] {
+            assert!(
+                has(&noun_forms(stem, declension), text, tags),
+                "{text} {tags}"
+            );
+        }
+        let wrong = ["ಮರಗಳೊಂದು", "ಮರಗಳೊಬ್ಬರು", "ಮರದಲ್ಲಿಯೊಂದು", "ಹುಡುಗನೊಂದು", "ಹುಡುಗವೊಂದು"];
+        for (stem, declension) in [("ಮರ", Declension::Tree), ("ಹುಡುಗ", Declension::Boy)]
+        {
+            let forms = noun_forms(stem, declension);
+            assert!(!forms.iter().any(|f| wrong.contains(&f.text.as_str())));
+        }
         assert!(
-            !forms
+            !noun_forms("ಆಕೆ", Declension::She)
                 .iter()
-                .any(|f| f.text == "ಮರವಿದ್ದ" || f.text == "ಮರವಿರುವ")
+                .any(|f| f.text == "ಆಕೆಯೊಂದು")
         );
     }
 

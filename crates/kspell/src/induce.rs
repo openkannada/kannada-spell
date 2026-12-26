@@ -21,6 +21,7 @@ use kannada_morph::Analyzer;
 use kannada_morph::class::Class;
 use kannada_morph::lexicon::Entry;
 use kannada_morph::noun::Declension;
+use kannada_morph::rules::Rule;
 use kannada_morph::script::{VIRAMA, akshara_count, is_consonant, is_vowel_sign, normalize};
 use kannada_morph::verb::irregular_stems;
 
@@ -38,6 +39,9 @@ pub const MIN_FORMS: usize = 3;
 pub const MIN_WHOLE_WORD: u64 = 20;
 /// A word is a likely misspelling when a confusable accepted word is this many times more frequent.
 pub const MISSPELLING_RATIO: u64 = 3;
+/// A stem is a known word with a stray sign when that word is this many times more frequent:
+/// ಎಂಬ್ for ಎಂಬ and ಯಾವು for ಯಾವ, but not ಗೋವಿಂದ್ beside ಗೋವಿಂದ.
+pub const STRAY_SIGN_RATIO: u64 = 100;
 /// A word must occur in this many training documents, when document counts are given.
 pub const MIN_DOCUMENTS: u64 = 3;
 
@@ -220,8 +224,24 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     ) {
         return true;
     }
-    let with_u = format!("{}ು", stem.trim_end_matches(kannada_morph::script::VIRAMA));
+    let with_u = format!("{}ು", stem.trim_end_matches(VIRAMA));
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
+}
+
+/// The known word that `stem` is with a virama or "ು" added, when `stem` is hardly ever written.
+fn known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts) -> Option<String> {
+    let word = stem.strip_suffix([VIRAMA, 'ು'])?;
+    (train.get(word) >= STRAY_SIGN_RATIO * train.get(stem).max(1) && analyzer.accepts(word))
+        .then(|| word.to_string())
+}
+
+/// False for a word that also joins adverbs and pieces of verbs: ಹಾಗಿದ್ದ, ಹಾಗೊಂದು and ಹೊರಬಿದ್ದ
+/// do not show the nouns ಹಾಗು and ಹೊರಬು. The copula and ಎಂದು join nouns far more often.
+fn shows_a_noun(rule: &Rule) -> bool {
+    match rule.tags.strip_prefix('|') {
+        Some(joined) => ["ಆಗು", "ಎನ್ನು", "ಅಲ್ಲ"].iter().any(|w| joined.starts_with(w)),
+        None => true,
+    }
 }
 
 /// Endings that make a verb of a noun or adjective: ಸಕ್ರಿಯಗೊಳಿಸು, ಸ್ಪಷ್ಟಪಡಿಸು, ಪ್ರದರ್ಶನಗೊಳ್ಳು, ಭಯಪಡು.
@@ -295,17 +315,17 @@ fn verb_entries(root: &str) -> Vec<Entry> {
 }
 
 /// The words of `unknown`, by position, that each key could explain: those with a split whose
-/// stem and class `key` accepts. Keys with fewer than [`MIN_FORMS`] words are left out, and
+/// stem and rule `key` accepts. Keys with fewer than [`MIN_FORMS`] words are left out, and
 /// those with the most words come first.
 fn by_support<K: Clone + Ord + Hash>(
     unknown: &[(&str, u64)],
     analyzer: &Analyzer,
-    key: impl Fn(&str, Class) -> Option<K>,
+    key: impl Fn(&str, &Rule) -> Option<K>,
 ) -> Vec<(K, Vec<u32>)> {
     let mut support: HashMap<K, Vec<u32>> = HashMap::new();
     for (id, &(word, _)) in unknown.iter().enumerate() {
         for (stem, rule) in analyzer.splits(word) {
-            let Some(key) = key(&stem, rule.class) else {
+            let Some(key) = key(&stem, rule) else {
                 continue;
             };
             let ids = support.entry(key).or_default();
@@ -363,7 +383,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
     };
     let mut verbs: HashSet<String> = HashSet::new();
     let known = |w: &str, verbs: &HashSet<String>| analyzer.accepts(w) || verbs.contains(w);
-    for (root, ids) in by_support(&unknown, analyzer, verb_root) {
+    for (root, ids) in by_support(&unknown, analyzer, |stem, rule| verb_root(stem, rule.class)) {
         if known(&root, &verbs) || !plausible_verb(&root, analyzer) {
             continue;
         }
@@ -381,8 +401,9 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         induced.stems.extend(verb_entries(&root));
         verbs.insert(root);
     }
-    let nouns = by_support(&unknown, analyzer, |stem, class| {
-        (INDUCIBLE.contains(&class) && akshara_count(stem) >= 2).then(|| (stem.to_string(), class))
+    let nouns = by_support(&unknown, analyzer, |stem, rule| {
+        (INDUCIBLE.contains(&rule.class) && akshara_count(stem) >= 2 && shows_a_noun(rule))
+            .then(|| (stem.to_string(), rule.class))
     });
     for ((stem, class), ids) in nouns {
         let fresh: Vec<u32> = ids
@@ -398,10 +419,13 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
             Some(String::new())
         } else {
             hidden_noun_in_long_a(&stem, train)
+                .or_else(|| known_word_with_a_stray_sign(&stem, analyzer, train))
         };
         if let Some(known) = known {
             for i in fresh {
-                inflected[i as usize] |= unknown[i as usize].0.starts_with(&known);
+                // ನಟ್ನ starts with ನಟ but is not a form of it.
+                let rest = unknown[i as usize].0.strip_prefix(known.as_str());
+                inflected[i as usize] |= rest.is_some_and(|r| !r.starts_with(VIRAMA));
             }
             continue;
         }
@@ -441,11 +465,18 @@ mod tests {
 
     #[test]
     fn loan_stems_must_occur_and_not_hide_a_known_word() {
-        let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new(
-            "ನಟ",
-            Class::Noun(Declension::Boy),
-        )]));
+        let analyzer = Analyzer::new(Lexicon::from_entries(
+            ["ನಟ", "ಗೋವಿಂದ"].map(|name| Entry::new(name, Class::Noun(Declension::Boy))),
+        ));
         let train = counts(&[
+            ("ನಟ", 900),
+            ("ನಟ್", 9),
+            ("ನಟ್ನ", 9),
+            ("ನಟ್ನಲ್ಲಿ", 9),
+            ("ನಟ್ಗೆ", 9),
+            ("ನಟಿನ", 9),
+            ("ನಟಿನಲ್ಲಿ", 9),
+            ("ನಟಿನಿಂದ", 9),
             ("ನಟರ್", 9),
             ("ನಟರ್ನ", 9),
             ("ನಟರ್ನಲ್ಲಿ", 9),
@@ -453,17 +484,33 @@ mod tests {
             ("ಗಿಗ್ನ", 9),
             ("ಗಿಗ್ನಲ್ಲಿ", 9),
             ("ಗಿಗ್ಗೆ", 9),
+            ("ಗೋವಿಂದ", 90),
+            ("ಗೋವಿಂದ್", 9),
+            ("ಗೋವಿಂದ್ನ", 9),
+            ("ಗೋವಿಂದ್ನಲ್ಲಿ", 9),
+            ("ಗೋವಿಂದ್ಗೆ", 9),
             ("ಬ್ಯಾಂಕ್", 9),
             ("ಬ್ಯಾಂಕ್ನ", 9),
             ("ಬ್ಯಾಂಕ್ನಲ್ಲಿ", 9),
         ]);
-        let stems: Vec<String> = induce(&analyzer, &Evidence::of(&train))
-            .stems
-            .into_iter()
-            .map(|e| e.stem)
+        let induced = induce(&analyzer, &Evidence::of(&train));
+        let kept: Vec<&str> = induced
+            .whole_words
+            .iter()
+            .map(|e| e.stem.as_str())
             .collect();
-        assert!(stems.contains(&"ಬ್ಯಾಂಕ್".to_string()), "{stems:?}");
+        assert!(
+            kept.contains(&"ನಟಿನಿಂದ") && !kept.contains(&"ನಟ್ನ"),
+            "{kept:?}"
+        );
+        let stems: Vec<String> = induced.stems.into_iter().map(|e| e.stem).collect();
+        for name in ["ಬ್ಯಾಂಕ್", "ಗೋವಿಂದ್"] {
+            assert!(stems.contains(&name.to_string()), "{name}: {stems:?}");
+        }
         assert!(!stems.contains(&"ನಟರ್".to_string()), "hides ನಟರು: {stems:?}");
+        for stray in ["ನಟ್", "ನಟು"] {
+            assert!(!stems.contains(&stray.to_string()), "{stray}: {stems:?}");
+        }
         assert!(
             !stems.contains(&"ಗಿಗ್".to_string()),
             "never written alone: {stems:?}"
@@ -609,6 +656,14 @@ mod tests {
         {
             assert!(learned.accepts(form), "{form}");
         }
+    }
+
+    #[test]
+    fn a_noun_needs_more_than_words_joined_to_it() {
+        let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new("ಮಾಡು", Class::Verb)]));
+        let train = counts(&[("ಹಾಗಿದ್ದ", 9), ("ಹಾಗಿರುವ", 9), ("ಹಾಗಿದ್ದರೆ", 9), ("ಹಾಗೊಂದು", 9)]);
+        let stems = induce(&analyzer, &Evidence::of(&train)).stems;
+        assert!(stems.is_empty(), "{stems:?}");
     }
 
     fn whole_words(evidence: &Evidence, lexicon: &[(&str, Class)]) -> Vec<String> {
