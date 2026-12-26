@@ -19,11 +19,11 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 89.4% | 71.4% |
+| Held-out tokens accepted | 89.5% | 71.4% |
 | Held-out word types seen 5 or more times, accepted | 91.4% | 62.3% |
-| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.9% | 3.8% |
-| Typing slips accepted, of 5,000 | 3.9% | 3.7% |
-| Confusions: intended word suggested first, in top 5, of 2,000 | 82.7%, 98.0% | 84.4%, 98.2% |
+| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.5% | 3.4% |
+| Typing slips accepted, of 5,000 | 3.8% | 3.7% |
+| Confusions: intended word suggested first, in top 5, of 2,000 | 82.7%, 97.9% | 84.4%, 98.1% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 95.7% | 72.0%, 96.3% |
 
 The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.
@@ -40,8 +40,8 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 89.4% | 91.4% | 3.9% | 3.9% |
-| `kn_IN` alone (this project) | 71.4% | 62.3% | 3.8% | 3.7% |
+| Packaged, `kn_IN` with both add-ons (this project) | 89.5% | 91.4% | 3.5% | 3.8% |
+| `kn_IN` alone (this project) | 71.4% | 62.3% | 3.4% | 3.7% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
 
@@ -84,7 +84,7 @@ The sets sample 300 and 200 words. The annotation marks 8 and 4 of them as not w
 
 | Gold set | Dictionary | Readings precision | Readings recall | Lemma and part of speech, P / R | Stem correct |
 | --- | --- | --- | --- | --- | --- |
-| Development, 292 words (`data/gold/analyses.tsv`) | packaged | 74.9% | 74.9% | 75.1% / 75.3% | 92.1% |
+| Development, 292 words (`data/gold/analyses.tsv`) | packaged | 75.0% | 75.2% | 75.2% / 75.7% | 92.5% |
 | Development | `kn_IN` alone | 86.8% | 67.8% | 87.3% / 68.1% | 92.1% |
 | Test, 196 words (`data/gold/analyses-test.tsv`), first scoring | packaged | 64.7% | 71.7% | 67.3% / 71.5% | 88.3% |
 | Test, current | packaged | 67.5% | 72.6% | 68.6% / 72.9% | 91.3% |
@@ -102,9 +102,9 @@ Measured with `kspell phonetic-eval`:
 
 | Measure | Narrow | Medium | Broad |
 | --- | --- | --- | --- |
-| Confusion misspellings that keep the intended word's key, of 5,000 | 56.6% | 95.3% | 96.2% |
+| Confusion misspellings that keep the intended word's key, of 5,000 | 57.1% | 95.5% | 96.5% |
 | Typing slips that keep the key, of 5,000 | 5.4% | 5.6% | 84.1% |
-| Other dictionary stems sharing a stem's key, mean (139,950 stems) | 0.23 | 0.40 | 9.2 |
+| Other dictionary stems sharing a stem's key, mean (139,819 stems) | 0.23 | 0.40 | 9.2 |
 | Informal Latin spellings with the Kannada word's key, of 60 (`informal.tsv`) | | 96.7% | 98.3% |
 
 - The confusion row is high by design: the confusions are the substitutions the medium key folds. The typing slips are random edits and the fairer test of the broad key.
