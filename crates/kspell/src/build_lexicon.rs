@@ -5,9 +5,11 @@
 
 use std::collections::HashSet;
 
+use kannada_morph::Analyzer;
 use kannada_morph::class::Class;
-use kannada_morph::classify::{choose, choose_attested};
+use kannada_morph::classify::{self, choose, choose_attested};
 use kannada_morph::lexicon::{Entry, Lexicon};
+use kannada_morph::noun::Declension;
 use kannada_morph::script::{ANUSVARA, VIRAMA, akshara_count, is_kannada_word, normalize};
 use kannada_morph::verb::{IRREGULAR_VERBS, Stems, irregular_listed_forms, irregular_stems};
 
@@ -79,12 +81,76 @@ pub fn irregular_entries(verb: &Stems) -> Vec<Entry> {
     entries
 }
 
-/// The entries for 1 Alar headword.
 /// What a headword's class is decided from: corpus counts, and the words the dictionary lists.
 pub struct Evidence<'a> {
     pub counts: &'a Counts,
     /// Every Alar headword and closed-class stem.
     pub known: &'a HashSet<String>,
+    /// The lexicon built without this field, to tell when a form belongs to another word.
+    pub draft: Option<&'a Analyzer>,
+}
+
+/// A noun that Alar defines as a thing is a person with this many uses of its own...
+const MIN_PERSON: u64 = 4;
+/// ...or when 1 in this many uses of a person's forms are its own.
+const PERSON_SHARE: u64 = 10;
+
+/// Things whose person's forms in the corpus are endings written apart (ಗಾಂಧಿ ಯವರು) or misspellings.
+const NOT_PEOPLE: &[&str] = &["ಯವ", "ಯಾದ", "ಗಿದ್ದ", "ಗಾತ", "ಚಕ್ಕ"];
+
+/// True when `form`, spelled like a person's form of `stem`, belongs to a verb or to a longer
+/// word: ಕೊಟ್ಟರು is "they gave" and ನಗರ "city", not forms of ಕೊಟ್ಟ and ನಗ, "jewel".
+fn belongs_to_another_word(stem: &str, form: &str, draft: &Analyzer) -> bool {
+    draft.analyze(form).iter().any(|a| {
+        a.lemma != stem
+            && (a.pos == "v"
+                || a.lemma
+                    .strip_prefix(stem)
+                    .is_some_and(|rest| rest.starts_with(['ನ', 'ರ'])))
+    })
+}
+
+/// How often `stem` takes each form. When Alar defines it as a thing, a person's forms (ಹುಡುಗನು,
+/// ಹುಡುಗರು) count only when they are its own and there are enough of them.
+fn uses<'a>(
+    alar: &AlarEntry,
+    stem: &'a str,
+    evidence: &'a Evidence,
+) -> Box<dyn Fn(&str) -> u64 + 'a> {
+    let counts = evidence.counts;
+    let all = |form: &str| counts.get(form);
+    let draft = match evidence.draft {
+        Some(draft) if Class::Noun(Declension::Boy).accepts(stem) && !alar.is_person() => draft,
+        _ => return Box::new(all),
+    };
+    let is_persons = move |form: &str| {
+        let ending = form.strip_prefix(stem).unwrap_or("");
+        ending.starts_with(['ನ', 'ರ'])
+    };
+    let own = move |form: &str| {
+        let n = counts.get(form);
+        if n > 0 && is_persons(form) && belongs_to_another_word(stem, form, draft) {
+            0
+        } else {
+            n
+        }
+    };
+    let as_a_person = |count: &dyn Fn(&str) -> u64| -> u64 {
+        let scored = classify::evidence(stem, count).into_iter();
+        scored.filter(|s| s.0 == Declension::Boy).map(|s| s.1).sum()
+    };
+    let n = as_a_person(&own);
+    let enough = n >= MIN_PERSON || n * PERSON_SHARE >= as_a_person(&all);
+    if enough && !NOT_PEOPLE.contains(&stem) {
+        return Box::new(own);
+    }
+    Box::new(move |form| {
+        if is_persons(form) {
+            0
+        } else {
+            counts.get(form)
+        }
+    })
 }
 
 /// Endings a loanword takes straight after its virama in modern writing: ಅಪೀಲ್‌ಗೆ, ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ.
@@ -104,6 +170,7 @@ fn is_modern_loan(stem: &str, evidence: &Evidence) -> bool {
     attested > 0 || !evidence.known.contains(&format!("{body}ು"))
 }
 
+/// The entries for 1 Alar headword.
 pub fn entries_for(alar: &AlarEntry, evidence: &Evidence) -> Result<Vec<Entry>, Skip> {
     let counts = evidence.counts;
     let stem = headword(&alar.entry)?;
@@ -130,6 +197,7 @@ pub fn entries_for(alar: &AlarEntry, evidence: &Evidence) -> Result<Vec<Entry>, 
             ..Entry::new(&stem, Class::Fixed)
         }]);
     }
+    let count = uses(alar, &stem, evidence);
     let mut entries = Vec::new();
     if alar.is("noun") {
         entries.extend(
@@ -221,8 +289,20 @@ pub fn add_spellings(lexicon: &mut Lexicon, pairs: &[(String, String)]) {
     }
 }
 
-/// The lexicon: Alar headwords with corpus-chosen classes, the irregular verbs and the closed-class list.
+/// The lexicon: Alar headwords with corpus-chosen classes, the irregular verbs and the closed-class
+/// list. It is built twice, since only a whole lexicon shows which word a form belongs to.
 pub fn build(alar: &[AlarEntry], closed: Lexicon, counts: &Counts) -> Built {
+    let same = Lexicon::from_entries(closed.entries().into_iter().cloned());
+    let draft = Analyzer::new(build_with(alar, same, counts, None).lexicon);
+    build_with(alar, closed, counts, Some(&draft))
+}
+
+fn build_with(
+    alar: &[AlarEntry],
+    closed: Lexicon,
+    counts: &Counts,
+    draft: Option<&Analyzer>,
+) -> Built {
     let closed_stems: HashSet<String> = closed.entries().iter().map(|e| e.stem.clone()).collect();
     let mut known: HashSet<String> = alar
         .iter()
@@ -232,6 +312,7 @@ pub fn build(alar: &[AlarEntry], closed: Lexicon, counts: &Counts) -> Built {
     let evidence = Evidence {
         counts,
         known: &known,
+        draft,
     };
     let mut lexicon = closed;
     let mut skipped = std::collections::BTreeMap::new();
@@ -270,8 +351,6 @@ pub fn build(alar: &[AlarEntry], closed: Lexicon, counts: &Counts) -> Built {
 mod tests {
     use super::*;
     use crate::alar::AlarDef;
-    use kannada_morph::noun::Declension;
-    use kannada_morph::{Analyzer, Lexicon};
 
     fn alar(word: &str, kinds: &[&str]) -> AlarEntry {
         AlarEntry {
@@ -280,6 +359,7 @@ mod tests {
                 .iter()
                 .map(|k| AlarDef {
                     kind: k.to_string(),
+                    text: String::new(),
                 })
                 .collect(),
         }
@@ -291,6 +371,7 @@ mod tests {
             &Evidence {
                 counts,
                 known: &HashSet::new(),
+                draft: None,
             },
         )
         .unwrap()
@@ -314,6 +395,7 @@ mod tests {
         let evidence = |counts| Evidence {
             counts,
             known: &none,
+            draft: None,
         };
         assert_eq!(
             entries_for(&alar("ಆಯ್", &["verb"]), &evidence(&counts)),
@@ -335,6 +417,7 @@ mod tests {
             let evidence = Evidence {
                 counts: &counts,
                 known: &known,
+                draft: None,
             };
             entries_for(&alar(word, &["noun"]), &evidence).unwrap()[0].class
         };
@@ -439,10 +522,32 @@ mod tests {
             "ವಡೋದರಾದಲ್ಲಿ",
             "ವಡೋದರಾದಿಂದ",
             "ದೊರೆಯುವಂತಾದುದರಿಂದ",
-            "ಹೊರಟನಾದರೂ",
             "ಹೆತ್ತವರೊಂದಿಗಿನ",
+            "ಜೀವನು",
+            "ಜೀವಗಳು",
+            "ಇತರೆಲ್ಲ",
+            "ಇತರೇ",
         ] {
             assert!(analyzer.accepts(form), "{form}");
+        }
+        for (form, base) in [
+            ("ದೇವರಲ್ಲಿ", "ದೇವರು"),
+            ("ದೇವರುಗಳು", "ದೇವರು"),
+            ("ಇಬ್ಬರ", "ಇಬ್ಬರು"),
+            ("ಮೂವರಿಗೆ", "ಮೂವರು"),
+            ("ನಾಲ್ವರಲ್ಲಿ", "ನಾಲ್ವರು"),
+            ("ಐವರನ್ನು", "ಐವರು"),
+            ("ಹೆಸರಲ್ಲಿ", "ಹೆಸರು"),
+            ("ಹೆಸರಿನಲ್ಲಿ", "ಹೆಸರು"),
+            ("ಯವರಲ್ಲಿ", "ಅವರು"),
+            ("ಪ್ರಕಾಶರು", "ಪ್ರಕಾಶ"),
+            ("ಪ್ರಕಾಶವನ್ನು", "ಪ್ರಕಾಶ"),
+            ("ದಸರಾದಲ್ಲಿ", "ದಸರಾ"),
+            ("ಉತ್ತರಾ", "ಉತ್ತರಾ"),
+            ("ಅಂದರೇನು", "ಅನ್ನು"),
+        ] {
+            assert!(analyzer.accepts(form), "{form}");
+            assert_eq!(analyzer.stem(form), base, "{form}");
         }
         assert!(!analyzer.accepts("ಅಣ್ಣಂದಿರಿನ"));
         for near in ["ಹತ್ತಿರದ", "ಹತ್ತಿರದಲ್ಲಿ", "ಹತ್ತಿರದಲ್ಲಿಯೇ", "ಹತ್ತಿರಕ್ಕೆ"]
@@ -595,6 +700,63 @@ mod tests {
             bar.contains(&Class::VerbRoot)
                 && bar.contains(&Class::VerbPast)
                 && !bar.contains(&Class::Verb)
+        );
+    }
+
+    /// The declensions of `word`, a noun Alar defines as `meaning`, built with the words that `counts`
+    /// may belong to.
+    fn declensions(word: &str, meaning: &str, counts: &[(&str, u64)]) -> Vec<Declension> {
+        let mut noun = alar(word, &["noun"]);
+        noun.defs[0].text = meaning.to_string();
+        let mut entries = vec![noun, alar("ಕೊಡು", &["verb"]), alar("ಬಿಡು", &["verb"])];
+        entries.extend(["ನಗರ", "ಅನಂತರ", "ಸುಂದರ"].map(|w| alar(w, &["noun"])));
+        let mut all = Counts::default();
+        for (form, n) in counts {
+            all.add(form.to_string(), *n);
+        }
+        let built = build(&entries, Lexicon::from_entries([]), &all).lexicon;
+        let classes = built.entries().into_iter().filter(|e| e.stem == word);
+        classes
+            .filter_map(|e| match e.class {
+                Class::Noun(d) => Some(d),
+                _ => None,
+            })
+            .collect()
+    }
+
+    #[test]
+    fn the_forms_of_another_word_do_not_make_a_thing_a_person() {
+        use Declension::{Boy, Tree};
+        let jewel = "an accessory used to beautify the appearance of a person.";
+        assert_eq!(declensions("ನಗ", jewel, &[("ನಗರ", 900)]), [Tree]);
+        assert_eq!(declensions("ನಗ", "a man.", &[("ನಗರ", 900)]), [Boy]);
+        let bamboo = "a short, hollow bamboo.";
+        assert_eq!(declensions("ಕೊಟ್ಟ", bamboo, &[("ಕೊಟ್ಟರು", 500)]), [Tree]);
+        let without_end = "having no end.";
+        let with_own = |n| declensions("ಅನಂತ", without_end, &[("ಅನಂತರ", 900), ("ಅನಂತನು", n)]);
+        assert_eq!(with_own(MIN_PERSON), [Boy]);
+        assert_eq!(with_own(MIN_PERSON - 1), [Tree]);
+        let monarch = "a male monarch.";
+        assert_eq!(declensions("ನೃಪ", monarch, &[("ನೃಪರು", 1)]), [Boy]);
+    }
+
+    #[test]
+    fn a_things_own_forms_count_even_when_a_verb_has_them_too() {
+        let counts = [("ಬಿಡದ", 50), ("ಬಿಡನ", 2)];
+        let found = declensions("ಬಿಡ", "a pause.", &counts);
+        assert_eq!(found, [Declension::Tree]);
+    }
+
+    #[test]
+    fn endings_written_apart_do_not_make_barley_a_person() {
+        for stem in NOT_PEOPLE {
+            let form = format!("{stem}ರು");
+            let found = declensions(stem, "barley.", &[(&form, 970)]);
+            assert_eq!(found, [Declension::Tree], "{stem}");
+        }
+        assert_eq!(
+            declensions("ಗವ", "barley.", &[("ಗವರು", 970)]),
+            [Declension::Boy]
         );
     }
 

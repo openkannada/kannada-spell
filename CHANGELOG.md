@@ -6,6 +6,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- Words joined to a finite verb: ಮಾಡಿದನಾದರೂ, ಮಾಡಿತಲ್ಲದೆ, ಮಾಡಿದರೆಂಬುದು, ಮಾಡಿತೆಂದರೆ and ಮಾಡಿತೆನ್ನಬಹುದು, in every 3rd person, and ಮಾಡಿದ್ದರ and ಮಾಡಿದ್ದರಿಂದಾಗಿ.
 - The irregular pasts of 6 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು, ಕದ್ದು and ಉತ್ತು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
 - ಆಗು and ಇರು joined to ಅಂತೆ, after a verb or a noun: ಮಾಡುವಂತಿಲ್ಲ, ಮಾಡಿದಂತಾಯಿತು, ಮರದಂತಿದೆ. ಕೊಡು joined to a verb takes the perfect: ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ. ಬೇಕು joins ಇರು (ಬೇಕಿದೆ), and ಬಹಳಷ್ಟು, ಕೈಗೆತ್ತು and ಹೊರಗುಳಿ are listed words.
 - The passive of ಕೊಳ್ಳು and ಕೊಡು after a verb (ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು, ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ), ಎಲ್ಲ after a past with ಅಂತೆ (ಬಂದಂತೆಲ್ಲ), and ನಾನಿಲ್ಲ, ನೀನಿಲ್ಲದೆ, ನಾನಿನ್ನು and similar forms.
@@ -35,6 +36,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- 264 things no longer take the endings of people. ನಗ, "jewel", did because ನಗರ, "city", was counted as its form. ಸ್ಪಂದಗಳು, ಲೇಖಗಳು and ನಿರ್ಗಮವನ್ನು are accepted now, and ಹೆಸರೆ, ಕೇಸರೆ and ಪರಿಸರಲ್ಲಿ are marked.
+- ದೇವರಲ್ಲಿ has the base form ದೇವರು, ಇಬ್ಬರ has ಇಬ್ಬರು, and ಹೆಸರಲ್ಲಿ has ಹೆಸರು. ಉತ್ತರಾ is a name, not a form of ಉಳು. ಐವರ and ಐವರಲ್ಲಿ were marked as mistakes.
+- Pieces of words such as ಯಾಗಿದ್ದ, ಗೊಳಿಸಿದ and ಹೆಸ no longer take endings, so ಯಾಗಿದ್ದರೆ and ಗೊಳಿಸಿದರೆ are marked.
 - ತಮ್ಮ, "younger brother", and ಪ್ರತಿ, "copy", take noun endings (ತಮ್ಮನಿಗೂ, ಪ್ರತಿಯ). Only their readings as "their" and "each" were known. ಪ್ರತಿಯೊಂದು and ಒಂದೊಂದು take the endings of ಒಂದು.
 - Plurals of family words take the endings of people: ಅಣ್ಣಂದಿರ, ತಮ್ಮಂದಿರ and ಅಕ್ಕಂದಿರ were marked as mistakes, and ಅಣ್ಣಂದಿರಿನ was accepted.
 - 7 pieces of words are no longer accepted: ತಮ್ಮನ್, ನಂತ್, ನಿಂದ್, ಯರ್, ರಿಂದ್, ವಡೋದ and ವುಂಟ್.
