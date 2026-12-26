@@ -783,8 +783,8 @@ mod tests {
             ("ಮರವಿದೆ", "|ಇರು+v+pres.3sn"),
             ("ಮರವಾಗಿದ್ದನು", "|ಆಗು+v+cp|ಇರು+v+past.3sm"),
             ("ಮರದಲ್ಲಿದ್ದ", "+loc|ಇರು+v+rel.past"),
-            ("ಮರದಲ್ಲಿದ್ದನ್ನು", "+loc|ಇರು+v+vn.past+acc"),
-            ("ಮರದಲ್ಲಿದ್ದರಿಂದ", "+loc|ಇರು+v+vn.past+ins"),
+            ("ಮರವಾಗಿದ್ದನ್ನು", "|ಆಗು+v+cp|ಇರು+v+vn.past+acc"),
+            ("ಮರವಾಗಿದ್ದರಿಂದ", "|ಆಗು+v+cp|ಇರು+v+vn.past+ins"),
             ("ಮರವಾಗಿದ್ದಕ್ಕಾಗಿ", "|ಆಗು+v+cp|ಇರು+v+vn.past+purp"),
         ] {
             assert!(has(&forms, text, tags), "{text} {tags}");
