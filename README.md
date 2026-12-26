@@ -61,8 +61,6 @@ Hunspell and `kspell analyze` accept exactly the same words: they agree on all 3
 ## Related
 
 - [kannada-spell-rs](https://github.com/openkannada/kannada-spell-rs): the same dictionary compiled for fast suggestions, a CLI and WebAssembly.
-- [kannada-dictionary](https://github.com/openkannada/kannada-dictionary): uses the analyzer and the sound-alike keys in its search.
-- [kannada-test-corpus](https://github.com/openkannada/kannada-test-corpus): indexes the gold sets and the held-out word counts.
 - [openkannada.org/spell-check](https://openkannada.org/spell-check/): the project page.
 
 ## License
