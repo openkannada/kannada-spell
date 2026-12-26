@@ -78,7 +78,7 @@ REP ^ಥಹಸೀಲ್ದಾರ್$ ತಹಶೀಲ್ದಾರ್
 REP ^ಥಹಸೀಲ್ದಾರ್$ ತಹಸೀಲ್ದಾರ್
 
 # Noun(Tree)
-SFX Na Y 1053
+SFX Na Y 1059
 SFX Na 0 ಕ್ಕಾಗಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+dat+purp
 SFX Na 0 ಕ್ಕಾಗಿಯೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+dat+purp+also
 SFX Na 0 ಕ್ಕಾಗಿಯೇ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+dat+purp+emph
@@ -177,6 +177,7 @@ SFX Na 0 ಗಳಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠ
 SFX Na 0 ಗಳಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+conc
 SFX Na 0 ಗಳಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond
 SFX Na 0 ಗಳಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Na 0 ಗಳಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Na 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond.loc
 SFX Na 0 ಗಳಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3sf
 SFX Na 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -503,6 +504,7 @@ SFX Na 0 ಗಳಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Na 0 ಗಳಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+conc
 SFX Na 0 ಗಳಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond
 SFX Na 0 ಗಳಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Na 0 ಗಳಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Na 0 ಗಳಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond.loc
 SFX Na 0 ಗಳಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3sf
 SFX Na 0 ಗಳಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -585,6 +587,7 @@ SFX Na 0 ಗಳೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Na 0 ಗಳೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3p
 SFX Na 0 ಗಳೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+conc
 SFX Na 0 ಗಳೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+cond
+SFX Na 0 ಗಳೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Na 0 ಗಳೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3sf
 SFX Na 0 ಗಳೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+when
 SFX Na 0 ಗಳೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3sn
@@ -689,6 +692,7 @@ SFX Na 0 ದಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡ
 SFX Na 0 ದಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+conc
 SFX Na 0 ದಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond
 SFX Na 0 ದಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Na 0 ದಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Na 0 ದಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond.loc
 SFX Na 0 ದಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3sf
 SFX Na 0 ದಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -1036,6 +1040,7 @@ SFX Na 0 ವಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದ
 SFX Na 0 ವಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+conc
 SFX Na 0 ವಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond
 SFX Na 0 ವಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Na 0 ವಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Na 0 ವಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond.loc
 SFX Na 0 ವಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3sf
 SFX Na 0 ವಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -1102,6 +1107,7 @@ SFX Na 0 ವೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Na 0 ವೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3p
 SFX Na 0 ವೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+conc
 SFX Na 0 ವೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+cond
+SFX Na 0 ವೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Na 0 ವೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3sf
 SFX Na 0 ವೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+when
 SFX Na 0 ವೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3sn
@@ -1134,7 +1140,7 @@ SFX Na 0 ವೊಂದರಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢ
 SFX Na 0 ವೊಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಒಂದು+num
 
 # Noun(Boy)
-SFX Nm Y 1044
+SFX Nm Y 1050
 SFX Nm 0 ನ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+gen
 SFX Nm 0 ನಂತಹ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+like
 SFX Nm 0 ನಂತಾಗಬಹುದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+sim|ಆಗು+v+perm
@@ -1221,6 +1227,7 @@ SFX Nm 0 ನಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡ
 SFX Nm 0 ನಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+conc
 SFX Nm 0 ನಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond
 SFX Nm 0 ನಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nm 0 ನಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nm 0 ನಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+cond.loc
 SFX Nm 0 ನಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3sf
 SFX Nm 0 ನಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -1547,6 +1554,7 @@ SFX Nm 0 ನಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದ
 SFX Nm 0 ನಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+conc
 SFX Nm 0 ನಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond
 SFX Nm 0 ನಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nm 0 ನಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nm 0 ನಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+cond.loc
 SFX Nm 0 ನಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3sf
 SFX Nm 0 ನಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -1627,6 +1635,7 @@ SFX Nm 0 ನೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Nm 0 ನೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3p
 SFX Nm 0 ನೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+conc
 SFX Nm 0 ನೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+cond
+SFX Nm 0 ನೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nm 0 ನೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3sf
 SFX Nm 0 ನೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+when
 SFX Nm 0 ನೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:|ಎನ್ನು+v+past.3sn
@@ -1740,6 +1749,7 @@ SFX Nm 0 ರಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡ
 SFX Nm 0 ರಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+conc
 SFX Nm 0 ರಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond
 SFX Nm 0 ರಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nm 0 ರಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nm 0 ರಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+cond.loc
 SFX Nm 0 ರಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3sf
 SFX Nm 0 ರಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -2066,6 +2076,7 @@ SFX Nm 0 ರಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದ
 SFX Nm 0 ರಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+conc
 SFX Nm 0 ರಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond
 SFX Nm 0 ರಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nm 0 ರಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nm 0 ರಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+cond.loc
 SFX Nm 0 ರಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3sf
 SFX Nm 0 ರಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -2149,6 +2160,7 @@ SFX Nm 0 ರೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Nm 0 ರೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3p
 SFX Nm 0 ರೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+conc
 SFX Nm 0 ರೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+cond
+SFX Nm 0 ರೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nm 0 ರೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nm 0 ರೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+when
 SFX Nm 0 ರೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl|ಎನ್ನು+v+past.3sn
@@ -2181,7 +2193,7 @@ SFX Nm 0 ರೊಳಗಿನ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Nm 0 ರೊಳಗೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+pl+in
 
 # Noun(House)
-SFX Ne Y 1053
+SFX Ne Y 1059
 SFX Ne 0 ಗಳ [ಿೀೆೇೈ] is:+pl+gen
 SFX Ne 0 ಗಳಂತಹ [ಿೀೆೇೈ] is:+pl+like
 SFX Ne 0 ಗಳಂತಾಗಬಹುದು [ಿೀೆೇೈ] is:+pl+sim|ಆಗು+v+perm
@@ -2268,6 +2280,7 @@ SFX Ne 0 ಗಳಲ್ಲಿದ್ದರು [ಿೀೆೇೈ] is:+pl+loc|ಇರ�
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದರೂ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+conc
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದರೆ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದರೆಂದು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ne 0 ಗಳಲ್ಲಿದ್ದರೇನು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond.loc
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದಳು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3sf
 SFX Ne 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -2594,6 +2607,7 @@ SFX Ne 0 ಗಳಾದರು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3p
 SFX Ne 0 ಗಳಾದರೂ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+conc
 SFX Ne 0 ಗಳಾದರೆ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond
 SFX Ne 0 ಗಳಾದರೆಂದು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ne 0 ಗಳಾದರೇನು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Ne 0 ಗಳಾದಲ್ಲಿ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond.loc
 SFX Ne 0 ಗಳಾದಳು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3sf
 SFX Ne 0 ಗಳಾದಳೆಂದು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -2676,6 +2690,7 @@ SFX Ne 0 ಗಳೆಂದನು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3
 SFX Ne 0 ಗಳೆಂದರು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3p
 SFX Ne 0 ಗಳೆಂದರೂ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+conc
 SFX Ne 0 ಗಳೆಂದರೆ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+cond
+SFX Ne 0 ಗಳೆಂದರೇನು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Ne 0 ಗಳೆಂದಳು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3sf
 SFX Ne 0 ಗಳೆಂದಾಗ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+when
 SFX Ne 0 ಗಳೆಂದಿತು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3sn
@@ -2803,6 +2818,7 @@ SFX Ne 0 ಯಲ್ಲಿದ್ದರು [ಿೀೆೇೈ] is:+loc|ಇರು+v+pa
 SFX Ne 0 ಯಲ್ಲಿದ್ದರೂ [ಿೀೆೇೈ] is:+loc|ಇರು+v+conc
 SFX Ne 0 ಯಲ್ಲಿದ್ದರೆ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond
 SFX Ne 0 ಯಲ್ಲಿದ್ದರೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ne 0 ಯಲ್ಲಿದ್ದರೇನು [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Ne 0 ಯಲ್ಲಿದ್ದಲ್ಲಿ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond.loc
 SFX Ne 0 ಯಲ್ಲಿದ್ದಳು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf
 SFX Ne 0 ಯಲ್ಲಿದ್ದಳೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -3129,6 +3145,7 @@ SFX Ne 0 ಯಾದರು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p
 SFX Ne 0 ಯಾದರೂ [ಿೀೆೇೈ] is:|ಆಗು+v+conc
 SFX Ne 0 ಯಾದರೆ [ಿೀೆೇೈ] is:|ಆಗು+v+cond
 SFX Ne 0 ಯಾದರೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ne 0 ಯಾದರೇನು [ಿೀೆೇೈ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Ne 0 ಯಾದಲ್ಲಿ [ಿೀೆೇೈ] is:|ಆಗು+v+cond.loc
 SFX Ne 0 ಯಾದಳು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf
 SFX Ne 0 ಯಾದಳೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -3200,6 +3217,7 @@ SFX Ne 0 ಯೆಂದನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sm
 SFX Ne 0 ಯೆಂದರು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3p
 SFX Ne 0 ಯೆಂದರೂ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+conc
 SFX Ne 0 ಯೆಂದರೆ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond
+SFX Ne 0 ಯೆಂದರೇನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Ne 0 ಯೆಂದಳು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sf
 SFX Ne 0 ಯೆಂದಾಗ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+when
 SFX Ne 0 ಯೆಂದಿತು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sn
@@ -3237,7 +3255,7 @@ SFX Ne 0 ಯೊಳಗಿನ [ಿೀೆೇೈ] is:+in+attr
 SFX Ne 0 ಯೊಳಗೆ [ಿೀೆೇೈ] is:+in
 
 # Noun(Girl)
-SFX Nf Y 1055
+SFX Nf Y 1061
 SFX Nf 0 ಗಾಗಿ [ಿೀೆೇೈ] is:+dat+purp
 SFX Nf 0 ಗಾಗಿಯೂ [ಿೀೆೇೈ] is:+dat+purp+also
 SFX Nf 0 ಗಾಗಿಯೇ [ಿೀೆೇೈ] is:+dat+purp+emph
@@ -3396,6 +3414,7 @@ SFX Nf 0 ಯರಲ್ಲಿದ್ದರು [ಿೀೆೇೈ] is:+pl+loc|ಇರ�
 SFX Nf 0 ಯರಲ್ಲಿದ್ದರೂ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+conc
 SFX Nf 0 ಯರಲ್ಲಿದ್ದರೆ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond
 SFX Nf 0 ಯರಲ್ಲಿದ್ದರೆಂದು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nf 0 ಯರಲ್ಲಿದ್ದರೇನು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nf 0 ಯರಲ್ಲಿದ್ದಲ್ಲಿ [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+cond.loc
 SFX Nf 0 ಯರಲ್ಲಿದ್ದಳು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3sf
 SFX Nf 0 ಯರಲ್ಲಿದ್ದಳೆಂದು [ಿೀೆೇೈ] is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -3722,6 +3741,7 @@ SFX Nf 0 ಯರಾದರು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3p
 SFX Nf 0 ಯರಾದರೂ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+conc
 SFX Nf 0 ಯರಾದರೆ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond
 SFX Nf 0 ಯರಾದರೆಂದು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nf 0 ಯರಾದರೇನು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nf 0 ಯರಾದಲ್ಲಿ [ಿೀೆೇೈ] is:+pl|ಆಗು+v+cond.loc
 SFX Nf 0 ಯರಾದಳು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3sf
 SFX Nf 0 ಯರಾದಳೆಂದು [ಿೀೆೇೈ] is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -3805,6 +3825,7 @@ SFX Nf 0 ಯರೆಂದನು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3
 SFX Nf 0 ಯರೆಂದರು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3p
 SFX Nf 0 ಯರೆಂದರೂ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+conc
 SFX Nf 0 ಯರೆಂದರೆ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+cond
+SFX Nf 0 ಯರೆಂದರೇನು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nf 0 ಯರೆಂದಳು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nf 0 ಯರೆಂದಾಗ [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+when
 SFX Nf 0 ಯರೆಂದಿತು [ಿೀೆೇೈ] is:+pl|ಎನ್ನು+v+past.3sn
@@ -3861,6 +3882,7 @@ SFX Nf 0 ಯಲ್ಲಿದ್ದರು [ಿೀೆೇೈ] is:+loc|ಇರು+v+pa
 SFX Nf 0 ಯಲ್ಲಿದ್ದರೂ [ಿೀೆೇೈ] is:+loc|ಇರು+v+conc
 SFX Nf 0 ಯಲ್ಲಿದ್ದರೆ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond
 SFX Nf 0 ಯಲ್ಲಿದ್ದರೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nf 0 ಯಲ್ಲಿದ್ದರೇನು [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nf 0 ಯಲ್ಲಿದ್ದಲ್ಲಿ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond.loc
 SFX Nf 0 ಯಲ್ಲಿದ್ದಳು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf
 SFX Nf 0 ಯಲ್ಲಿದ್ದಳೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -4187,6 +4209,7 @@ SFX Nf 0 ಯಾದರು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p
 SFX Nf 0 ಯಾದರೂ [ಿೀೆೇೈ] is:|ಆಗು+v+conc
 SFX Nf 0 ಯಾದರೆ [ಿೀೆೇೈ] is:|ಆಗು+v+cond
 SFX Nf 0 ಯಾದರೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nf 0 ಯಾದರೇನು [ಿೀೆೇೈ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nf 0 ಯಾದಲ್ಲಿ [ಿೀೆೇೈ] is:|ಆಗು+v+cond.loc
 SFX Nf 0 ಯಾದಳು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf
 SFX Nf 0 ಯಾದಳೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -4258,6 +4281,7 @@ SFX Nf 0 ಯೆಂದನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sm
 SFX Nf 0 ಯೆಂದರು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3p
 SFX Nf 0 ಯೆಂದರೂ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+conc
 SFX Nf 0 ಯೆಂದರೆ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond
+SFX Nf 0 ಯೆಂದರೇನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nf 0 ಯೆಂದಳು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sf
 SFX Nf 0 ಯೆಂದಾಗ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+when
 SFX Nf 0 ಯೆಂದಿತು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sn
@@ -4295,7 +4319,7 @@ SFX Nf 0 ಯೊಳಗಿನ [ಿೀೆೇೈ] is:+in+attr
 SFX Nf 0 ಯೊಳಗೆ [ಿೀೆೇೈ] is:+in
 
 # Noun(She)
-SFX Ns Y 418
+SFX Ns Y 421
 SFX Ns 0 ಗಾಗಿ [ಿೀೆೇೈ] is:+dat+purp
 SFX Ns 0 ಗಾಗಿಯೂ [ಿೀೆೇೈ] is:+dat+purp+also
 SFX Ns 0 ಗಾಗಿಯೇ [ಿೀೆೇೈ] is:+dat+purp+emph
@@ -4338,6 +4362,7 @@ SFX Ns 0 ಯಲ್ಲಿದ್ದರು [ಿೀೆೇೈ] is:+loc|ಇರು+v+pa
 SFX Ns 0 ಯಲ್ಲಿದ್ದರೂ [ಿೀೆೇೈ] is:+loc|ಇರು+v+conc
 SFX Ns 0 ಯಲ್ಲಿದ್ದರೆ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond
 SFX Ns 0 ಯಲ್ಲಿದ್ದರೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ns 0 ಯಲ್ಲಿದ್ದರೇನು [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Ns 0 ಯಲ್ಲಿದ್ದಲ್ಲಿ [ಿೀೆೇೈ] is:+loc|ಇರು+v+cond.loc
 SFX Ns 0 ಯಲ್ಲಿದ್ದಳು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf
 SFX Ns 0 ಯಲ್ಲಿದ್ದಳೆಂದು [ಿೀೆೇೈ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -4657,6 +4682,7 @@ SFX Ns 0 ಯಾದರು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p
 SFX Ns 0 ಯಾದರೂ [ಿೀೆೇೈ] is:|ಆಗು+v+conc
 SFX Ns 0 ಯಾದರೆ [ಿೀೆೇೈ] is:|ಆಗು+v+cond
 SFX Ns 0 ಯಾದರೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Ns 0 ಯಾದರೇನು [ಿೀೆೇೈ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Ns 0 ಯಾದಲ್ಲಿ [ಿೀೆೇೈ] is:|ಆಗು+v+cond.loc
 SFX Ns 0 ಯಾದಳು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf
 SFX Ns 0 ಯಾದಳೆಂದು [ಿೀೆೇೈ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -4690,6 +4716,7 @@ SFX Ns 0 ಯೆಂದನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sm
 SFX Ns 0 ಯೆಂದರು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3p
 SFX Ns 0 ಯೆಂದರೂ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+conc
 SFX Ns 0 ಯೆಂದರೆ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond
+SFX Ns 0 ಯೆಂದರೇನು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Ns 0 ಯೆಂದಳು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sf
 SFX Ns 0 ಯೆಂದಾಗ [ಿೀೆೇೈ] is:|ಎನ್ನು+v+when
 SFX Ns 0 ಯೆಂದಿತು [ಿೀೆೇೈ] is:|ಎನ್ನು+v+past.3sn
@@ -4716,7 +4743,7 @@ SFX Ns 0 ಯೊಂದಿಗೆ [ಿೀೆೇೈ] is:+soc
 SFX Ns 0 ಯೊಳಗೆ [ಿೀೆೇೈ] is:+in
 
 # Noun(Forest)
-SFX Nu Y 1050
+SFX Nu Y 1056
 SFX Nu 0 ಂಟು ು is:|ಉಂಟು+v
 SFX Nu 0 ಗಳ ು is:+pl+gen
 SFX Nu 0 ಗಳಂತಹ ು is:+pl+like
@@ -4804,6 +4831,7 @@ SFX Nu 0 ಗಳಲ್ಲಿದ್ದರು ು is:+pl+loc|ಇರು+v+past.3p
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದರೂ ು is:+pl+loc|ಇರು+v+conc
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದರೆ ು is:+pl+loc|ಇರು+v+cond
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದರೆಂದು ು is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nu 0 ಗಳಲ್ಲಿದ್ದರೇನು ು is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ ು is:+pl+loc|ಇರು+v+cond.loc
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದಳು ು is:+pl+loc|ಇರು+v+past.3sf
 SFX Nu 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು ು is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -5130,6 +5158,7 @@ SFX Nu 0 ಗಳಾದರು ು is:+pl|ಆಗು+v+past.3p
 SFX Nu 0 ಗಳಾದರೂ ು is:+pl|ಆಗು+v+conc
 SFX Nu 0 ಗಳಾದರೆ ು is:+pl|ಆಗು+v+cond
 SFX Nu 0 ಗಳಾದರೆಂದು ು is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nu 0 ಗಳಾದರೇನು ು is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nu 0 ಗಳಾದಲ್ಲಿ ು is:+pl|ಆಗು+v+cond.loc
 SFX Nu 0 ಗಳಾದಳು ು is:+pl|ಆಗು+v+past.3sf
 SFX Nu 0 ಗಳಾದಳೆಂದು ು is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -5212,6 +5241,7 @@ SFX Nu 0 ಗಳೆಂದನು ು is:+pl|ಎನ್ನು+v+past.3sm
 SFX Nu 0 ಗಳೆಂದರು ು is:+pl|ಎನ್ನು+v+past.3p
 SFX Nu 0 ಗಳೆಂದರೂ ು is:+pl|ಎನ್ನು+v+conc
 SFX Nu 0 ಗಳೆಂದರೆ ು is:+pl|ಎನ್ನು+v+cond
+SFX Nu 0 ಗಳೆಂದರೇನು ು is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nu 0 ಗಳೆಂದಳು ು is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nu 0 ಗಳೆಂದಾಗ ು is:+pl|ಎನ್ನು+v+when
 SFX Nu 0 ಗಳೆಂದಿತು ು is:+pl|ಎನ್ನು+v+past.3sn
@@ -5471,6 +5501,7 @@ SFX Nu ು ಾದರು ು is:|ಆಗು+v+past.3p
 SFX Nu ು ಾದರೂ ು is:|ಆಗು+v+conc
 SFX Nu ು ಾದರೆ ು is:|ಆಗು+v+cond
 SFX Nu ು ಾದರೆಂದು ು is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nu ು ಾದರೇನು ು is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nu ು ಾದಲ್ಲಿ ು is:|ಆಗು+v+cond.loc
 SFX Nu ು ಾದಳು ು is:|ಆಗು+v+past.3sf
 SFX Nu ು ಾದಳೆಂದು ು is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -5591,6 +5622,7 @@ SFX Nu ು ಿನಲ್ಲಿದ್ದರು ು is:+loc|ಇರು+v+past.3p
 SFX Nu ು ಿನಲ್ಲಿದ್ದರೂ ು is:+loc|ಇರು+v+conc
 SFX Nu ು ಿನಲ್ಲಿದ್ದರೆ ು is:+loc|ಇರು+v+cond
 SFX Nu ು ಿನಲ್ಲಿದ್ದರೆಂದು ು is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nu ು ಿನಲ್ಲಿದ್ದರೇನು ು is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nu ು ಿನಲ್ಲಿದ್ದಲ್ಲಿ ು is:+loc|ಇರು+v+cond.loc
 SFX Nu ು ಿನಲ್ಲಿದ್ದಳು ು is:+loc|ಇರು+v+past.3sf
 SFX Nu ು ಿನಲ್ಲಿದ್ದಳೆಂದು ು is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -5738,6 +5770,7 @@ SFX Nu ು ೆಂದನು ು is:|ಎನ್ನು+v+past.3sm
 SFX Nu ು ೆಂದರು ು is:|ಎನ್ನು+v+past.3p
 SFX Nu ು ೆಂದರೂ ು is:|ಎನ್ನು+v+conc
 SFX Nu ು ೆಂದರೆ ು is:|ಎನ್ನು+v+cond
+SFX Nu ು ೆಂದರೇನು ು is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nu ು ೆಂದಳು ು is:|ಎನ್ನು+v+past.3sf
 SFX Nu ು ೆಂದಾಗ ು is:|ಎನ್ನು+v+when
 SFX Nu ು ೆಂದಿತು ು is:|ಎನ್ನು+v+past.3sn
@@ -5769,7 +5802,7 @@ SFX Nu ು ೊಂದರಲ್ಲಿ ು is:|ಒಂದು+num+loc
 SFX Nu ು ೊಂದು ು is:|ಒಂದು+num
 
 # Noun(Thing)
-SFX Nv Y 1053
+SFX Nv Y 1059
 SFX Nv 0 ಗಳ [ಾುೂೋೌ] is:+pl+gen
 SFX Nv 0 ಗಳಂತಹ [ಾುೂೋೌ] is:+pl+like
 SFX Nv 0 ಗಳಂತಾಗಬಹುದು [ಾುೂೋೌ] is:+pl+sim|ಆಗು+v+perm
@@ -5856,6 +5889,7 @@ SFX Nv 0 ಗಳಲ್ಲಿದ್ದರು [ಾುೂೋೌ] is:+pl+loc|ಇರ�
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದರೂ [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+conc
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದರೆ [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+cond
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದರೆಂದು [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nv 0 ಗಳಲ್ಲಿದ್ದರೇನು [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+cond.loc
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದಳು [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+past.3sf
 SFX Nv 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು [ಾುೂೋೌ] is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -6182,6 +6216,7 @@ SFX Nv 0 ಗಳಾದರು [ಾುೂೋೌ] is:+pl|ಆಗು+v+past.3p
 SFX Nv 0 ಗಳಾದರೂ [ಾುೂೋೌ] is:+pl|ಆಗು+v+conc
 SFX Nv 0 ಗಳಾದರೆ [ಾುೂೋೌ] is:+pl|ಆಗು+v+cond
 SFX Nv 0 ಗಳಾದರೆಂದು [ಾುೂೋೌ] is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nv 0 ಗಳಾದರೇನು [ಾುೂೋೌ] is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nv 0 ಗಳಾದಲ್ಲಿ [ಾುೂೋೌ] is:+pl|ಆಗು+v+cond.loc
 SFX Nv 0 ಗಳಾದಳು [ಾುೂೋೌ] is:+pl|ಆಗು+v+past.3sf
 SFX Nv 0 ಗಳಾದಳೆಂದು [ಾುೂೋೌ] is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -6264,6 +6299,7 @@ SFX Nv 0 ಗಳೆಂದನು [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+past.3
 SFX Nv 0 ಗಳೆಂದರು [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+past.3p
 SFX Nv 0 ಗಳೆಂದರೂ [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+conc
 SFX Nv 0 ಗಳೆಂದರೆ [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+cond
+SFX Nv 0 ಗಳೆಂದರೇನು [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nv 0 ಗಳೆಂದಳು [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nv 0 ಗಳೆಂದಾಗ [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+when
 SFX Nv 0 ಗಳೆಂದಿತು [ಾುೂೋೌ] is:+pl|ಎನ್ನು+v+past.3sn
@@ -6522,6 +6558,7 @@ SFX Nv 0 ವಾದರು [ಾುೂೋೌ] is:|ಆಗು+v+past.3p
 SFX Nv 0 ವಾದರೂ [ಾುೂೋೌ] is:|ಆಗು+v+conc
 SFX Nv 0 ವಾದರೆ [ಾುೂೋೌ] is:|ಆಗು+v+cond
 SFX Nv 0 ವಾದರೆಂದು [ಾುೂೋೌ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nv 0 ವಾದರೇನು [ಾುೂೋೌ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nv 0 ವಾದಲ್ಲಿ [ಾುೂೋೌ] is:|ಆಗು+v+cond.loc
 SFX Nv 0 ವಾದಳು [ಾುೂೋೌ] is:|ಆಗು+v+past.3sf
 SFX Nv 0 ವಾದಳೆಂದು [ಾುೂೋೌ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -6642,6 +6679,7 @@ SFX Nv 0 ವಿನಲ್ಲಿದ್ದರು [ಾುೂೋೌ] is:+loc|ಇರ�
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದರೂ [ಾುೂೋೌ] is:+loc|ಇರು+v+conc
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದರೆ [ಾುೂೋೌ] is:+loc|ಇರು+v+cond
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದರೆಂದು [ಾುೂೋೌ] is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nv 0 ವಿನಲ್ಲಿದ್ದರೇನು [ಾುೂೋೌ] is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದಲ್ಲಿ [ಾುೂೋೌ] is:+loc|ಇರು+v+cond.loc
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದಳು [ಾುೂೋೌ] is:+loc|ಇರು+v+past.3sf
 SFX Nv 0 ವಿನಲ್ಲಿದ್ದಳೆಂದು [ಾುೂೋೌ] is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -6793,6 +6831,7 @@ SFX Nv 0 ವೆಂದನು [ಾುೂೋೌ] is:|ಎನ್ನು+v+past.3sm
 SFX Nv 0 ವೆಂದರು [ಾುೂೋೌ] is:|ಎನ್ನು+v+past.3p
 SFX Nv 0 ವೆಂದರೂ [ಾುೂೋೌ] is:|ಎನ್ನು+v+conc
 SFX Nv 0 ವೆಂದರೆ [ಾುೂೋೌ] is:|ಎನ್ನು+v+cond
+SFX Nv 0 ವೆಂದರೇನು [ಾುೂೋೌ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nv 0 ವೆಂದಳು [ಾುೂೋೌ] is:|ಎನ್ನು+v+past.3sf
 SFX Nv 0 ವೆಂದಾಗ [ಾುೂೋೌ] is:|ಎನ್ನು+v+when
 SFX Nv 0 ವೆಂದಿತು [ಾುೂೋೌ] is:|ಎನ್ನು+v+past.3sn
@@ -6825,7 +6864,7 @@ SFX Nv 0 ವೊಂದರಲ್ಲಿ [ಾುೂೋೌ] is:|ಒಂದು+num+loc
 SFX Nv 0 ವೊಂದು [ಾುೂೋೌ] is:|ಒಂದು+num
 
 # Noun(This)
-SFX Nd Y 527
+SFX Nd Y 530
 SFX Nd 0 ಂಟು ು is:|ಉಂಟು+v
 SFX Nd 0 ಳ್ಳ ು is:|ಉಳ್ಳ+adj
 SFX Nd ು ಕ್ಕಾಗಿ ು is:+dat+purp
@@ -6923,6 +6962,7 @@ SFX Nd ು ರಲ್ಲಿದ್ದರು ು is:+loc|ಇರು+v+past.3p
 SFX Nd ು ರಲ್ಲಿದ್ದರೂ ು is:+loc|ಇರು+v+conc
 SFX Nd ು ರಲ್ಲಿದ್ದರೆ ು is:+loc|ಇರು+v+cond
 SFX Nd ು ರಲ್ಲಿದ್ದರೆಂದು ು is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nd ು ರಲ್ಲಿದ್ದರೇನು ು is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nd ು ರಲ್ಲಿದ್ದಲ್ಲಿ ು is:+loc|ಇರು+v+cond.loc
 SFX Nd ು ರಲ್ಲಿದ್ದಳು ು is:+loc|ಇರು+v+past.3sf
 SFX Nd ು ರಲ್ಲಿದ್ದಳೆಂದು ು is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -7262,6 +7302,7 @@ SFX Nd ು ಾದರು ು is:|ಆಗು+v+past.3p
 SFX Nd ು ಾದರೂ ು is:|ಆಗು+v+conc
 SFX Nd ು ಾದರೆ ು is:|ಆಗು+v+cond
 SFX Nd ು ಾದರೆಂದು ು is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nd ು ಾದರೇನು ು is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nd ು ಾದಲ್ಲಿ ು is:|ಆಗು+v+cond.loc
 SFX Nd ು ಾದಳು ು is:|ಆಗು+v+past.3sf
 SFX Nd ು ಾದಳೆಂದು ು is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -7324,6 +7365,7 @@ SFX Nd ು ೆಂದನು ು is:|ಎನ್ನು+v+past.3sm
 SFX Nd ು ೆಂದರು ು is:|ಎನ್ನು+v+past.3p
 SFX Nd ು ೆಂದರೂ ು is:|ಎನ್ನು+v+conc
 SFX Nd ು ೆಂದರೆ ು is:|ಎನ್ನು+v+cond
+SFX Nd ು ೆಂದರೇನು ು is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nd ು ೆಂದಳು ು is:|ಎನ್ನು+v+past.3sf
 SFX Nd ು ೆಂದಾಗ ು is:|ಎನ್ನು+v+when
 SFX Nd ು ೆಂದಿತು ು is:|ಎನ್ನು+v+past.3sn
@@ -7355,7 +7397,7 @@ SFX Nd ು ೊಂದರಲ್ಲಿ ು is:|ಒಂದು+num+loc
 SFX Nd ು ೊಂದು ು is:|ಒಂದು+num
 
 # Noun(Plural)
-SFX Np Y 522
+SFX Np Y 525
 SFX Np 0 ಂಟು ು is:|ಉಂಟು+v
 SFX Np 0 ಳ್ಳ ು is:|ಉಳ್ಳ+adj
 SFX Np ು 0 ು is:+gen
@@ -7444,6 +7486,7 @@ SFX Np ು ಲ್ಲಿದ್ದರು ು is:+loc|ಇರು+v+past.3p
 SFX Np ು ಲ್ಲಿದ್ದರೂ ು is:+loc|ಇರು+v+conc
 SFX Np ು ಲ್ಲಿದ್ದರೆ ು is:+loc|ಇರು+v+cond
 SFX Np ು ಲ್ಲಿದ್ದರೆಂದು ು is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Np ು ಲ್ಲಿದ್ದರೇನು ು is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Np ು ಲ್ಲಿದ್ದಲ್ಲಿ ು is:+loc|ಇರು+v+cond.loc
 SFX Np ು ಲ್ಲಿದ್ದಳು ು is:+loc|ಇರು+v+past.3sf
 SFX Np ು ಲ್ಲಿದ್ದಳೆಂದು ು is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -7770,6 +7813,7 @@ SFX Np ು ಾದರು ು is:|ಆಗು+v+past.3p
 SFX Np ು ಾದರೂ ು is:|ಆಗು+v+conc
 SFX Np ು ಾದರೆ ು is:|ಆಗು+v+cond
 SFX Np ು ಾದರೆಂದು ು is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Np ು ಾದರೇನು ು is:|ಆಗು+v+cond|ಏನು+pron
 SFX Np ು ಾದಲ್ಲಿ ು is:|ಆಗು+v+cond.loc
 SFX Np ು ಾದಳು ು is:|ಆಗು+v+past.3sf
 SFX Np ು ಾದಳೆಂದು ು is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -7849,6 +7893,7 @@ SFX Np ು ೆಂದನು ು is:|ಎನ್ನು+v+past.3sm
 SFX Np ು ೆಂದರು ು is:|ಎನ್ನು+v+past.3p
 SFX Np ು ೆಂದರೂ ು is:|ಎನ್ನು+v+conc
 SFX Np ು ೆಂದರೆ ು is:|ಎನ್ನು+v+cond
+SFX Np ು ೆಂದರೇನು ು is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Np ು ೆಂದಳು ು is:|ಎನ್ನು+v+past.3sf
 SFX Np ು ೆಂದಾಗ ು is:|ಎನ್ನು+v+when
 SFX Np ು ೆಂದಿತು ು is:|ಎನ್ನು+v+past.3sn
@@ -7880,7 +7925,7 @@ SFX Np ು ೊಳಗಿನ ು is:+in+attr
 SFX Np ು ೊಳಗೆ ು is:+in
 
 # Noun(Loan)
-SFX Nl Y 1787
+SFX Nl Y 1797
 SFX Nl 0 ಗಳ ್ is:+pl+gen
 SFX Nl 0 ಗಳಂತಹ ್ is:+pl+like
 SFX Nl 0 ಗಳಂತಾಗಬಹುದು ್ is:+pl+sim|ಆಗು+v+perm
@@ -7967,6 +8012,7 @@ SFX Nl 0 ಗಳಲ್ಲಿದ್ದರು ್ is:+pl+loc|ಇರು+v+past.3p
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದರೂ ್ is:+pl+loc|ಇರು+v+conc
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದರೆ ್ is:+pl+loc|ಇರು+v+cond
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದರೆಂದು ್ is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl 0 ಗಳಲ್ಲಿದ್ದರೇನು ್ is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ ್ is:+pl+loc|ಇರು+v+cond.loc
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದಳು ್ is:+pl+loc|ಇರು+v+past.3sf
 SFX Nl 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು ್ is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -8293,6 +8339,7 @@ SFX Nl 0 ಗಳಾದರು ್ is:+pl|ಆಗು+v+past.3p
 SFX Nl 0 ಗಳಾದರೂ ್ is:+pl|ಆಗು+v+conc
 SFX Nl 0 ಗಳಾದರೆ ್ is:+pl|ಆಗು+v+cond
 SFX Nl 0 ಗಳಾದರೆಂದು ್ is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl 0 ಗಳಾದರೇನು ್ is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nl 0 ಗಳಾದಲ್ಲಿ ್ is:+pl|ಆಗು+v+cond.loc
 SFX Nl 0 ಗಳಾದಳು ್ is:+pl|ಆಗು+v+past.3sf
 SFX Nl 0 ಗಳಾದಳೆಂದು ್ is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -8375,6 +8422,7 @@ SFX Nl 0 ಗಳೆಂದನು ್ is:+pl|ಎನ್ನು+v+past.3sm
 SFX Nl 0 ಗಳೆಂದರು ್ is:+pl|ಎನ್ನು+v+past.3p
 SFX Nl 0 ಗಳೆಂದರೂ ್ is:+pl|ಎನ್ನು+v+conc
 SFX Nl 0 ಗಳೆಂದರೆ ್ is:+pl|ಎನ್ನು+v+cond
+SFX Nl 0 ಗಳೆಂದರೇನು ್ is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nl 0 ಗಳೆಂದಳು ್ is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nl 0 ಗಳೆಂದಾಗ ್ is:+pl|ಎನ್ನು+v+when
 SFX Nl 0 ಗಳೆಂದಿತು ್ is:+pl|ಎನ್ನು+v+past.3sn
@@ -8491,6 +8539,7 @@ SFX Nl 0 ನಲ್ಲಿದ್ದರು ್ is:+loc|ಇರು+v+past.3p
 SFX Nl 0 ನಲ್ಲಿದ್ದರೂ ್ is:+loc|ಇರು+v+conc
 SFX Nl 0 ನಲ್ಲಿದ್ದರೆ ್ is:+loc|ಇರು+v+cond
 SFX Nl 0 ನಲ್ಲಿದ್ದರೆಂದು ್ is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl 0 ನಲ್ಲಿದ್ದರೇನು ್ is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nl 0 ನಲ್ಲಿದ್ದಲ್ಲಿ ್ is:+loc|ಇರು+v+cond.loc
 SFX Nl 0 ನಲ್ಲಿದ್ದಳು ್ is:+loc|ಇರು+v+past.3sf
 SFX Nl 0 ನಲ್ಲಿದ್ದಳೆಂದು ್ is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -8846,6 +8895,7 @@ SFX Nl ್ ಾದರು ್ is:|ಆಗು+v+past.3p
 SFX Nl ್ ಾದರೂ ್ is:|ಆಗು+v+conc
 SFX Nl ್ ಾದರೆ ್ is:|ಆಗು+v+cond
 SFX Nl ್ ಾದರೆಂದು ್ is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl ್ ಾದರೇನು ್ is:|ಆಗು+v+cond|ಏನು+pron
 SFX Nl ್ ಾದಲ್ಲಿ ್ is:|ಆಗು+v+cond.loc
 SFX Nl ್ ಾದಳು ್ is:|ಆಗು+v+past.3sf
 SFX Nl ್ ಾದಳೆಂದು ್ is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -8966,6 +9016,7 @@ SFX Nl ್ ಿನಲ್ಲಿದ್ದರು ್ is:+loc|ಇರು+v+past.3p
 SFX Nl ್ ಿನಲ್ಲಿದ್ದರೂ ್ is:+loc|ಇರು+v+conc
 SFX Nl ್ ಿನಲ್ಲಿದ್ದರೆ ್ is:+loc|ಇರು+v+cond
 SFX Nl ್ ಿನಲ್ಲಿದ್ದರೆಂದು ್ is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl ್ ಿನಲ್ಲಿದ್ದರೇನು ್ is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nl ್ ಿನಲ್ಲಿದ್ದಲ್ಲಿ ್ is:+loc|ಇರು+v+cond.loc
 SFX Nl ್ ಿನಲ್ಲಿದ್ದಳು ್ is:+loc|ಇರು+v+past.3sf
 SFX Nl ್ ಿನಲ್ಲಿದ್ದಳೆಂದು ್ is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -9194,6 +9245,7 @@ SFX Nl ್ ುಗಳಲ್ಲಿದ್ದರು ್ is:+pl+loc|ಇರು+v+past.
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದರೂ ್ is:+pl+loc|ಇರು+v+conc
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದರೆ ್ is:+pl+loc|ಇರು+v+cond
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದರೆಂದು ್ is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl ್ ುಗಳಲ್ಲಿದ್ದರೇನು ್ is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದಲ್ಲಿ ್ is:+pl+loc|ಇರು+v+cond.loc
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದಳು ್ is:+pl+loc|ಇರು+v+past.3sf
 SFX Nl ್ ುಗಳಲ್ಲಿದ್ದಳೆಂದು ್ is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -9520,6 +9572,7 @@ SFX Nl ್ ುಗಳಾದರು ್ is:+pl|ಆಗು+v+past.3p
 SFX Nl ್ ುಗಳಾದರೂ ್ is:+pl|ಆಗು+v+conc
 SFX Nl ್ ುಗಳಾದರೆ ್ is:+pl|ಆಗು+v+cond
 SFX Nl ್ ುಗಳಾದರೆಂದು ್ is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nl ್ ುಗಳಾದರೇನು ್ is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nl ್ ುಗಳಾದಲ್ಲಿ ್ is:+pl|ಆಗು+v+cond.loc
 SFX Nl ್ ುಗಳಾದಳು ್ is:+pl|ಆಗು+v+past.3sf
 SFX Nl ್ ುಗಳಾದಳೆಂದು ್ is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -9602,6 +9655,7 @@ SFX Nl ್ ುಗಳೆಂದನು ್ is:+pl|ಎನ್ನು+v+past.3sm
 SFX Nl ್ ುಗಳೆಂದರು ್ is:+pl|ಎನ್ನು+v+past.3p
 SFX Nl ್ ುಗಳೆಂದರೂ ್ is:+pl|ಎನ್ನು+v+conc
 SFX Nl ್ ುಗಳೆಂದರೆ ್ is:+pl|ಎನ್ನು+v+cond
+SFX Nl ್ ುಗಳೆಂದರೇನು ್ is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nl ್ ುಗಳೆಂದಳು ್ is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nl ್ ುಗಳೆಂದಾಗ ್ is:+pl|ಎನ್ನು+v+when
 SFX Nl ್ ುಗಳೆಂದಿತು ್ is:+pl|ಎನ್ನು+v+past.3sn
@@ -9639,6 +9693,7 @@ SFX Nl ್ ೆಂದನು ್ is:|ಎನ್ನು+v+past.3sm
 SFX Nl ್ ೆಂದರು ್ is:|ಎನ್ನು+v+past.3p
 SFX Nl ್ ೆಂದರೂ ್ is:|ಎನ್ನು+v+conc
 SFX Nl ್ ೆಂದರೆ ್ is:|ಎನ್ನು+v+cond
+SFX Nl ್ ೆಂದರೇನು ್ is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nl ್ ೆಂದಳು ್ is:|ಎನ್ನು+v+past.3sf
 SFX Nl ್ ೆಂದಾಗ ್ is:|ಎನ್ನು+v+when
 SFX Nl ್ ೆಂದಿತು ್ is:|ಎನ್ನು+v+past.3sn
@@ -9670,7 +9725,7 @@ SFX Nl ್ ೊಂದರಲ್ಲಿ ್ is:|ಒಂದು+num+loc
 SFX Nl ್ ೊಂದು ್ is:|ಒಂದು+num
 
 # Noun(LoanDoubled)
-SFX Nk Y 2982
+SFX Nk Y 2986
 SFX Nk 0 ಕನ್ನು ಕ್ is:+acc
 SFX Nk 0 ಕನ್ನೂ ಕ್ is:+acc+also
 SFX Nk 0 ಕನ್ನೇ ಕ್ is:+acc+emph
@@ -9892,6 +9947,7 @@ SFX Nk 0 ಗಳಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠ
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+conc
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+cond
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nk 0 ಗಳಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+cond.loc
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+past.3sf
 SFX Nk 0 ಗಳಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -10218,6 +10274,7 @@ SFX Nk 0 ಗಳಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Nk 0 ಗಳಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+conc
 SFX Nk 0 ಗಳಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+cond
 SFX Nk 0 ಗಳಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nk 0 ಗಳಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+cond|ಏನು+pron
 SFX Nk 0 ಗಳಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+cond.loc
 SFX Nk 0 ಗಳಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+past.3sf
 SFX Nk 0 ಗಳಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -10300,6 +10357,7 @@ SFX Nk 0 ಗಳೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Nk 0 ಗಳೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+past.3p
 SFX Nk 0 ಗಳೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+conc
 SFX Nk 0 ಗಳೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+cond
+SFX Nk 0 ಗಳೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Nk 0 ಗಳೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+past.3sf
 SFX Nk 0 ಗಳೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+when
 SFX Nk 0 ಗಳೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+pl|ಎನ್ನು+v+past.3sn
@@ -11538,6 +11596,7 @@ SFX Nk 0 ನಲ್ಲಿದ್ದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡ
 SFX Nk 0 ನಲ್ಲಿದ್ದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+conc
 SFX Nk 0 ನಲ್ಲಿದ್ದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+cond
 SFX Nk 0 ನಲ್ಲಿದ್ದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Nk 0 ನಲ್ಲಿದ್ದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+cond|ಏನು+pron
 SFX Nk 0 ನಲ್ಲಿದ್ದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+cond.loc
 SFX Nk 0 ನಲ್ಲಿದ್ದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+past.3sf
 SFX Nk 0 ನಲ್ಲಿದ್ದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+loc|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -12655,7 +12714,7 @@ SFX Nk ್ ೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪ�
 SFX Nk ್ ೇ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಲಳವಶಷಸಹ]್ is:+emph
 
 # Adjective
-SFX Aj Y 807
+SFX Aj Y 813
 SFX Aj 0 ಯಲ್ಲ [ಿೀೆೇ] is:|ಅಲ್ಲ+v+neg
 SFX Aj 0 ಯಲ್ಲದ [ಿೀೆೇ] is:|ಅಲ್ಲ+v+rel.neg
 SFX Aj 0 ಯಲ್ಲದೆ [ಿೀೆೇ] is:|ಅಲ್ಲ+v+neg.cp
@@ -12877,6 +12936,7 @@ SFX Aj 0 ಯಾದರು [ಿೀೆೇ] is:|ಆಗು+v+past.3p
 SFX Aj 0 ಯಾದರೂ [ಿೀೆೇ] is:|ಆಗು+v+conc
 SFX Aj 0 ಯಾದರೆ [ಿೀೆೇ] is:|ಆಗು+v+cond
 SFX Aj 0 ಯಾದರೆಂದು [ಿೀೆೇ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Aj 0 ಯಾದರೇನು [ಿೀೆೇ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Aj 0 ಯಾದಲ್ಲಿ [ಿೀೆೇ] is:|ಆಗು+v+cond.loc
 SFX Aj 0 ಯಾದಳು [ಿೀೆೇ] is:|ಆಗು+v+past.3sf
 SFX Aj 0 ಯಾದಳೆಂದು [ಿೀೆೇ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -12904,6 +12964,7 @@ SFX Aj 0 ಯೆಂದನು [ಿೀೆೇ] is:|ಎನ್ನು+v+past.3sm
 SFX Aj 0 ಯೆಂದರು [ಿೀೆೇ] is:|ಎನ್ನು+v+past.3p
 SFX Aj 0 ಯೆಂದರೂ [ಿೀೆೇ] is:|ಎನ್ನು+v+conc
 SFX Aj 0 ಯೆಂದರೆ [ಿೀೆೇ] is:|ಎನ್ನು+v+cond
+SFX Aj 0 ಯೆಂದರೇನು [ಿೀೆೇ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Aj 0 ಯೆಂದಳು [ಿೀೆೇ] is:|ಎನ್ನು+v+past.3sf
 SFX Aj 0 ಯೆಂದಾಗ [ಿೀೆೇ] is:|ಎನ್ನು+v+when
 SFX Aj 0 ಯೆಂದಿತು [ಿೀೆೇ] is:|ಎನ್ನು+v+past.3sn
@@ -13146,6 +13207,7 @@ SFX Aj 0 ವಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದ
 SFX Aj 0 ವಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+conc
 SFX Aj 0 ವಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+cond
 SFX Aj 0 ವಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Aj 0 ವಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+cond|ಏನು+pron
 SFX Aj 0 ವಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+cond.loc
 SFX Aj 0 ವಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+past.3sf
 SFX Aj 0 ವಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -13173,6 +13235,7 @@ SFX Aj 0 ವೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Aj 0 ವೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+past.3p
 SFX Aj 0 ವೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+conc
 SFX Aj 0 ವೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+cond
+SFX Aj 0 ವೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Aj 0 ವೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+past.3sf
 SFX Aj 0 ವೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+when
 SFX Aj 0 ವೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞಾೂೋ] is:|ಎನ್ನು+v+past.3sn
@@ -13415,6 +13478,7 @@ SFX Aj ು ಾದರು ು is:|ಆಗು+v+past.3p
 SFX Aj ು ಾದರೂ ು is:|ಆಗು+v+conc
 SFX Aj ು ಾದರೆ ು is:|ಆಗು+v+cond
 SFX Aj ು ಾದರೆಂದು ು is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Aj ು ಾದರೇನು ು is:|ಆಗು+v+cond|ಏನು+pron
 SFX Aj ು ಾದಲ್ಲಿ ು is:|ಆಗು+v+cond.loc
 SFX Aj ು ಾದಳು ು is:|ಆಗು+v+past.3sf
 SFX Aj ು ಾದಳೆಂದು ು is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -13442,6 +13506,7 @@ SFX Aj ು ೆಂದನು ು is:|ಎನ್ನು+v+past.3sm
 SFX Aj ು ೆಂದರು ು is:|ಎನ್ನು+v+past.3p
 SFX Aj ು ೆಂದರೂ ು is:|ಎನ್ನು+v+conc
 SFX Aj ು ೆಂದರೆ ು is:|ಎನ್ನು+v+cond
+SFX Aj ು ೆಂದರೇನು ು is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Aj ು ೆಂದಳು ು is:|ಎನ್ನು+v+past.3sf
 SFX Aj ು ೆಂದಾಗ ು is:|ಎನ್ನು+v+when
 SFX Aj ು ೆಂದಿತು ು is:|ಎನ್ನು+v+past.3sn
@@ -13474,13 +13539,14 @@ SFX Px ು ೂ ು is:+also
 SFX Px ು ೇ ು is:+emph
 
 # Question
-SFX Pq Y 886
+SFX Pq Y 893
 SFX Pq 0 ಂದ ೆ is:|ಎನ್ನು+v+rel.past
 SFX Pq 0 ಂದಂತೆ ೆ is:|ಎನ್ನು+v+sim
 SFX Pq 0 ಂದನು ೆ is:|ಎನ್ನು+v+past.3sm
 SFX Pq 0 ಂದರು ೆ is:|ಎನ್ನು+v+past.3p
 SFX Pq 0 ಂದರೂ ೆ is:|ಎನ್ನು+v+conc
 SFX Pq 0 ಂದರೆ ೆ is:|ಎನ್ನು+v+cond
+SFX Pq 0 ಂದರೇನು ೆ is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Pq 0 ಂದಳು ೆ is:|ಎನ್ನು+v+past.3sf
 SFX Pq 0 ಂದಾಗ ೆ is:|ಎನ್ನು+v+when
 SFX Pq 0 ಂದಿತು ೆ is:|ಎನ್ನು+v+past.3sn
@@ -13512,6 +13578,7 @@ SFX Pq 0 ದ್ದರು ಿ is:|ಇರು+v+past.3p
 SFX Pq 0 ದ್ದರೂ ಿ is:|ಇರು+v+conc
 SFX Pq 0 ದ್ದರೆ ಿ is:|ಇರು+v+cond
 SFX Pq 0 ದ್ದರೆಂದು ಿ is:|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Pq 0 ದ್ದರೇನು ಿ is:|ಇರು+v+cond|ಏನು+pron
 SFX Pq 0 ದ್ದಲ್ಲಿ ಿ is:|ಇರು+v+cond.loc
 SFX Pq 0 ದ್ದಳು ಿ is:|ಇರು+v+past.3sf
 SFX Pq 0 ದ್ದಳೆಂದು ಿ is:|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -13840,6 +13907,7 @@ SFX Pq ು ಾದರು ು is:|ಆಗು+v+past.3p
 SFX Pq ು ಾದರೂ ು is:|ಆಗು+v+conc
 SFX Pq ು ಾದರೆ ು is:|ಆಗು+v+cond
 SFX Pq ು ಾದರೆಂದು ು is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Pq ು ಾದರೇನು ು is:|ಆಗು+v+cond|ಏನು+pron
 SFX Pq ು ಾದಲ್ಲಿ ು is:|ಆಗು+v+cond.loc
 SFX Pq ು ಾದಳು ು is:|ಆಗು+v+past.3sf
 SFX Pq ು ಾದಳೆಂದು ು is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -13882,6 +13950,7 @@ SFX Pq ು ಿದ್ದರು ು is:|ಇರು+v+past.3p
 SFX Pq ು ಿದ್ದರೂ ು is:|ಇರು+v+conc
 SFX Pq ು ಿದ್ದರೆ ು is:|ಇರು+v+cond
 SFX Pq ು ಿದ್ದರೆಂದು ು is:|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Pq ು ಿದ್ದರೇನು ು is:|ಇರು+v+cond|ಏನು+pron
 SFX Pq ು ಿದ್ದಲ್ಲಿ ು is:|ಇರು+v+cond.loc
 SFX Pq ು ಿದ್ದಳು ು is:|ಇರು+v+past.3sf
 SFX Pq ು ಿದ್ದಳೆಂದು ು is:|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -13983,6 +14052,7 @@ SFX Pq ು ೆಂದನು ು is:|ಎನ್ನು+v+past.3sm
 SFX Pq ು ೆಂದರು ು is:|ಎನ್ನು+v+past.3p
 SFX Pq ು ೆಂದರೂ ು is:|ಎನ್ನು+v+conc
 SFX Pq ು ೆಂದರೆ ು is:|ಎನ್ನು+v+cond
+SFX Pq ು ೆಂದರೇನು ು is:|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Pq ು ೆಂದಳು ು is:|ಎನ್ನು+v+past.3sf
 SFX Pq ು ೆಂದಾಗ ು is:|ಎನ್ನು+v+when
 SFX Pq ು ೆಂದಿತು ು is:|ಎನ್ನು+v+past.3sn
@@ -14225,6 +14295,7 @@ SFX Pq ೆ ಾದರು ೆ is:|ಆಗು+v+past.3p
 SFX Pq ೆ ಾದರೂ ೆ is:|ಆಗು+v+conc
 SFX Pq ೆ ಾದರೆ ೆ is:|ಆಗು+v+cond
 SFX Pq ೆ ಾದರೆಂದು ೆ is:|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Pq ೆ ಾದರೇನು ೆ is:|ಆಗು+v+cond|ಏನು+pron
 SFX Pq ೆ ಾದಲ್ಲಿ ೆ is:|ಆಗು+v+cond.loc
 SFX Pq ೆ ಾದಳು ೆ is:|ಆಗು+v+past.3sf
 SFX Pq ೆ ಾದಳೆಂದು ೆ is:|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -14267,6 +14338,7 @@ SFX Pq ೆ ಿದ್ದರು ೆ is:|ಇರು+v+past.3p
 SFX Pq ೆ ಿದ್ದರೂ ೆ is:|ಇರು+v+conc
 SFX Pq ೆ ಿದ್ದರೆ ೆ is:|ಇರು+v+cond
 SFX Pq ೆ ಿದ್ದರೆಂದು ೆ is:|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Pq ೆ ಿದ್ದರೇನು ೆ is:|ಇರು+v+cond|ಏನು+pron
 SFX Pq ೆ ಿದ್ದಲ್ಲಿ ೆ is:|ಇರು+v+cond.loc
 SFX Pq ೆ ಿದ್ದಳು ೆ is:|ಇರು+v+past.3sf
 SFX Pq ೆ ಿದ್ದಳೆಂದು ೆ is:|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -14363,7 +14435,7 @@ SFX Pq ೆ ಿವೆಯೆಂದು ೆ is:|ಇರು+v+pres.3pn|ಎನ್ನು
 SFX Pq ೆ ಿವೆಯೇ ೆ is:|ಇರು+v+pres.3pn+emph
 
 # Verb
-SFX Vb Y 34047
+SFX Vb Y 34113
 SFX Vb 0 ತ್ತ ು is:+simul
 SFX Vb 0 ತ್ತದಂತೆ ು is:+npst.3sn+hearsay
 SFX Vb 0 ತ್ತದಲ್ಲದೆ ು is:+npst.3sn|ಅಲ್ಲ+v+neg.cp
@@ -15753,6 +15825,7 @@ SFX Vb 0 ದದ್ದಾದರು [ಿೆ] is:+vn.past|ಆಗು+v+past.3p
 SFX Vb 0 ದದ್ದಾದರೂ [ಿೆ] is:+vn.past|ಆಗು+v+conc
 SFX Vb 0 ದದ್ದಾದರೆ [ಿೆ] is:+vn.past|ಆಗು+v+cond
 SFX Vb 0 ದದ್ದಾದರೆಂದು [ಿೆ] is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದದ್ದಾದರೇನು [ಿೆ] is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ದದ್ದಾದಲ್ಲಿ [ಿೆ] is:+vn.past|ಆಗು+v+cond.loc
 SFX Vb 0 ದದ್ದಾದಳು [ಿೆ] is:+vn.past|ಆಗು+v+past.3sf
 SFX Vb 0 ದದ್ದಾದಳೆಂದು [ಿೆ] is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -15816,6 +15889,7 @@ SFX Vb 0 ದದ್ದೆಂದನು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past
 SFX Vb 0 ದದ್ದೆಂದರು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vb 0 ದದ್ದೆಂದರೂ [ಿೆ] is:+vn.past|ಎನ್ನು+v+conc
 SFX Vb 0 ದದ್ದೆಂದರೆ [ಿೆ] is:+vn.past|ಎನ್ನು+v+cond
+SFX Vb 0 ದದ್ದೆಂದರೇನು [ಿೆ] is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ದದ್ದೆಂದಳು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ದದ್ದೆಂದಾಗ [ಿೆ] is:+vn.past|ಎನ್ನು+v+when
 SFX Vb 0 ದದ್ದೆಂದಿತು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -16149,6 +16223,7 @@ SFX Vb 0 ದವನಾದರು [ಿೆ] is:+ag.past.3sm|ಆಗು+v+past.3p
 SFX Vb 0 ದವನಾದರೂ [ಿೆ] is:+ag.past.3sm|ಆಗು+v+conc
 SFX Vb 0 ದವನಾದರೆ [ಿೆ] is:+ag.past.3sm|ಆಗು+v+cond
 SFX Vb 0 ದವನಾದರೆಂದು [ಿೆ] is:+ag.past.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದವನಾದರೇನು [ಿೆ] is:+ag.past.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ದವನಾದಲ್ಲಿ [ಿೆ] is:+ag.past.3sm|ಆಗು+v+cond.loc
 SFX Vb 0 ದವನಾದಳು [ಿೆ] is:+ag.past.3sm|ಆಗು+v+past.3sf
 SFX Vb 0 ದವನಾದಳೆಂದು [ಿೆ] is:+ag.past.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -16226,6 +16301,7 @@ SFX Vb 0 ದವನೆಂದನು [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+pas
 SFX Vb 0 ದವನೆಂದರು [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+past.3p
 SFX Vb 0 ದವನೆಂದರೂ [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+conc
 SFX Vb 0 ದವನೆಂದರೆ [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+cond
+SFX Vb 0 ದವನೆಂದರೇನು [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ದವನೆಂದಳು [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ದವನೆಂದಾಗ [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+when
 SFX Vb 0 ದವನೆಂದಿತು [ಿೆ] is:+ag.past.3sm|ಎನ್ನು+v+past.3sn
@@ -16484,6 +16560,7 @@ SFX Vb 0 ದವರಾದರು [ಿೆ] is:+ag.past.3p|ಆಗು+v+past.3p
 SFX Vb 0 ದವರಾದರೂ [ಿೆ] is:+ag.past.3p|ಆಗು+v+conc
 SFX Vb 0 ದವರಾದರೆ [ಿೆ] is:+ag.past.3p|ಆಗು+v+cond
 SFX Vb 0 ದವರಾದರೆಂದು [ಿೆ] is:+ag.past.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದವರಾದರೇನು [ಿೆ] is:+ag.past.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ದವರಾದಲ್ಲಿ [ಿೆ] is:+ag.past.3p|ಆಗು+v+cond.loc
 SFX Vb 0 ದವರಾದಳು [ಿೆ] is:+ag.past.3p|ಆಗು+v+past.3sf
 SFX Vb 0 ದವರಾದಳೆಂದು [ಿೆ] is:+ag.past.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -16561,6 +16638,7 @@ SFX Vb 0 ದವರೆಂದನು [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+past
 SFX Vb 0 ದವರೆಂದರು [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+past.3p
 SFX Vb 0 ದವರೆಂದರೂ [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+conc
 SFX Vb 0 ದವರೆಂದರೆ [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+cond
+SFX Vb 0 ದವರೆಂದರೇನು [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ದವರೆಂದಳು [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ದವರೆಂದಾಗ [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+when
 SFX Vb 0 ದವರೆಂದಿತು [ಿೆ] is:+ag.past.3p|ಎನ್ನು+v+past.3sn
@@ -16821,6 +16899,7 @@ SFX Vb 0 ದವಳಾದರು [ಿೆ] is:+ag.past.3sf|ಆಗು+v+past.3p
 SFX Vb 0 ದವಳಾದರೂ [ಿೆ] is:+ag.past.3sf|ಆಗು+v+conc
 SFX Vb 0 ದವಳಾದರೆ [ಿೆ] is:+ag.past.3sf|ಆಗು+v+cond
 SFX Vb 0 ದವಳಾದರೆಂದು [ಿೆ] is:+ag.past.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದವಳಾದರೇನು [ಿೆ] is:+ag.past.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ದವಳಾದಲ್ಲಿ [ಿೆ] is:+ag.past.3sf|ಆಗು+v+cond.loc
 SFX Vb 0 ದವಳಾದಳು [ಿೆ] is:+ag.past.3sf|ಆಗು+v+past.3sf
 SFX Vb 0 ದವಳಾದಳೆಂದು [ಿೆ] is:+ag.past.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -16898,6 +16977,7 @@ SFX Vb 0 ದವಳೆಂದನು [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+pas
 SFX Vb 0 ದವಳೆಂದರು [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+past.3p
 SFX Vb 0 ದವಳೆಂದರೂ [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+conc
 SFX Vb 0 ದವಳೆಂದರೆ [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+cond
+SFX Vb 0 ದವಳೆಂದರೇನು [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ದವಳೆಂದಳು [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ದವಳೆಂದಾಗ [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+when
 SFX Vb 0 ದವಳೆಂದಿತು [ಿೆ] is:+ag.past.3sf|ಎನ್ನು+v+past.3sn
@@ -21053,6 +21133,7 @@ SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದರು [ಿೆ] is:+cp|ಕೊಡ
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದರೂ [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+conc
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದರೇನು [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond.loc
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದಳು [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf
 SFX Vb 0 ದುಕೊಡುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -21991,6 +22072,7 @@ SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದರು [ಿೆ] is:+cp|ಕ
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+conc
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದರೇನು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond.loc
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದಳು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf
 SFX Vb 0 ದುಕೊಳ್ಳುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -22618,6 +22700,7 @@ SFX Vb 0 ದುದಾದರು [ಿೆ] is:+vn.past|ಆಗು+v+past.3p
 SFX Vb 0 ದುದಾದರೂ [ಿೆ] is:+vn.past|ಆಗು+v+conc
 SFX Vb 0 ದುದಾದರೆ [ಿೆ] is:+vn.past|ಆಗು+v+cond
 SFX Vb 0 ದುದಾದರೆಂದು [ಿೆ] is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ದುದಾದರೇನು [ಿೆ] is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ದುದಾದಲ್ಲಿ [ಿೆ] is:+vn.past|ಆಗು+v+cond.loc
 SFX Vb 0 ದುದಾದಳು [ಿೆ] is:+vn.past|ಆಗು+v+past.3sf
 SFX Vb 0 ದುದಾದಳೆಂದು [ಿೆ] is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -22681,6 +22764,7 @@ SFX Vb 0 ದುದೆಂದನು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3s
 SFX Vb 0 ದುದೆಂದರು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vb 0 ದುದೆಂದರೂ [ಿೆ] is:+vn.past|ಎನ್ನು+v+conc
 SFX Vb 0 ದುದೆಂದರೆ [ಿೆ] is:+vn.past|ಎನ್ನು+v+cond
+SFX Vb 0 ದುದೆಂದರೇನು [ಿೆ] is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ದುದೆಂದಳು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ದುದೆಂದಾಗ [ಿೆ] is:+vn.past|ಎನ್ನು+v+when
 SFX Vb 0 ದುದೆಂದಿತು [ಿೆ] is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -23602,6 +23686,7 @@ SFX Vb 0 ಯದಿದ್ದರು [ಿೆ] is:+neg.cp|ಇರು+v+past.3p
 SFX Vb 0 ಯದಿದ್ದರೂ [ಿೆ] is:+neg.cp|ಇರು+v+conc
 SFX Vb 0 ಯದಿದ್ದರೆ [ಿೆ] is:+neg.cp|ಇರು+v+cond
 SFX Vb 0 ಯದಿದ್ದರೆಂದು [ಿೆ] is:+neg.cp|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯದಿದ್ದರೇನು [ಿೆ] is:+neg.cp|ಇರು+v+cond|ಏನು+pron
 SFX Vb 0 ಯದಿದ್ದಲ್ಲಿ [ಿೆ] is:+neg.cp|ಇರು+v+cond.loc
 SFX Vb 0 ಯದಿದ್ದಳು [ಿೆ] is:+neg.cp|ಇರು+v+past.3sf
 SFX Vb 0 ಯದಿದ್ದಳೆಂದು [ಿೆ] is:+neg.cp|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -23919,6 +24004,7 @@ SFX Vb 0 ಯಬಲ್ಲದಾದರು [ಿೆ] is:+abil|ಆಗು+v+past.3p
 SFX Vb 0 ಯಬಲ್ಲದಾದರೂ [ಿೆ] is:+abil|ಆಗು+v+conc
 SFX Vb 0 ಯಬಲ್ಲದಾದರೆ [ಿೆ] is:+abil|ಆಗು+v+cond
 SFX Vb 0 ಯಬಲ್ಲದಾದರೆಂದು [ಿೆ] is:+abil|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಬಲ್ಲದಾದರೇನು [ಿೆ] is:+abil|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಲ್ಲದಾದಲ್ಲಿ [ಿೆ] is:+abil|ಆಗು+v+cond.loc
 SFX Vb 0 ಯಬಲ್ಲದಾದಳು [ಿೆ] is:+abil|ಆಗು+v+past.3sf
 SFX Vb 0 ಯಬಲ್ಲದಾದಳೆಂದು [ಿೆ] is:+abil|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -23982,6 +24068,7 @@ SFX Vb 0 ಯಬಲ್ಲದೆಂದನು [ಿೆ] is:+abil|ಎನ್ನು+v+p
 SFX Vb 0 ಯಬಲ್ಲದೆಂದರು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯಬಲ್ಲದೆಂದರೂ [ಿೆ] is:+abil|ಎನ್ನು+v+conc
 SFX Vb 0 ಯಬಲ್ಲದೆಂದರೆ [ಿೆ] is:+abil|ಎನ್ನು+v+cond
+SFX Vb 0 ಯಬಲ್ಲದೆಂದರೇನು [ಿೆ] is:+abil|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಲ್ಲದೆಂದಳು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯಬಲ್ಲದೆಂದಾಗ [ಿೆ] is:+abil|ಎನ್ನು+v+when
 SFX Vb 0 ಯಬಲ್ಲದೆಂದಿತು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3sn
@@ -24241,6 +24328,7 @@ SFX Vb 0 ಯಬಹುದಾದರು [ಿೆ] is:+perm|ಆಗು+v+past.3p
 SFX Vb 0 ಯಬಹುದಾದರೂ [ಿೆ] is:+perm|ಆಗು+v+conc
 SFX Vb 0 ಯಬಹುದಾದರೆ [ಿೆ] is:+perm|ಆಗು+v+cond
 SFX Vb 0 ಯಬಹುದಾದರೆಂದು [ಿೆ] is:+perm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಬಹುದಾದರೇನು [ಿೆ] is:+perm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಹುದಾದಲ್ಲಿ [ಿೆ] is:+perm|ಆಗು+v+cond.loc
 SFX Vb 0 ಯಬಹುದಾದಳು [ಿೆ] is:+perm|ಆಗು+v+past.3sf
 SFX Vb 0 ಯಬಹುದಾದಳೆಂದು [ಿೆ] is:+perm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -24304,6 +24392,7 @@ SFX Vb 0 ಯಬಹುದೆಂದನು [ಿೆ] is:+perm|ಎನ್ನು+v+past
 SFX Vb 0 ಯಬಹುದೆಂದರು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯಬಹುದೆಂದರೂ [ಿೆ] is:+perm|ಎನ್ನು+v+conc
 SFX Vb 0 ಯಬಹುದೆಂದರೆ [ಿೆ] is:+perm|ಎನ್ನು+v+cond
+SFX Vb 0 ಯಬಹುದೆಂದರೇನು [ಿೆ] is:+perm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಹುದೆಂದಳು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯಬಹುದೆಂದಾಗ [ಿೆ] is:+perm|ಎನ್ನು+v+when
 SFX Vb 0 ಯಬಹುದೆಂದಿತು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3sn
@@ -24549,6 +24638,7 @@ SFX Vb 0 ಯಬಾರದಾದರು [ಿೆ] is:+proh|ಆಗು+v+past.3p
 SFX Vb 0 ಯಬಾರದಾದರೂ [ಿೆ] is:+proh|ಆಗು+v+conc
 SFX Vb 0 ಯಬಾರದಾದರೆ [ಿೆ] is:+proh|ಆಗು+v+cond
 SFX Vb 0 ಯಬಾರದಾದರೆಂದು [ಿೆ] is:+proh|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಬಾರದಾದರೇನು [ಿೆ] is:+proh|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಾರದಾದಲ್ಲಿ [ಿೆ] is:+proh|ಆಗು+v+cond.loc
 SFX Vb 0 ಯಬಾರದಾದಳು [ಿೆ] is:+proh|ಆಗು+v+past.3sf
 SFX Vb 0 ಯಬಾರದಾದಳೆಂದು [ಿೆ] is:+proh|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -24612,6 +24702,7 @@ SFX Vb 0 ಯಬಾರದೆಂದನು [ಿೆ] is:+proh|ಎನ್ನು+v+past
 SFX Vb 0 ಯಬಾರದೆಂದರು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯಬಾರದೆಂದರೂ [ಿೆ] is:+proh|ಎನ್ನು+v+conc
 SFX Vb 0 ಯಬಾರದೆಂದರೆ [ಿೆ] is:+proh|ಎನ್ನು+v+cond
+SFX Vb 0 ಯಬಾರದೆಂದರೇನು [ಿೆ] is:+proh|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬಾರದೆಂದಳು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯಬಾರದೆಂದಾಗ [ಿೆ] is:+proh|ಎನ್ನು+v+when
 SFX Vb 0 ಯಬಾರದೆಂದಿತು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3sn
@@ -24857,6 +24948,7 @@ SFX Vb 0 ಯಬೇಕಾದರು [ಿೆ] is:+deb|ಆಗು+v+past.3p
 SFX Vb 0 ಯಬೇಕಾದರೂ [ಿೆ] is:+deb|ಆಗು+v+conc
 SFX Vb 0 ಯಬೇಕಾದರೆ [ಿೆ] is:+deb|ಆಗು+v+cond
 SFX Vb 0 ಯಬೇಕಾದರೆಂದು [ಿೆ] is:+deb|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಬೇಕಾದರೇನು [ಿೆ] is:+deb|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬೇಕಾದಲ್ಲಿ [ಿೆ] is:+deb|ಆಗು+v+cond.loc
 SFX Vb 0 ಯಬೇಕಾದಳು [ಿೆ] is:+deb|ಆಗು+v+past.3sf
 SFX Vb 0 ಯಬೇಕಾದಳೆಂದು [ಿೆ] is:+deb|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -24920,6 +25012,7 @@ SFX Vb 0 ಯಬೇಕೆಂದನು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sm
 SFX Vb 0 ಯಬೇಕೆಂದರು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯಬೇಕೆಂದರೂ [ಿೆ] is:+deb|ಎನ್ನು+v+conc
 SFX Vb 0 ಯಬೇಕೆಂದರೆ [ಿೆ] is:+deb|ಎನ್ನು+v+cond
+SFX Vb 0 ಯಬೇಕೆಂದರೇನು [ಿೆ] is:+deb|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಬೇಕೆಂದಳು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯಬೇಕೆಂದಾಗ [ಿೆ] is:+deb|ಎನ್ನು+v+when
 SFX Vb 0 ಯಬೇಕೆಂದಿತು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sn
@@ -26426,6 +26519,7 @@ SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದರು [ಿೆ] is:+pass|ಆಗು+
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದರೂ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+conc
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದರೆ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದರೇನು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond.loc
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದಳು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf
 SFX Vb 0 ಯಲಾಗುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -29238,6 +29332,7 @@ SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದರು [ಿೆ] is:+pass|ಪಡ�
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೂ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+conc
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೆ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೇನು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond.loc
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದಳು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf
 SFX Vb 0 ಯಲ್ಪಡುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -31004,6 +31099,7 @@ SFX Vb 0 ಯುವವನಾದರು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3p
 SFX Vb 0 ಯುವವನಾದರೂ [ಿೆ] is:+ag.3sm|ಆಗು+v+conc
 SFX Vb 0 ಯುವವನಾದರೆ [ಿೆ] is:+ag.3sm|ಆಗು+v+cond
 SFX Vb 0 ಯುವವನಾದರೆಂದು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುವವನಾದರೇನು [ಿೆ] is:+ag.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವನಾದಲ್ಲಿ [ಿೆ] is:+ag.3sm|ಆಗು+v+cond.loc
 SFX Vb 0 ಯುವವನಾದಳು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3sf
 SFX Vb 0 ಯುವವನಾದಳೆಂದು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -31081,6 +31177,7 @@ SFX Vb 0 ಯುವವನೆಂದನು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+pa
 SFX Vb 0 ಯುವವನೆಂದರು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯುವವನೆಂದರೂ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+conc
 SFX Vb 0 ಯುವವನೆಂದರೆ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+cond
+SFX Vb 0 ಯುವವನೆಂದರೇನು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವನೆಂದಳು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯುವವನೆಂದಾಗ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+when
 SFX Vb 0 ಯುವವನೆಂದಿತು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3sn
@@ -31339,6 +31436,7 @@ SFX Vb 0 ಯುವವರಾದರು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3p
 SFX Vb 0 ಯುವವರಾದರೂ [ಿೆ] is:+ag.3p|ಆಗು+v+conc
 SFX Vb 0 ಯುವವರಾದರೆ [ಿೆ] is:+ag.3p|ಆಗು+v+cond
 SFX Vb 0 ಯುವವರಾದರೆಂದು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುವವರಾದರೇನು [ಿೆ] is:+ag.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವರಾದಲ್ಲಿ [ಿೆ] is:+ag.3p|ಆಗು+v+cond.loc
 SFX Vb 0 ಯುವವರಾದಳು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3sf
 SFX Vb 0 ಯುವವರಾದಳೆಂದು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -31416,6 +31514,7 @@ SFX Vb 0 ಯುವವರೆಂದನು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+pas
 SFX Vb 0 ಯುವವರೆಂದರು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯುವವರೆಂದರೂ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+conc
 SFX Vb 0 ಯುವವರೆಂದರೆ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+cond
+SFX Vb 0 ಯುವವರೆಂದರೇನು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವರೆಂದಳು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯುವವರೆಂದಾಗ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+when
 SFX Vb 0 ಯುವವರೆಂದಿತು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3sn
@@ -31675,6 +31774,7 @@ SFX Vb 0 ಯುವವಳಾದರು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3p
 SFX Vb 0 ಯುವವಳಾದರೂ [ಿೆ] is:+ag.3sf|ಆಗು+v+conc
 SFX Vb 0 ಯುವವಳಾದರೆ [ಿೆ] is:+ag.3sf|ಆಗು+v+cond
 SFX Vb 0 ಯುವವಳಾದರೆಂದು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುವವಳಾದರೇನು [ಿೆ] is:+ag.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವಳಾದಲ್ಲಿ [ಿೆ] is:+ag.3sf|ಆಗು+v+cond.loc
 SFX Vb 0 ಯುವವಳಾದಳು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3sf
 SFX Vb 0 ಯುವವಳಾದಳೆಂದು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -31752,6 +31852,7 @@ SFX Vb 0 ಯುವವಳೆಂದನು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+pa
 SFX Vb 0 ಯುವವಳೆಂದರು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯುವವಳೆಂದರೂ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+conc
 SFX Vb 0 ಯುವವಳೆಂದರೆ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+cond
+SFX Vb 0 ಯುವವಳೆಂದರೇನು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವವಳೆಂದಳು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯುವವಳೆಂದಾಗ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+when
 SFX Vb 0 ಯುವವಳೆಂದಿತು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3sn
@@ -32023,6 +32124,7 @@ SFX Vb 0 ಯುವಿಕೆಯಾದರು [ಿೆ] is:+vn.act|ಆಗು+v+past.
 SFX Vb 0 ಯುವಿಕೆಯಾದರೂ [ಿೆ] is:+vn.act|ಆಗು+v+conc
 SFX Vb 0 ಯುವಿಕೆಯಾದರೆ [ಿೆ] is:+vn.act|ಆಗು+v+cond
 SFX Vb 0 ಯುವಿಕೆಯಾದರೆಂದು [ಿೆ] is:+vn.act|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುವಿಕೆಯಾದರೇನು [ಿೆ] is:+vn.act|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವಿಕೆಯಾದಲ್ಲಿ [ಿೆ] is:+vn.act|ಆಗು+v+cond.loc
 SFX Vb 0 ಯುವಿಕೆಯಾದಳು [ಿೆ] is:+vn.act|ಆಗು+v+past.3sf
 SFX Vb 0 ಯುವಿಕೆಯಾದಳೆಂದು [ಿೆ] is:+vn.act|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -32091,6 +32193,7 @@ SFX Vb 0 ಯುವಿಕೆಯೆಂದನು [ಿೆ] is:+vn.act|ಎನ್ನ�
 SFX Vb 0 ಯುವಿಕೆಯೆಂದರು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯುವಿಕೆಯೆಂದರೂ [ಿೆ] is:+vn.act|ಎನ್ನು+v+conc
 SFX Vb 0 ಯುವಿಕೆಯೆಂದರೆ [ಿೆ] is:+vn.act|ಎನ್ನು+v+cond
+SFX Vb 0 ಯುವಿಕೆಯೆಂದರೇನು [ಿೆ] is:+vn.act|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವಿಕೆಯೆಂದಳು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯುವಿಕೆಯೆಂದಾಗ [ಿೆ] is:+vn.act|ಎನ್ನು+v+when
 SFX Vb 0 ಯುವಿಕೆಯೆಂದಿತು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3sn
@@ -32368,6 +32471,7 @@ SFX Vb 0 ಯುವುದಾದರು [ಿೆ] is:+vn|ಆಗು+v+past.3p
 SFX Vb 0 ಯುವುದಾದರೂ [ಿೆ] is:+vn|ಆಗು+v+conc
 SFX Vb 0 ಯುವುದಾದರೆ [ಿೆ] is:+vn|ಆಗು+v+cond
 SFX Vb 0 ಯುವುದಾದರೆಂದು [ಿೆ] is:+vn|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುವುದಾದರೇನು [ಿೆ] is:+vn|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವುದಾದಲ್ಲಿ [ಿೆ] is:+vn|ಆಗು+v+cond.loc
 SFX Vb 0 ಯುವುದಾದಳು [ಿೆ] is:+vn|ಆಗು+v+past.3sf
 SFX Vb 0 ಯುವುದಾದಳೆಂದು [ಿೆ] is:+vn|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -32442,6 +32546,7 @@ SFX Vb 0 ಯುವುದೆಂದನು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3
 SFX Vb 0 ಯುವುದೆಂದರು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3p
 SFX Vb 0 ಯುವುದೆಂದರೂ [ಿೆ] is:+vn|ಎನ್ನು+v+conc
 SFX Vb 0 ಯುವುದೆಂದರೆ [ಿೆ] is:+vn|ಎನ್ನು+v+cond
+SFX Vb 0 ಯುವುದೆಂದರೇನು [ಿೆ] is:+vn|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ಯುವುದೆಂದಳು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ಯುವುದೆಂದಾಗ [ಿೆ] is:+vn|ಎನ್ನು+v+when
 SFX Vb 0 ಯುವುದೆಂದಿತು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3sn
@@ -32761,6 +32866,7 @@ SFX Vb 0 ವವನಾದರು ು is:+ag.3sm|ಆಗು+v+past.3p
 SFX Vb 0 ವವನಾದರೂ ು is:+ag.3sm|ಆಗು+v+conc
 SFX Vb 0 ವವನಾದರೆ ು is:+ag.3sm|ಆಗು+v+cond
 SFX Vb 0 ವವನಾದರೆಂದು ು is:+ag.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ವವನಾದರೇನು ು is:+ag.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ವವನಾದಲ್ಲಿ ು is:+ag.3sm|ಆಗು+v+cond.loc
 SFX Vb 0 ವವನಾದಳು ು is:+ag.3sm|ಆಗು+v+past.3sf
 SFX Vb 0 ವವನಾದಳೆಂದು ು is:+ag.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -32838,6 +32944,7 @@ SFX Vb 0 ವವನೆಂದನು ು is:+ag.3sm|ಎನ್ನು+v+past.3sm
 SFX Vb 0 ವವನೆಂದರು ು is:+ag.3sm|ಎನ್ನು+v+past.3p
 SFX Vb 0 ವವನೆಂದರೂ ು is:+ag.3sm|ಎನ್ನು+v+conc
 SFX Vb 0 ವವನೆಂದರೆ ು is:+ag.3sm|ಎನ್ನು+v+cond
+SFX Vb 0 ವವನೆಂದರೇನು ು is:+ag.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ವವನೆಂದಳು ು is:+ag.3sm|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ವವನೆಂದಾಗ ು is:+ag.3sm|ಎನ್ನು+v+when
 SFX Vb 0 ವವನೆಂದಿತು ು is:+ag.3sm|ಎನ್ನು+v+past.3sn
@@ -33096,6 +33203,7 @@ SFX Vb 0 ವವರಾದರು ು is:+ag.3p|ಆಗು+v+past.3p
 SFX Vb 0 ವವರಾದರೂ ು is:+ag.3p|ಆಗು+v+conc
 SFX Vb 0 ವವರಾದರೆ ು is:+ag.3p|ಆಗು+v+cond
 SFX Vb 0 ವವರಾದರೆಂದು ು is:+ag.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ವವರಾದರೇನು ು is:+ag.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ವವರಾದಲ್ಲಿ ು is:+ag.3p|ಆಗು+v+cond.loc
 SFX Vb 0 ವವರಾದಳು ು is:+ag.3p|ಆಗು+v+past.3sf
 SFX Vb 0 ವವರಾದಳೆಂದು ು is:+ag.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -33173,6 +33281,7 @@ SFX Vb 0 ವವರೆಂದನು ು is:+ag.3p|ಎನ್ನು+v+past.3sm
 SFX Vb 0 ವವರೆಂದರು ು is:+ag.3p|ಎನ್ನು+v+past.3p
 SFX Vb 0 ವವರೆಂದರೂ ು is:+ag.3p|ಎನ್ನು+v+conc
 SFX Vb 0 ವವರೆಂದರೆ ು is:+ag.3p|ಎನ್ನು+v+cond
+SFX Vb 0 ವವರೆಂದರೇನು ು is:+ag.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ವವರೆಂದಳು ು is:+ag.3p|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ವವರೆಂದಾಗ ು is:+ag.3p|ಎನ್ನು+v+when
 SFX Vb 0 ವವರೆಂದಿತು ು is:+ag.3p|ಎನ್ನು+v+past.3sn
@@ -33432,6 +33541,7 @@ SFX Vb 0 ವವಳಾದರು ು is:+ag.3sf|ಆಗು+v+past.3p
 SFX Vb 0 ವವಳಾದರೂ ು is:+ag.3sf|ಆಗು+v+conc
 SFX Vb 0 ವವಳಾದರೆ ು is:+ag.3sf|ಆಗು+v+cond
 SFX Vb 0 ವವಳಾದರೆಂದು ು is:+ag.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ವವಳಾದರೇನು ು is:+ag.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ವವಳಾದಲ್ಲಿ ು is:+ag.3sf|ಆಗು+v+cond.loc
 SFX Vb 0 ವವಳಾದಳು ು is:+ag.3sf|ಆಗು+v+past.3sf
 SFX Vb 0 ವವಳಾದಳೆಂದು ು is:+ag.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -33509,6 +33619,7 @@ SFX Vb 0 ವವಳೆಂದನು ು is:+ag.3sf|ಎನ್ನು+v+past.3sm
 SFX Vb 0 ವವಳೆಂದರು ು is:+ag.3sf|ಎನ್ನು+v+past.3p
 SFX Vb 0 ವವಳೆಂದರೂ ು is:+ag.3sf|ಎನ್ನು+v+conc
 SFX Vb 0 ವವಳೆಂದರೆ ು is:+ag.3sf|ಎನ್ನು+v+cond
+SFX Vb 0 ವವಳೆಂದರೇನು ು is:+ag.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ವವಳೆಂದಳು ು is:+ag.3sf|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ವವಳೆಂದಾಗ ು is:+ag.3sf|ಎನ್ನು+v+when
 SFX Vb 0 ವವಳೆಂದಿತು ು is:+ag.3sf|ಎನ್ನು+v+past.3sn
@@ -33780,6 +33891,7 @@ SFX Vb 0 ವಿಕೆಯಾದರು ು is:+vn.act|ಆಗು+v+past.3p
 SFX Vb 0 ವಿಕೆಯಾದರೂ ು is:+vn.act|ಆಗು+v+conc
 SFX Vb 0 ವಿಕೆಯಾದರೆ ು is:+vn.act|ಆಗು+v+cond
 SFX Vb 0 ವಿಕೆಯಾದರೆಂದು ು is:+vn.act|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ವಿಕೆಯಾದರೇನು ು is:+vn.act|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ವಿಕೆಯಾದಲ್ಲಿ ು is:+vn.act|ಆಗು+v+cond.loc
 SFX Vb 0 ವಿಕೆಯಾದಳು ು is:+vn.act|ಆಗು+v+past.3sf
 SFX Vb 0 ವಿಕೆಯಾದಳೆಂದು ು is:+vn.act|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -33848,6 +33960,7 @@ SFX Vb 0 ವಿಕೆಯೆಂದನು ು is:+vn.act|ಎನ್ನು+v+past.3s
 SFX Vb 0 ವಿಕೆಯೆಂದರು ು is:+vn.act|ಎನ್ನು+v+past.3p
 SFX Vb 0 ವಿಕೆಯೆಂದರೂ ು is:+vn.act|ಎನ್ನು+v+conc
 SFX Vb 0 ವಿಕೆಯೆಂದರೆ ು is:+vn.act|ಎನ್ನು+v+cond
+SFX Vb 0 ವಿಕೆಯೆಂದರೇನು ು is:+vn.act|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ವಿಕೆಯೆಂದಳು ು is:+vn.act|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ವಿಕೆಯೆಂದಾಗ ು is:+vn.act|ಎನ್ನು+v+when
 SFX Vb 0 ವಿಕೆಯೆಂದಿತು ು is:+vn.act|ಎನ್ನು+v+past.3sn
@@ -34125,6 +34238,7 @@ SFX Vb 0 ವುದಾದರು ು is:+vn|ಆಗು+v+past.3p
 SFX Vb 0 ವುದಾದರೂ ು is:+vn|ಆಗು+v+conc
 SFX Vb 0 ವುದಾದರೆ ು is:+vn|ಆಗು+v+cond
 SFX Vb 0 ವುದಾದರೆಂದು ು is:+vn|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb 0 ವುದಾದರೇನು ು is:+vn|ಆಗು+v+cond|ಏನು+pron
 SFX Vb 0 ವುದಾದಲ್ಲಿ ು is:+vn|ಆಗು+v+cond.loc
 SFX Vb 0 ವುದಾದಳು ು is:+vn|ಆಗು+v+past.3sf
 SFX Vb 0 ವುದಾದಳೆಂದು ು is:+vn|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -34199,6 +34313,7 @@ SFX Vb 0 ವುದೆಂದನು ು is:+vn|ಎನ್ನು+v+past.3sm
 SFX Vb 0 ವುದೆಂದರು ು is:+vn|ಎನ್ನು+v+past.3p
 SFX Vb 0 ವುದೆಂದರೂ ು is:+vn|ಎನ್ನು+v+conc
 SFX Vb 0 ವುದೆಂದರೆ ು is:+vn|ಎನ್ನು+v+cond
+SFX Vb 0 ವುದೆಂದರೇನು ು is:+vn|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb 0 ವುದೆಂದಳು ು is:+vn|ಎನ್ನು+v+past.3sf
 SFX Vb 0 ವುದೆಂದಾಗ ು is:+vn|ಎನ್ನು+v+when
 SFX Vb 0 ವುದೆಂದಿತು ು is:+vn|ಎನ್ನು+v+past.3sn
@@ -34296,6 +34411,7 @@ SFX Vb ು ದಿದ್ದರು ು is:+neg.cp|ಇರು+v+past.3p
 SFX Vb ು ದಿದ್ದರೂ ು is:+neg.cp|ಇರು+v+conc
 SFX Vb ು ದಿದ್ದರೆ ು is:+neg.cp|ಇರು+v+cond
 SFX Vb ು ದಿದ್ದರೆಂದು ು is:+neg.cp|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ದಿದ್ದರೇನು ು is:+neg.cp|ಇರು+v+cond|ಏನು+pron
 SFX Vb ು ದಿದ್ದಲ್ಲಿ ು is:+neg.cp|ಇರು+v+cond.loc
 SFX Vb ು ದಿದ್ದಳು ು is:+neg.cp|ಇರು+v+past.3sf
 SFX Vb ು ದಿದ್ದಳೆಂದು ು is:+neg.cp|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -34613,6 +34729,7 @@ SFX Vb ು ಬಲ್ಲದಾದರು ು is:+abil|ಆಗು+v+past.3p
 SFX Vb ು ಬಲ್ಲದಾದರೂ ು is:+abil|ಆಗು+v+conc
 SFX Vb ು ಬಲ್ಲದಾದರೆ ು is:+abil|ಆಗು+v+cond
 SFX Vb ು ಬಲ್ಲದಾದರೆಂದು ು is:+abil|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಬಲ್ಲದಾದರೇನು ು is:+abil|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಬಲ್ಲದಾದಲ್ಲಿ ು is:+abil|ಆಗು+v+cond.loc
 SFX Vb ು ಬಲ್ಲದಾದಳು ು is:+abil|ಆಗು+v+past.3sf
 SFX Vb ು ಬಲ್ಲದಾದಳೆಂದು ು is:+abil|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -34676,6 +34793,7 @@ SFX Vb ು ಬಲ್ಲದೆಂದನು ು is:+abil|ಎನ್ನು+v+past.3s
 SFX Vb ು ಬಲ್ಲದೆಂದರು ು is:+abil|ಎನ್ನು+v+past.3p
 SFX Vb ು ಬಲ್ಲದೆಂದರೂ ು is:+abil|ಎನ್ನು+v+conc
 SFX Vb ು ಬಲ್ಲದೆಂದರೆ ು is:+abil|ಎನ್ನು+v+cond
+SFX Vb ು ಬಲ್ಲದೆಂದರೇನು ು is:+abil|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಬಲ್ಲದೆಂದಳು ು is:+abil|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಬಲ್ಲದೆಂದಾಗ ು is:+abil|ಎನ್ನು+v+when
 SFX Vb ು ಬಲ್ಲದೆಂದಿತು ು is:+abil|ಎನ್ನು+v+past.3sn
@@ -34935,6 +35053,7 @@ SFX Vb ು ಬಹುದಾದರು ು is:+perm|ಆಗು+v+past.3p
 SFX Vb ು ಬಹುದಾದರೂ ು is:+perm|ಆಗು+v+conc
 SFX Vb ು ಬಹುದಾದರೆ ು is:+perm|ಆಗು+v+cond
 SFX Vb ು ಬಹುದಾದರೆಂದು ು is:+perm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಬಹುದಾದರೇನು ು is:+perm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಬಹುದಾದಲ್ಲಿ ು is:+perm|ಆಗು+v+cond.loc
 SFX Vb ು ಬಹುದಾದಳು ು is:+perm|ಆಗು+v+past.3sf
 SFX Vb ು ಬಹುದಾದಳೆಂದು ು is:+perm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -34998,6 +35117,7 @@ SFX Vb ು ಬಹುದೆಂದನು ು is:+perm|ಎನ್ನು+v+past.3sm
 SFX Vb ು ಬಹುದೆಂದರು ು is:+perm|ಎನ್ನು+v+past.3p
 SFX Vb ು ಬಹುದೆಂದರೂ ು is:+perm|ಎನ್ನು+v+conc
 SFX Vb ು ಬಹುದೆಂದರೆ ು is:+perm|ಎನ್ನು+v+cond
+SFX Vb ು ಬಹುದೆಂದರೇನು ು is:+perm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಬಹುದೆಂದಳು ು is:+perm|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಬಹುದೆಂದಾಗ ು is:+perm|ಎನ್ನು+v+when
 SFX Vb ು ಬಹುದೆಂದಿತು ು is:+perm|ಎನ್ನು+v+past.3sn
@@ -35243,6 +35363,7 @@ SFX Vb ು ಬಾರದಾದರು ು is:+proh|ಆಗು+v+past.3p
 SFX Vb ು ಬಾರದಾದರೂ ು is:+proh|ಆಗು+v+conc
 SFX Vb ು ಬಾರದಾದರೆ ು is:+proh|ಆಗು+v+cond
 SFX Vb ು ಬಾರದಾದರೆಂದು ು is:+proh|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಬಾರದಾದರೇನು ು is:+proh|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಬಾರದಾದಲ್ಲಿ ು is:+proh|ಆಗು+v+cond.loc
 SFX Vb ು ಬಾರದಾದಳು ು is:+proh|ಆಗು+v+past.3sf
 SFX Vb ು ಬಾರದಾದಳೆಂದು ು is:+proh|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -35306,6 +35427,7 @@ SFX Vb ು ಬಾರದೆಂದನು ು is:+proh|ಎನ್ನು+v+past.3sm
 SFX Vb ು ಬಾರದೆಂದರು ು is:+proh|ಎನ್ನು+v+past.3p
 SFX Vb ು ಬಾರದೆಂದರೂ ು is:+proh|ಎನ್ನು+v+conc
 SFX Vb ು ಬಾರದೆಂದರೆ ು is:+proh|ಎನ್ನು+v+cond
+SFX Vb ು ಬಾರದೆಂದರೇನು ು is:+proh|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಬಾರದೆಂದಳು ು is:+proh|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಬಾರದೆಂದಾಗ ು is:+proh|ಎನ್ನು+v+when
 SFX Vb ು ಬಾರದೆಂದಿತು ು is:+proh|ಎನ್ನು+v+past.3sn
@@ -35551,6 +35673,7 @@ SFX Vb ು ಬೇಕಾದರು ು is:+deb|ಆಗು+v+past.3p
 SFX Vb ು ಬೇಕಾದರೂ ು is:+deb|ಆಗು+v+conc
 SFX Vb ು ಬೇಕಾದರೆ ು is:+deb|ಆಗು+v+cond
 SFX Vb ು ಬೇಕಾದರೆಂದು ು is:+deb|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಬೇಕಾದರೇನು ು is:+deb|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಬೇಕಾದಲ್ಲಿ ು is:+deb|ಆಗು+v+cond.loc
 SFX Vb ು ಬೇಕಾದಳು ು is:+deb|ಆಗು+v+past.3sf
 SFX Vb ು ಬೇಕಾದಳೆಂದು ು is:+deb|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -35614,6 +35737,7 @@ SFX Vb ು ಬೇಕೆಂದನು ು is:+deb|ಎನ್ನು+v+past.3sm
 SFX Vb ು ಬೇಕೆಂದರು ು is:+deb|ಎನ್ನು+v+past.3p
 SFX Vb ು ಬೇಕೆಂದರೂ ು is:+deb|ಎನ್ನು+v+conc
 SFX Vb ು ಬೇಕೆಂದರೆ ು is:+deb|ಎನ್ನು+v+cond
+SFX Vb ು ಬೇಕೆಂದರೇನು ು is:+deb|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಬೇಕೆಂದಳು ು is:+deb|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಬೇಕೆಂದಾಗ ು is:+deb|ಎನ್ನು+v+when
 SFX Vb ು ಬೇಕೆಂದಿತು ು is:+deb|ಎನ್ನು+v+past.3sn
@@ -37120,6 +37244,7 @@ SFX Vb ು ಲಾಗುತ್ತಿದ್ದರು ು is:+pass|ಆಗು+v+simu
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದರೂ ು is:+pass|ಆಗು+v+simul|ಇರು+v+conc
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದರೆ ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದರೆಂದು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಲಾಗುತ್ತಿದ್ದರೇನು ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದಲ್ಲಿ ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond.loc
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದಳು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf
 SFX Vb ು ಲಾಗುತ್ತಿದ್ದಳೆಂದು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -39932,6 +40057,7 @@ SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದರು ು is:+pass|ಪಡು+v+s
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದರೂ ು is:+pass|ಪಡು+v+simul|ಇರು+v+conc
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದರೆ ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದರೆಂದು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದರೇನು ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದಲ್ಲಿ ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond.loc
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದಳು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf
 SFX Vb ು ಲ್ಪಡುತ್ತಿದ್ದಳೆಂದು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -43475,6 +43601,7 @@ SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದರು ು is:+cp|ಕೊಡು+v+
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದರೂ ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+conc
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದರೆ ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದರೆಂದು ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದರೇನು ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದಲ್ಲಿ ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond.loc
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದಳು ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf
 SFX Vb ು ಿಕೊಡುತ್ತಿದ್ದಳೆಂದು ು is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -44413,6 +44540,7 @@ SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದರು ು is:+cp|ಕೊಳ
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದರೂ ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+conc
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದರೆ ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದರೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದರೇನು ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದಲ್ಲಿ ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond.loc
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದಳು ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf
 SFX Vb ು ಿಕೊಳ್ಳುತ್ತಿದ್ದಳೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -45129,6 +45257,7 @@ SFX Vb ು ಿದದ್ದಾದರು ು is:+vn.past|ಆಗು+v+past.3p
 SFX Vb ು ಿದದ್ದಾದರೂ ು is:+vn.past|ಆಗು+v+conc
 SFX Vb ು ಿದದ್ದಾದರೆ ು is:+vn.past|ಆಗು+v+cond
 SFX Vb ು ಿದದ್ದಾದರೆಂದು ು is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿದದ್ದಾದರೇನು ು is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಿದದ್ದಾದಲ್ಲಿ ು is:+vn.past|ಆಗು+v+cond.loc
 SFX Vb ು ಿದದ್ದಾದಳು ು is:+vn.past|ಆಗು+v+past.3sf
 SFX Vb ು ಿದದ್ದಾದಳೆಂದು ು is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -45192,6 +45321,7 @@ SFX Vb ು ಿದದ್ದೆಂದನು ು is:+vn.past|ಎನ್ನು+v+past
 SFX Vb ು ಿದದ್ದೆಂದರು ು is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vb ು ಿದದ್ದೆಂದರೂ ು is:+vn.past|ಎನ್ನು+v+conc
 SFX Vb ು ಿದದ್ದೆಂದರೆ ು is:+vn.past|ಎನ್ನು+v+cond
+SFX Vb ು ಿದದ್ದೆಂದರೇನು ು is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಿದದ್ದೆಂದಳು ು is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಿದದ್ದೆಂದಾಗ ು is:+vn.past|ಎನ್ನು+v+when
 SFX Vb ು ಿದದ್ದೆಂದಿತು ು is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -45525,6 +45655,7 @@ SFX Vb ು ಿದವನಾದರು ು is:+ag.past.3sm|ಆಗು+v+past.3p
 SFX Vb ು ಿದವನಾದರೂ ು is:+ag.past.3sm|ಆಗು+v+conc
 SFX Vb ು ಿದವನಾದರೆ ು is:+ag.past.3sm|ಆಗು+v+cond
 SFX Vb ು ಿದವನಾದರೆಂದು ು is:+ag.past.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿದವನಾದರೇನು ು is:+ag.past.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವನಾದಲ್ಲಿ ು is:+ag.past.3sm|ಆಗು+v+cond.loc
 SFX Vb ು ಿದವನಾದಳು ು is:+ag.past.3sm|ಆಗು+v+past.3sf
 SFX Vb ು ಿದವನಾದಳೆಂದು ು is:+ag.past.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -45602,6 +45733,7 @@ SFX Vb ು ಿದವನೆಂದನು ು is:+ag.past.3sm|ಎನ್ನು+v+pas
 SFX Vb ು ಿದವನೆಂದರು ು is:+ag.past.3sm|ಎನ್ನು+v+past.3p
 SFX Vb ು ಿದವನೆಂದರೂ ು is:+ag.past.3sm|ಎನ್ನು+v+conc
 SFX Vb ು ಿದವನೆಂದರೆ ು is:+ag.past.3sm|ಎನ್ನು+v+cond
+SFX Vb ು ಿದವನೆಂದರೇನು ು is:+ag.past.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವನೆಂದಳು ು is:+ag.past.3sm|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಿದವನೆಂದಾಗ ು is:+ag.past.3sm|ಎನ್ನು+v+when
 SFX Vb ು ಿದವನೆಂದಿತು ು is:+ag.past.3sm|ಎನ್ನು+v+past.3sn
@@ -45860,6 +45992,7 @@ SFX Vb ು ಿದವರಾದರು ು is:+ag.past.3p|ಆಗು+v+past.3p
 SFX Vb ು ಿದವರಾದರೂ ು is:+ag.past.3p|ಆಗು+v+conc
 SFX Vb ು ಿದವರಾದರೆ ು is:+ag.past.3p|ಆಗು+v+cond
 SFX Vb ು ಿದವರಾದರೆಂದು ು is:+ag.past.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿದವರಾದರೇನು ು is:+ag.past.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವರಾದಲ್ಲಿ ು is:+ag.past.3p|ಆಗು+v+cond.loc
 SFX Vb ು ಿದವರಾದಳು ು is:+ag.past.3p|ಆಗು+v+past.3sf
 SFX Vb ು ಿದವರಾದಳೆಂದು ು is:+ag.past.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -45937,6 +46070,7 @@ SFX Vb ು ಿದವರೆಂದನು ು is:+ag.past.3p|ಎನ್ನು+v+past
 SFX Vb ು ಿದವರೆಂದರು ು is:+ag.past.3p|ಎನ್ನು+v+past.3p
 SFX Vb ು ಿದವರೆಂದರೂ ು is:+ag.past.3p|ಎನ್ನು+v+conc
 SFX Vb ು ಿದವರೆಂದರೆ ು is:+ag.past.3p|ಎನ್ನು+v+cond
+SFX Vb ು ಿದವರೆಂದರೇನು ು is:+ag.past.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವರೆಂದಳು ು is:+ag.past.3p|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಿದವರೆಂದಾಗ ು is:+ag.past.3p|ಎನ್ನು+v+when
 SFX Vb ು ಿದವರೆಂದಿತು ು is:+ag.past.3p|ಎನ್ನು+v+past.3sn
@@ -46197,6 +46331,7 @@ SFX Vb ು ಿದವಳಾದರು ು is:+ag.past.3sf|ಆಗು+v+past.3p
 SFX Vb ು ಿದವಳಾದರೂ ು is:+ag.past.3sf|ಆಗು+v+conc
 SFX Vb ು ಿದವಳಾದರೆ ು is:+ag.past.3sf|ಆಗು+v+cond
 SFX Vb ು ಿದವಳಾದರೆಂದು ು is:+ag.past.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿದವಳಾದರೇನು ು is:+ag.past.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವಳಾದಲ್ಲಿ ು is:+ag.past.3sf|ಆಗು+v+cond.loc
 SFX Vb ು ಿದವಳಾದಳು ು is:+ag.past.3sf|ಆಗು+v+past.3sf
 SFX Vb ು ಿದವಳಾದಳೆಂದು ು is:+ag.past.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -46274,6 +46409,7 @@ SFX Vb ು ಿದವಳೆಂದನು ು is:+ag.past.3sf|ಎನ್ನು+v+pas
 SFX Vb ು ಿದವಳೆಂದರು ು is:+ag.past.3sf|ಎನ್ನು+v+past.3p
 SFX Vb ು ಿದವಳೆಂದರೂ ು is:+ag.past.3sf|ಎನ್ನು+v+conc
 SFX Vb ು ಿದವಳೆಂದರೆ ು is:+ag.past.3sf|ಎನ್ನು+v+cond
+SFX Vb ು ಿದವಳೆಂದರೇನು ು is:+ag.past.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಿದವಳೆಂದಳು ು is:+ag.past.3sf|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಿದವಳೆಂದಾಗ ು is:+ag.past.3sf|ಎನ್ನು+v+when
 SFX Vb ು ಿದವಳೆಂದಿತು ು is:+ag.past.3sf|ಎನ್ನು+v+past.3sn
@@ -46574,6 +46710,7 @@ SFX Vb ು ಿದುದಾದರು ು is:+vn.past|ಆಗು+v+past.3p
 SFX Vb ು ಿದುದಾದರೂ ು is:+vn.past|ಆಗು+v+conc
 SFX Vb ು ಿದುದಾದರೆ ು is:+vn.past|ಆಗು+v+cond
 SFX Vb ು ಿದುದಾದರೆಂದು ು is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vb ು ಿದುದಾದರೇನು ು is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vb ು ಿದುದಾದಲ್ಲಿ ು is:+vn.past|ಆಗು+v+cond.loc
 SFX Vb ು ಿದುದಾದಳು ು is:+vn.past|ಆಗು+v+past.3sf
 SFX Vb ು ಿದುದಾದಳೆಂದು ು is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -46637,6 +46774,7 @@ SFX Vb ು ಿದುದೆಂದನು ು is:+vn.past|ಎನ್ನು+v+past.3s
 SFX Vb ು ಿದುದೆಂದರು ು is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vb ು ಿದುದೆಂದರೂ ು is:+vn.past|ಎನ್ನು+v+conc
 SFX Vb ು ಿದುದೆಂದರೆ ು is:+vn.past|ಎನ್ನು+v+cond
+SFX Vb ು ಿದುದೆಂದರೇನು ು is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vb ು ಿದುದೆಂದಳು ು is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vb ು ಿದುದೆಂದಾಗ ು is:+vn.past|ಎನ್ನು+v+when
 SFX Vb ು ಿದುದೆಂದಿತು ು is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -48413,7 +48551,7 @@ SFX Vb ು ಿವೆಯೋ ು is:+cp|ಇರು+v+pres.3pn+doubt
 SFX Vb ು ೋಣ ು is:+hort.1p
 
 # VerbRoot
-SFX Vr Y 17843
+SFX Vr Y 17885
 SFX Vr 0 ತ್ತ ು is:+simul
 SFX Vr 0 ತ್ತದಂತೆ ು is:+npst.3sn+hearsay
 SFX Vr 0 ತ್ತದಲ್ಲದೆ ು is:+npst.3sn|ಅಲ್ಲ+v+neg.cp
@@ -49567,6 +49705,7 @@ SFX Vr 0 ಯದಿದ್ದರು [ಿೆ] is:+neg.cp|ಇರು+v+past.3p
 SFX Vr 0 ಯದಿದ್ದರೂ [ಿೆ] is:+neg.cp|ಇರು+v+conc
 SFX Vr 0 ಯದಿದ್ದರೆ [ಿೆ] is:+neg.cp|ಇರು+v+cond
 SFX Vr 0 ಯದಿದ್ದರೆಂದು [ಿೆ] is:+neg.cp|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯದಿದ್ದರೇನು [ಿೆ] is:+neg.cp|ಇರು+v+cond|ಏನು+pron
 SFX Vr 0 ಯದಿದ್ದಲ್ಲಿ [ಿೆ] is:+neg.cp|ಇರು+v+cond.loc
 SFX Vr 0 ಯದಿದ್ದಳು [ಿೆ] is:+neg.cp|ಇರು+v+past.3sf
 SFX Vr 0 ಯದಿದ್ದಳೆಂದು [ಿೆ] is:+neg.cp|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -49884,6 +50023,7 @@ SFX Vr 0 ಯಬಲ್ಲದಾದರು [ಿೆ] is:+abil|ಆಗು+v+past.3p
 SFX Vr 0 ಯಬಲ್ಲದಾದರೂ [ಿೆ] is:+abil|ಆಗು+v+conc
 SFX Vr 0 ಯಬಲ್ಲದಾದರೆ [ಿೆ] is:+abil|ಆಗು+v+cond
 SFX Vr 0 ಯಬಲ್ಲದಾದರೆಂದು [ಿೆ] is:+abil|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಬಲ್ಲದಾದರೇನು [ಿೆ] is:+abil|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಲ್ಲದಾದಲ್ಲಿ [ಿೆ] is:+abil|ಆಗು+v+cond.loc
 SFX Vr 0 ಯಬಲ್ಲದಾದಳು [ಿೆ] is:+abil|ಆಗು+v+past.3sf
 SFX Vr 0 ಯಬಲ್ಲದಾದಳೆಂದು [ಿೆ] is:+abil|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -49947,6 +50087,7 @@ SFX Vr 0 ಯಬಲ್ಲದೆಂದನು [ಿೆ] is:+abil|ಎನ್ನು+v+p
 SFX Vr 0 ಯಬಲ್ಲದೆಂದರು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯಬಲ್ಲದೆಂದರೂ [ಿೆ] is:+abil|ಎನ್ನು+v+conc
 SFX Vr 0 ಯಬಲ್ಲದೆಂದರೆ [ಿೆ] is:+abil|ಎನ್ನು+v+cond
+SFX Vr 0 ಯಬಲ್ಲದೆಂದರೇನು [ಿೆ] is:+abil|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಲ್ಲದೆಂದಳು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯಬಲ್ಲದೆಂದಾಗ [ಿೆ] is:+abil|ಎನ್ನು+v+when
 SFX Vr 0 ಯಬಲ್ಲದೆಂದಿತು [ಿೆ] is:+abil|ಎನ್ನು+v+past.3sn
@@ -50206,6 +50347,7 @@ SFX Vr 0 ಯಬಹುದಾದರು [ಿೆ] is:+perm|ಆಗು+v+past.3p
 SFX Vr 0 ಯಬಹುದಾದರೂ [ಿೆ] is:+perm|ಆಗು+v+conc
 SFX Vr 0 ಯಬಹುದಾದರೆ [ಿೆ] is:+perm|ಆಗು+v+cond
 SFX Vr 0 ಯಬಹುದಾದರೆಂದು [ಿೆ] is:+perm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಬಹುದಾದರೇನು [ಿೆ] is:+perm|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಹುದಾದಲ್ಲಿ [ಿೆ] is:+perm|ಆಗು+v+cond.loc
 SFX Vr 0 ಯಬಹುದಾದಳು [ಿೆ] is:+perm|ಆಗು+v+past.3sf
 SFX Vr 0 ಯಬಹುದಾದಳೆಂದು [ಿೆ] is:+perm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -50269,6 +50411,7 @@ SFX Vr 0 ಯಬಹುದೆಂದನು [ಿೆ] is:+perm|ಎನ್ನು+v+past
 SFX Vr 0 ಯಬಹುದೆಂದರು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯಬಹುದೆಂದರೂ [ಿೆ] is:+perm|ಎನ್ನು+v+conc
 SFX Vr 0 ಯಬಹುದೆಂದರೆ [ಿೆ] is:+perm|ಎನ್ನು+v+cond
+SFX Vr 0 ಯಬಹುದೆಂದರೇನು [ಿೆ] is:+perm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಹುದೆಂದಳು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯಬಹುದೆಂದಾಗ [ಿೆ] is:+perm|ಎನ್ನು+v+when
 SFX Vr 0 ಯಬಹುದೆಂದಿತು [ಿೆ] is:+perm|ಎನ್ನು+v+past.3sn
@@ -50514,6 +50657,7 @@ SFX Vr 0 ಯಬಾರದಾದರು [ಿೆ] is:+proh|ಆಗು+v+past.3p
 SFX Vr 0 ಯಬಾರದಾದರೂ [ಿೆ] is:+proh|ಆಗು+v+conc
 SFX Vr 0 ಯಬಾರದಾದರೆ [ಿೆ] is:+proh|ಆಗು+v+cond
 SFX Vr 0 ಯಬಾರದಾದರೆಂದು [ಿೆ] is:+proh|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಬಾರದಾದರೇನು [ಿೆ] is:+proh|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಾರದಾದಲ್ಲಿ [ಿೆ] is:+proh|ಆಗು+v+cond.loc
 SFX Vr 0 ಯಬಾರದಾದಳು [ಿೆ] is:+proh|ಆಗು+v+past.3sf
 SFX Vr 0 ಯಬಾರದಾದಳೆಂದು [ಿೆ] is:+proh|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -50577,6 +50721,7 @@ SFX Vr 0 ಯಬಾರದೆಂದನು [ಿೆ] is:+proh|ಎನ್ನು+v+past
 SFX Vr 0 ಯಬಾರದೆಂದರು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯಬಾರದೆಂದರೂ [ಿೆ] is:+proh|ಎನ್ನು+v+conc
 SFX Vr 0 ಯಬಾರದೆಂದರೆ [ಿೆ] is:+proh|ಎನ್ನು+v+cond
+SFX Vr 0 ಯಬಾರದೆಂದರೇನು [ಿೆ] is:+proh|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬಾರದೆಂದಳು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯಬಾರದೆಂದಾಗ [ಿೆ] is:+proh|ಎನ್ನು+v+when
 SFX Vr 0 ಯಬಾರದೆಂದಿತು [ಿೆ] is:+proh|ಎನ್ನು+v+past.3sn
@@ -50822,6 +50967,7 @@ SFX Vr 0 ಯಬೇಕಾದರು [ಿೆ] is:+deb|ಆಗು+v+past.3p
 SFX Vr 0 ಯಬೇಕಾದರೂ [ಿೆ] is:+deb|ಆಗು+v+conc
 SFX Vr 0 ಯಬೇಕಾದರೆ [ಿೆ] is:+deb|ಆಗು+v+cond
 SFX Vr 0 ಯಬೇಕಾದರೆಂದು [ಿೆ] is:+deb|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಬೇಕಾದರೇನು [ಿೆ] is:+deb|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬೇಕಾದಲ್ಲಿ [ಿೆ] is:+deb|ಆಗು+v+cond.loc
 SFX Vr 0 ಯಬೇಕಾದಳು [ಿೆ] is:+deb|ಆಗು+v+past.3sf
 SFX Vr 0 ಯಬೇಕಾದಳೆಂದು [ಿೆ] is:+deb|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -50885,6 +51031,7 @@ SFX Vr 0 ಯಬೇಕೆಂದನು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sm
 SFX Vr 0 ಯಬೇಕೆಂದರು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯಬೇಕೆಂದರೂ [ಿೆ] is:+deb|ಎನ್ನು+v+conc
 SFX Vr 0 ಯಬೇಕೆಂದರೆ [ಿೆ] is:+deb|ಎನ್ನು+v+cond
+SFX Vr 0 ಯಬೇಕೆಂದರೇನು [ಿೆ] is:+deb|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಬೇಕೆಂದಳು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯಬೇಕೆಂದಾಗ [ಿೆ] is:+deb|ಎನ್ನು+v+when
 SFX Vr 0 ಯಬೇಕೆಂದಿತು [ಿೆ] is:+deb|ಎನ್ನು+v+past.3sn
@@ -52391,6 +52538,7 @@ SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದರು [ಿೆ] is:+pass|ಆಗು+
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದರೂ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+conc
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದರೆ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದರೇನು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+cond.loc
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದಳು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf
 SFX Vr 0 ಯಲಾಗುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -55203,6 +55351,7 @@ SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದರು [ಿೆ] is:+pass|ಪಡ�
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೂ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+conc
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೆ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೆಂದು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದರೇನು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದಲ್ಲಿ [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+cond.loc
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದಳು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf
 SFX Vr 0 ಯಲ್ಪಡುತ್ತಿದ್ದಳೆಂದು [ಿೆ] is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -56952,6 +57101,7 @@ SFX Vr 0 ಯುವವನಾದರು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3p
 SFX Vr 0 ಯುವವನಾದರೂ [ಿೆ] is:+ag.3sm|ಆಗು+v+conc
 SFX Vr 0 ಯುವವನಾದರೆ [ಿೆ] is:+ag.3sm|ಆಗು+v+cond
 SFX Vr 0 ಯುವವನಾದರೆಂದು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುವವನಾದರೇನು [ಿೆ] is:+ag.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವನಾದಲ್ಲಿ [ಿೆ] is:+ag.3sm|ಆಗು+v+cond.loc
 SFX Vr 0 ಯುವವನಾದಳು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3sf
 SFX Vr 0 ಯುವವನಾದಳೆಂದು [ಿೆ] is:+ag.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -57029,6 +57179,7 @@ SFX Vr 0 ಯುವವನೆಂದನು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+pa
 SFX Vr 0 ಯುವವನೆಂದರು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯುವವನೆಂದರೂ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+conc
 SFX Vr 0 ಯುವವನೆಂದರೆ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+cond
+SFX Vr 0 ಯುವವನೆಂದರೇನು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವನೆಂದಳು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯುವವನೆಂದಾಗ [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+when
 SFX Vr 0 ಯುವವನೆಂದಿತು [ಿೆ] is:+ag.3sm|ಎನ್ನು+v+past.3sn
@@ -57287,6 +57438,7 @@ SFX Vr 0 ಯುವವರಾದರು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3p
 SFX Vr 0 ಯುವವರಾದರೂ [ಿೆ] is:+ag.3p|ಆಗು+v+conc
 SFX Vr 0 ಯುವವರಾದರೆ [ಿೆ] is:+ag.3p|ಆಗು+v+cond
 SFX Vr 0 ಯುವವರಾದರೆಂದು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುವವರಾದರೇನು [ಿೆ] is:+ag.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವರಾದಲ್ಲಿ [ಿೆ] is:+ag.3p|ಆಗು+v+cond.loc
 SFX Vr 0 ಯುವವರಾದಳು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3sf
 SFX Vr 0 ಯುವವರಾದಳೆಂದು [ಿೆ] is:+ag.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -57364,6 +57516,7 @@ SFX Vr 0 ಯುವವರೆಂದನು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+pas
 SFX Vr 0 ಯುವವರೆಂದರು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯುವವರೆಂದರೂ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+conc
 SFX Vr 0 ಯುವವರೆಂದರೆ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+cond
+SFX Vr 0 ಯುವವರೆಂದರೇನು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವರೆಂದಳು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯುವವರೆಂದಾಗ [ಿೆ] is:+ag.3p|ಎನ್ನು+v+when
 SFX Vr 0 ಯುವವರೆಂದಿತು [ಿೆ] is:+ag.3p|ಎನ್ನು+v+past.3sn
@@ -57623,6 +57776,7 @@ SFX Vr 0 ಯುವವಳಾದರು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3p
 SFX Vr 0 ಯುವವಳಾದರೂ [ಿೆ] is:+ag.3sf|ಆಗು+v+conc
 SFX Vr 0 ಯುವವಳಾದರೆ [ಿೆ] is:+ag.3sf|ಆಗು+v+cond
 SFX Vr 0 ಯುವವಳಾದರೆಂದು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುವವಳಾದರೇನು [ಿೆ] is:+ag.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವಳಾದಲ್ಲಿ [ಿೆ] is:+ag.3sf|ಆಗು+v+cond.loc
 SFX Vr 0 ಯುವವಳಾದಳು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3sf
 SFX Vr 0 ಯುವವಳಾದಳೆಂದು [ಿೆ] is:+ag.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -57700,6 +57854,7 @@ SFX Vr 0 ಯುವವಳೆಂದನು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+pa
 SFX Vr 0 ಯುವವಳೆಂದರು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯುವವಳೆಂದರೂ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+conc
 SFX Vr 0 ಯುವವಳೆಂದರೆ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+cond
+SFX Vr 0 ಯುವವಳೆಂದರೇನು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವವಳೆಂದಳು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯುವವಳೆಂದಾಗ [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+when
 SFX Vr 0 ಯುವವಳೆಂದಿತು [ಿೆ] is:+ag.3sf|ಎನ್ನು+v+past.3sn
@@ -57971,6 +58126,7 @@ SFX Vr 0 ಯುವಿಕೆಯಾದರು [ಿೆ] is:+vn.act|ಆಗು+v+past.
 SFX Vr 0 ಯುವಿಕೆಯಾದರೂ [ಿೆ] is:+vn.act|ಆಗು+v+conc
 SFX Vr 0 ಯುವಿಕೆಯಾದರೆ [ಿೆ] is:+vn.act|ಆಗು+v+cond
 SFX Vr 0 ಯುವಿಕೆಯಾದರೆಂದು [ಿೆ] is:+vn.act|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುವಿಕೆಯಾದರೇನು [ಿೆ] is:+vn.act|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವಿಕೆಯಾದಲ್ಲಿ [ಿೆ] is:+vn.act|ಆಗು+v+cond.loc
 SFX Vr 0 ಯುವಿಕೆಯಾದಳು [ಿೆ] is:+vn.act|ಆಗು+v+past.3sf
 SFX Vr 0 ಯುವಿಕೆಯಾದಳೆಂದು [ಿೆ] is:+vn.act|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -58039,6 +58195,7 @@ SFX Vr 0 ಯುವಿಕೆಯೆಂದನು [ಿೆ] is:+vn.act|ಎನ್ನ�
 SFX Vr 0 ಯುವಿಕೆಯೆಂದರು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯುವಿಕೆಯೆಂದರೂ [ಿೆ] is:+vn.act|ಎನ್ನು+v+conc
 SFX Vr 0 ಯುವಿಕೆಯೆಂದರೆ [ಿೆ] is:+vn.act|ಎನ್ನು+v+cond
+SFX Vr 0 ಯುವಿಕೆಯೆಂದರೇನು [ಿೆ] is:+vn.act|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವಿಕೆಯೆಂದಳು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯುವಿಕೆಯೆಂದಾಗ [ಿೆ] is:+vn.act|ಎನ್ನು+v+when
 SFX Vr 0 ಯುವಿಕೆಯೆಂದಿತು [ಿೆ] is:+vn.act|ಎನ್ನು+v+past.3sn
@@ -58316,6 +58473,7 @@ SFX Vr 0 ಯುವುದಾದರು [ಿೆ] is:+vn|ಆಗು+v+past.3p
 SFX Vr 0 ಯುವುದಾದರೂ [ಿೆ] is:+vn|ಆಗು+v+conc
 SFX Vr 0 ಯುವುದಾದರೆ [ಿೆ] is:+vn|ಆಗು+v+cond
 SFX Vr 0 ಯುವುದಾದರೆಂದು [ಿೆ] is:+vn|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುವುದಾದರೇನು [ಿೆ] is:+vn|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವುದಾದಲ್ಲಿ [ಿೆ] is:+vn|ಆಗು+v+cond.loc
 SFX Vr 0 ಯುವುದಾದಳು [ಿೆ] is:+vn|ಆಗು+v+past.3sf
 SFX Vr 0 ಯುವುದಾದಳೆಂದು [ಿೆ] is:+vn|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -58390,6 +58548,7 @@ SFX Vr 0 ಯುವುದೆಂದನು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3
 SFX Vr 0 ಯುವುದೆಂದರು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3p
 SFX Vr 0 ಯುವುದೆಂದರೂ [ಿೆ] is:+vn|ಎನ್ನು+v+conc
 SFX Vr 0 ಯುವುದೆಂದರೆ [ಿೆ] is:+vn|ಎನ್ನು+v+cond
+SFX Vr 0 ಯುವುದೆಂದರೇನು [ಿೆ] is:+vn|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ಯುವುದೆಂದಳು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ಯುವುದೆಂದಾಗ [ಿೆ] is:+vn|ಎನ್ನು+v+when
 SFX Vr 0 ಯುವುದೆಂದಿತು [ಿೆ] is:+vn|ಎನ್ನು+v+past.3sn
@@ -58709,6 +58868,7 @@ SFX Vr 0 ವವನಾದರು ು is:+ag.3sm|ಆಗು+v+past.3p
 SFX Vr 0 ವವನಾದರೂ ು is:+ag.3sm|ಆಗು+v+conc
 SFX Vr 0 ವವನಾದರೆ ು is:+ag.3sm|ಆಗು+v+cond
 SFX Vr 0 ವವನಾದರೆಂದು ು is:+ag.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ವವನಾದರೇನು ು is:+ag.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ವವನಾದಲ್ಲಿ ು is:+ag.3sm|ಆಗು+v+cond.loc
 SFX Vr 0 ವವನಾದಳು ು is:+ag.3sm|ಆಗು+v+past.3sf
 SFX Vr 0 ವವನಾದಳೆಂದು ು is:+ag.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -58786,6 +58946,7 @@ SFX Vr 0 ವವನೆಂದನು ು is:+ag.3sm|ಎನ್ನು+v+past.3sm
 SFX Vr 0 ವವನೆಂದರು ು is:+ag.3sm|ಎನ್ನು+v+past.3p
 SFX Vr 0 ವವನೆಂದರೂ ು is:+ag.3sm|ಎನ್ನು+v+conc
 SFX Vr 0 ವವನೆಂದರೆ ು is:+ag.3sm|ಎನ್ನು+v+cond
+SFX Vr 0 ವವನೆಂದರೇನು ು is:+ag.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ವವನೆಂದಳು ು is:+ag.3sm|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ವವನೆಂದಾಗ ು is:+ag.3sm|ಎನ್ನು+v+when
 SFX Vr 0 ವವನೆಂದಿತು ು is:+ag.3sm|ಎನ್ನು+v+past.3sn
@@ -59044,6 +59205,7 @@ SFX Vr 0 ವವರಾದರು ು is:+ag.3p|ಆಗು+v+past.3p
 SFX Vr 0 ವವರಾದರೂ ು is:+ag.3p|ಆಗು+v+conc
 SFX Vr 0 ವವರಾದರೆ ು is:+ag.3p|ಆಗು+v+cond
 SFX Vr 0 ವವರಾದರೆಂದು ು is:+ag.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ವವರಾದರೇನು ು is:+ag.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ವವರಾದಲ್ಲಿ ು is:+ag.3p|ಆಗು+v+cond.loc
 SFX Vr 0 ವವರಾದಳು ು is:+ag.3p|ಆಗು+v+past.3sf
 SFX Vr 0 ವವರಾದಳೆಂದು ು is:+ag.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -59121,6 +59283,7 @@ SFX Vr 0 ವವರೆಂದನು ು is:+ag.3p|ಎನ್ನು+v+past.3sm
 SFX Vr 0 ವವರೆಂದರು ು is:+ag.3p|ಎನ್ನು+v+past.3p
 SFX Vr 0 ವವರೆಂದರೂ ು is:+ag.3p|ಎನ್ನು+v+conc
 SFX Vr 0 ವವರೆಂದರೆ ು is:+ag.3p|ಎನ್ನು+v+cond
+SFX Vr 0 ವವರೆಂದರೇನು ು is:+ag.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ವವರೆಂದಳು ು is:+ag.3p|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ವವರೆಂದಾಗ ು is:+ag.3p|ಎನ್ನು+v+when
 SFX Vr 0 ವವರೆಂದಿತು ು is:+ag.3p|ಎನ್ನು+v+past.3sn
@@ -59380,6 +59543,7 @@ SFX Vr 0 ವವಳಾದರು ು is:+ag.3sf|ಆಗು+v+past.3p
 SFX Vr 0 ವವಳಾದರೂ ು is:+ag.3sf|ಆಗು+v+conc
 SFX Vr 0 ವವಳಾದರೆ ು is:+ag.3sf|ಆಗು+v+cond
 SFX Vr 0 ವವಳಾದರೆಂದು ು is:+ag.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ವವಳಾದರೇನು ು is:+ag.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ವವಳಾದಲ್ಲಿ ು is:+ag.3sf|ಆಗು+v+cond.loc
 SFX Vr 0 ವವಳಾದಳು ು is:+ag.3sf|ಆಗು+v+past.3sf
 SFX Vr 0 ವವಳಾದಳೆಂದು ು is:+ag.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -59457,6 +59621,7 @@ SFX Vr 0 ವವಳೆಂದನು ು is:+ag.3sf|ಎನ್ನು+v+past.3sm
 SFX Vr 0 ವವಳೆಂದರು ು is:+ag.3sf|ಎನ್ನು+v+past.3p
 SFX Vr 0 ವವಳೆಂದರೂ ು is:+ag.3sf|ಎನ್ನು+v+conc
 SFX Vr 0 ವವಳೆಂದರೆ ು is:+ag.3sf|ಎನ್ನು+v+cond
+SFX Vr 0 ವವಳೆಂದರೇನು ು is:+ag.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ವವಳೆಂದಳು ು is:+ag.3sf|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ವವಳೆಂದಾಗ ು is:+ag.3sf|ಎನ್ನು+v+when
 SFX Vr 0 ವವಳೆಂದಿತು ು is:+ag.3sf|ಎನ್ನು+v+past.3sn
@@ -59728,6 +59893,7 @@ SFX Vr 0 ವಿಕೆಯಾದರು ು is:+vn.act|ಆಗು+v+past.3p
 SFX Vr 0 ವಿಕೆಯಾದರೂ ು is:+vn.act|ಆಗು+v+conc
 SFX Vr 0 ವಿಕೆಯಾದರೆ ು is:+vn.act|ಆಗು+v+cond
 SFX Vr 0 ವಿಕೆಯಾದರೆಂದು ು is:+vn.act|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ವಿಕೆಯಾದರೇನು ು is:+vn.act|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ವಿಕೆಯಾದಲ್ಲಿ ು is:+vn.act|ಆಗು+v+cond.loc
 SFX Vr 0 ವಿಕೆಯಾದಳು ು is:+vn.act|ಆಗು+v+past.3sf
 SFX Vr 0 ವಿಕೆಯಾದಳೆಂದು ು is:+vn.act|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -59796,6 +59962,7 @@ SFX Vr 0 ವಿಕೆಯೆಂದನು ು is:+vn.act|ಎನ್ನು+v+past.3s
 SFX Vr 0 ವಿಕೆಯೆಂದರು ು is:+vn.act|ಎನ್ನು+v+past.3p
 SFX Vr 0 ವಿಕೆಯೆಂದರೂ ು is:+vn.act|ಎನ್ನು+v+conc
 SFX Vr 0 ವಿಕೆಯೆಂದರೆ ು is:+vn.act|ಎನ್ನು+v+cond
+SFX Vr 0 ವಿಕೆಯೆಂದರೇನು ು is:+vn.act|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ವಿಕೆಯೆಂದಳು ು is:+vn.act|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ವಿಕೆಯೆಂದಾಗ ು is:+vn.act|ಎನ್ನು+v+when
 SFX Vr 0 ವಿಕೆಯೆಂದಿತು ು is:+vn.act|ಎನ್ನು+v+past.3sn
@@ -60073,6 +60240,7 @@ SFX Vr 0 ವುದಾದರು ು is:+vn|ಆಗು+v+past.3p
 SFX Vr 0 ವುದಾದರೂ ು is:+vn|ಆಗು+v+conc
 SFX Vr 0 ವುದಾದರೆ ು is:+vn|ಆಗು+v+cond
 SFX Vr 0 ವುದಾದರೆಂದು ು is:+vn|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr 0 ವುದಾದರೇನು ು is:+vn|ಆಗು+v+cond|ಏನು+pron
 SFX Vr 0 ವುದಾದಲ್ಲಿ ು is:+vn|ಆಗು+v+cond.loc
 SFX Vr 0 ವುದಾದಳು ು is:+vn|ಆಗು+v+past.3sf
 SFX Vr 0 ವುದಾದಳೆಂದು ು is:+vn|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -60147,6 +60315,7 @@ SFX Vr 0 ವುದೆಂದನು ು is:+vn|ಎನ್ನು+v+past.3sm
 SFX Vr 0 ವುದೆಂದರು ು is:+vn|ಎನ್ನು+v+past.3p
 SFX Vr 0 ವುದೆಂದರೂ ು is:+vn|ಎನ್ನು+v+conc
 SFX Vr 0 ವುದೆಂದರೆ ು is:+vn|ಎನ್ನು+v+cond
+SFX Vr 0 ವುದೆಂದರೇನು ು is:+vn|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr 0 ವುದೆಂದಳು ು is:+vn|ಎನ್ನು+v+past.3sf
 SFX Vr 0 ವುದೆಂದಾಗ ು is:+vn|ಎನ್ನು+v+when
 SFX Vr 0 ವುದೆಂದಿತು ು is:+vn|ಎನ್ನು+v+past.3sn
@@ -60244,6 +60413,7 @@ SFX Vr ು ದಿದ್ದರು ು is:+neg.cp|ಇರು+v+past.3p
 SFX Vr ು ದಿದ್ದರೂ ು is:+neg.cp|ಇರು+v+conc
 SFX Vr ು ದಿದ್ದರೆ ು is:+neg.cp|ಇರು+v+cond
 SFX Vr ು ದಿದ್ದರೆಂದು ು is:+neg.cp|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ದಿದ್ದರೇನು ು is:+neg.cp|ಇರು+v+cond|ಏನು+pron
 SFX Vr ು ದಿದ್ದಲ್ಲಿ ು is:+neg.cp|ಇರು+v+cond.loc
 SFX Vr ು ದಿದ್ದಳು ು is:+neg.cp|ಇರು+v+past.3sf
 SFX Vr ು ದಿದ್ದಳೆಂದು ು is:+neg.cp|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -60561,6 +60731,7 @@ SFX Vr ು ಬಲ್ಲದಾದರು ು is:+abil|ಆಗು+v+past.3p
 SFX Vr ು ಬಲ್ಲದಾದರೂ ು is:+abil|ಆಗು+v+conc
 SFX Vr ು ಬಲ್ಲದಾದರೆ ು is:+abil|ಆಗು+v+cond
 SFX Vr ು ಬಲ್ಲದಾದರೆಂದು ು is:+abil|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಬಲ್ಲದಾದರೇನು ು is:+abil|ಆಗು+v+cond|ಏನು+pron
 SFX Vr ು ಬಲ್ಲದಾದಲ್ಲಿ ು is:+abil|ಆಗು+v+cond.loc
 SFX Vr ು ಬಲ್ಲದಾದಳು ು is:+abil|ಆಗು+v+past.3sf
 SFX Vr ು ಬಲ್ಲದಾದಳೆಂದು ು is:+abil|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -60624,6 +60795,7 @@ SFX Vr ು ಬಲ್ಲದೆಂದನು ು is:+abil|ಎನ್ನು+v+past.3s
 SFX Vr ು ಬಲ್ಲದೆಂದರು ು is:+abil|ಎನ್ನು+v+past.3p
 SFX Vr ು ಬಲ್ಲದೆಂದರೂ ು is:+abil|ಎನ್ನು+v+conc
 SFX Vr ು ಬಲ್ಲದೆಂದರೆ ು is:+abil|ಎನ್ನು+v+cond
+SFX Vr ು ಬಲ್ಲದೆಂದರೇನು ು is:+abil|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr ು ಬಲ್ಲದೆಂದಳು ು is:+abil|ಎನ್ನು+v+past.3sf
 SFX Vr ು ಬಲ್ಲದೆಂದಾಗ ು is:+abil|ಎನ್ನು+v+when
 SFX Vr ು ಬಲ್ಲದೆಂದಿತು ು is:+abil|ಎನ್ನು+v+past.3sn
@@ -60883,6 +61055,7 @@ SFX Vr ು ಬಹುದಾದರು ು is:+perm|ಆಗು+v+past.3p
 SFX Vr ು ಬಹುದಾದರೂ ು is:+perm|ಆಗು+v+conc
 SFX Vr ು ಬಹುದಾದರೆ ು is:+perm|ಆಗು+v+cond
 SFX Vr ು ಬಹುದಾದರೆಂದು ು is:+perm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಬಹುದಾದರೇನು ು is:+perm|ಆಗು+v+cond|ಏನು+pron
 SFX Vr ು ಬಹುದಾದಲ್ಲಿ ು is:+perm|ಆಗು+v+cond.loc
 SFX Vr ು ಬಹುದಾದಳು ು is:+perm|ಆಗು+v+past.3sf
 SFX Vr ು ಬಹುದಾದಳೆಂದು ು is:+perm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -60946,6 +61119,7 @@ SFX Vr ು ಬಹುದೆಂದನು ು is:+perm|ಎನ್ನು+v+past.3sm
 SFX Vr ು ಬಹುದೆಂದರು ು is:+perm|ಎನ್ನು+v+past.3p
 SFX Vr ು ಬಹುದೆಂದರೂ ು is:+perm|ಎನ್ನು+v+conc
 SFX Vr ು ಬಹುದೆಂದರೆ ು is:+perm|ಎನ್ನು+v+cond
+SFX Vr ು ಬಹುದೆಂದರೇನು ು is:+perm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr ು ಬಹುದೆಂದಳು ು is:+perm|ಎನ್ನು+v+past.3sf
 SFX Vr ು ಬಹುದೆಂದಾಗ ು is:+perm|ಎನ್ನು+v+when
 SFX Vr ು ಬಹುದೆಂದಿತು ು is:+perm|ಎನ್ನು+v+past.3sn
@@ -61191,6 +61365,7 @@ SFX Vr ು ಬಾರದಾದರು ು is:+proh|ಆಗು+v+past.3p
 SFX Vr ು ಬಾರದಾದರೂ ು is:+proh|ಆಗು+v+conc
 SFX Vr ು ಬಾರದಾದರೆ ು is:+proh|ಆಗು+v+cond
 SFX Vr ು ಬಾರದಾದರೆಂದು ು is:+proh|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಬಾರದಾದರೇನು ು is:+proh|ಆಗು+v+cond|ಏನು+pron
 SFX Vr ು ಬಾರದಾದಲ್ಲಿ ು is:+proh|ಆಗು+v+cond.loc
 SFX Vr ು ಬಾರದಾದಳು ು is:+proh|ಆಗು+v+past.3sf
 SFX Vr ು ಬಾರದಾದಳೆಂದು ು is:+proh|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -61254,6 +61429,7 @@ SFX Vr ು ಬಾರದೆಂದನು ು is:+proh|ಎನ್ನು+v+past.3sm
 SFX Vr ು ಬಾರದೆಂದರು ು is:+proh|ಎನ್ನು+v+past.3p
 SFX Vr ು ಬಾರದೆಂದರೂ ು is:+proh|ಎನ್ನು+v+conc
 SFX Vr ು ಬಾರದೆಂದರೆ ು is:+proh|ಎನ್ನು+v+cond
+SFX Vr ು ಬಾರದೆಂದರೇನು ು is:+proh|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr ು ಬಾರದೆಂದಳು ು is:+proh|ಎನ್ನು+v+past.3sf
 SFX Vr ು ಬಾರದೆಂದಾಗ ು is:+proh|ಎನ್ನು+v+when
 SFX Vr ು ಬಾರದೆಂದಿತು ು is:+proh|ಎನ್ನು+v+past.3sn
@@ -61499,6 +61675,7 @@ SFX Vr ು ಬೇಕಾದರು ು is:+deb|ಆಗು+v+past.3p
 SFX Vr ು ಬೇಕಾದರೂ ು is:+deb|ಆಗು+v+conc
 SFX Vr ು ಬೇಕಾದರೆ ು is:+deb|ಆಗು+v+cond
 SFX Vr ು ಬೇಕಾದರೆಂದು ು is:+deb|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಬೇಕಾದರೇನು ು is:+deb|ಆಗು+v+cond|ಏನು+pron
 SFX Vr ು ಬೇಕಾದಲ್ಲಿ ು is:+deb|ಆಗು+v+cond.loc
 SFX Vr ು ಬೇಕಾದಳು ು is:+deb|ಆಗು+v+past.3sf
 SFX Vr ು ಬೇಕಾದಳೆಂದು ು is:+deb|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -61562,6 +61739,7 @@ SFX Vr ು ಬೇಕೆಂದನು ು is:+deb|ಎನ್ನು+v+past.3sm
 SFX Vr ು ಬೇಕೆಂದರು ು is:+deb|ಎನ್ನು+v+past.3p
 SFX Vr ು ಬೇಕೆಂದರೂ ು is:+deb|ಎನ್ನು+v+conc
 SFX Vr ು ಬೇಕೆಂದರೆ ು is:+deb|ಎನ್ನು+v+cond
+SFX Vr ು ಬೇಕೆಂದರೇನು ು is:+deb|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vr ು ಬೇಕೆಂದಳು ು is:+deb|ಎನ್ನು+v+past.3sf
 SFX Vr ು ಬೇಕೆಂದಾಗ ು is:+deb|ಎನ್ನು+v+when
 SFX Vr ು ಬೇಕೆಂದಿತು ು is:+deb|ಎನ್ನು+v+past.3sn
@@ -63068,6 +63246,7 @@ SFX Vr ು ಲಾಗುತ್ತಿದ್ದರು ು is:+pass|ಆಗು+v+simu
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದರೂ ು is:+pass|ಆಗು+v+simul|ಇರು+v+conc
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದರೆ ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದರೆಂದು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಲಾಗುತ್ತಿದ್ದರೇನು ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದಲ್ಲಿ ು is:+pass|ಆಗು+v+simul|ಇರು+v+cond.loc
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದಳು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf
 SFX Vr ು ಲಾಗುತ್ತಿದ್ದಳೆಂದು ು is:+pass|ಆಗು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -65880,6 +66059,7 @@ SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದರು ು is:+pass|ಪಡು+v+s
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದರೂ ು is:+pass|ಪಡು+v+simul|ಇರು+v+conc
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದರೆ ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದರೆಂದು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದರೇನು ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದಲ್ಲಿ ು is:+pass|ಪಡು+v+simul|ಇರು+v+cond.loc
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದಳು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf
 SFX Vr ು ಲ್ಪಡುತ್ತಿದ್ದಳೆಂದು ು is:+pass|ಪಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -66259,7 +66439,7 @@ SFX Vr ು ಿರಿ ು is:+imp.2p
 SFX Vr ು ೋಣ ು is:+hort.1p
 
 # VerbPast
-SFX Vp Y 1856
+SFX Vp Y 1866
 SFX Vp 0 ಂತಹ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+like
 SFX Vp 0 ಂತಾಗಬಹುದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+sim|ಆಗು+v+perm
 SFX Vp 0 ಂತಾಗಬೇಕು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+sim|ಆಗು+v+deb
@@ -66565,6 +66745,7 @@ SFX Vp 0 ದ್ದಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Vp 0 ದ್ದಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+conc
 SFX Vp 0 ದ್ದಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond
 SFX Vp 0 ದ್ದಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vp 0 ದ್ದಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vp 0 ದ್ದಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond.loc
 SFX Vp 0 ದ್ದಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3sf
 SFX Vp 0 ದ್ದಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -66628,6 +66809,7 @@ SFX Vp 0 ದ್ದೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣ
 SFX Vp 0 ದ್ದೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vp 0 ದ್ದೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+conc
 SFX Vp 0 ದ್ದೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+cond
+SFX Vp 0 ದ್ದೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vp 0 ದ್ದೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vp 0 ದ್ದೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+when
 SFX Vp 0 ದ್ದೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -66961,6 +67143,7 @@ SFX Vp 0 ವನಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Vp 0 ವನಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+conc
 SFX Vp 0 ವನಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+cond
 SFX Vp 0 ವನಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vp 0 ವನಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+cond|ಏನು+pron
 SFX Vp 0 ವನಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+cond.loc
 SFX Vp 0 ವನಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+past.3sf
 SFX Vp 0 ವನಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -67038,6 +67221,7 @@ SFX Vp 0 ವನೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Vp 0 ವನೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+past.3p
 SFX Vp 0 ವನೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+conc
 SFX Vp 0 ವನೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+cond
+SFX Vp 0 ವನೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vp 0 ವನೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+past.3sf
 SFX Vp 0 ವನೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+when
 SFX Vp 0 ವನೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sm|ಎನ್ನು+v+past.3sn
@@ -67296,6 +67480,7 @@ SFX Vp 0 ವರಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Vp 0 ವರಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+conc
 SFX Vp 0 ವರಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+cond
 SFX Vp 0 ವರಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vp 0 ವರಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+cond|ಏನು+pron
 SFX Vp 0 ವರಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+cond.loc
 SFX Vp 0 ವರಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+past.3sf
 SFX Vp 0 ವರಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -67373,6 +67558,7 @@ SFX Vp 0 ವರೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Vp 0 ವರೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+past.3p
 SFX Vp 0 ವರೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+conc
 SFX Vp 0 ವರೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+cond
+SFX Vp 0 ವರೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vp 0 ವರೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+past.3sf
 SFX Vp 0 ವರೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+when
 SFX Vp 0 ವರೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3p|ಎನ್ನು+v+past.3sn
@@ -67633,6 +67819,7 @@ SFX Vp 0 ವಳಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Vp 0 ವಳಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+conc
 SFX Vp 0 ವಳಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+cond
 SFX Vp 0 ವಳಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vp 0 ವಳಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+cond|ಏನು+pron
 SFX Vp 0 ವಳಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+cond.loc
 SFX Vp 0 ವಳಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+past.3sf
 SFX Vp 0 ವಳಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -67710,6 +67897,7 @@ SFX Vp 0 ವಳೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Vp 0 ವಳೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+past.3p
 SFX Vp 0 ವಳೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+conc
 SFX Vp 0 ವಳೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+cond
+SFX Vp 0 ವಳೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vp 0 ವಳೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+past.3sf
 SFX Vp 0 ವಳೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+when
 SFX Vp 0 ವಳೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+ag.past.3sf|ಎನ್ನು+v+past.3sn
@@ -68010,6 +68198,7 @@ SFX Vp 0 ುದಾದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥ
 SFX Vp 0 ುದಾದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+conc
 SFX Vp 0 ುದಾದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond
 SFX Vp 0 ುದಾದರೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vp 0 ುದಾದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond|ಏನು+pron
 SFX Vp 0 ುದಾದಲ್ಲಿ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+cond.loc
 SFX Vp 0 ುದಾದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3sf
 SFX Vp 0 ುದಾದಳೆಂದು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಆಗು+v+past.3sf|ಎನ್ನು+v+cp
@@ -68073,6 +68262,7 @@ SFX Vp 0 ುದೆಂದನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತ
 SFX Vp 0 ುದೆಂದರು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3p
 SFX Vp 0 ುದೆಂದರೂ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+conc
 SFX Vp 0 ುದೆಂದರೆ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+cond
+SFX Vp 0 ುದೆಂದರೇನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+cond|ಏನು+pron
 SFX Vp 0 ುದೆಂದಳು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3sf
 SFX Vp 0 ುದೆಂದಾಗ [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+when
 SFX Vp 0 ುದೆಂದಿತು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+vn.past|ಎನ್ನು+v+past.3sn
@@ -68118,7 +68308,7 @@ SFX Vp 0 ೆನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನ
 SFX Vp 0 ೆವು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+past.1p
 
 # VerbParticiple
-SFX Vc Y 7167
+SFX Vc Y 7169
 SFX Vc 0 ಕೊಂಡ [ಿು] is:+cp|ಕೊಳ್ಳು+v+rel.past
 SFX Vc 0 ಕೊಂಡಂತಹ [ಿು] is:+cp|ಕೊಳ್ಳು+v+like
 SFX Vc 0 ಕೊಂಡಂತಾಗಬಹುದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+sim|ಆಗು+v+perm
@@ -71286,6 +71476,7 @@ SFX Vc 0 ಕೊಡುತ್ತಿದ್ದರು [ಿು] is:+cp|ಕೊಡು+v+
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದರೂ [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+conc
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದರೆ [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದರೆಂದು [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vc 0 ಕೊಡುತ್ತಿದ್ದರೇನು [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದಲ್ಲಿ [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+cond.loc
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದಳು [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf
 SFX Vc 0 ಕೊಡುತ್ತಿದ್ದಳೆಂದು [ಿು] is:+cp|ಕೊಡು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp
@@ -72224,6 +72415,7 @@ SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದರು [ಿು] is:+cp|ಕೊಳ
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+conc
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದರೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3p|ಎನ್ನು+v+cp
+SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದರೇನು [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond|ಏನು+pron
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದಲ್ಲಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+cond.loc
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದಳು [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf
 SFX Vc 0 ಕೊಳ್ಳುತ್ತಿದ್ದಳೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+past.3sf|ಎನ್ನು+v+cp

@@ -1,4 +1,4 @@
-144506
+144509
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -72112,13 +72112,16 @@
 ದಸಮಾಹೆ/Ne po:n
 ದಸರ/Na po:n
 ದಸರಾ/Nv po:n
+ದಸರಾಕ್ಕಾಗಿ st:ದಸರಾ po:n is:+dat+purp
 ದಸರಾಕ್ಕೆ st:ದಸರಾ po:n is:+dat
 ದಸರಾದ st:ದಸರಾ po:n is:+gen
 ದಸರಾದಂತಹ st:ದಸರಾ po:n is:+like
+ದಸರಾದಂತೆ st:ದಸರಾ po:n is:+sim
 ದಸರಾದಂಥ st:ದಸರಾ po:n is:+like
 ದಸರಾದಂದು st:ದಸರಾ po:n is:+day
 ದಸರಾದಲ್ಲಿ/Px st:ದಸರಾ po:n is:+loc
 ದಸರಾದಿಂದ st:ದಸರಾ po:n is:+ins
+ದಸರಾದೊಂದಿಗೆ st:ದಸರಾ po:n is:+soc
 ದಸರಿ/Ne po:n
 ದಸರಿದೊಡಕು/Nu po:n
 ದಸರೆ/Ne po:n
@@ -94930,7 +94933,7 @@
 ಪ್ರದಿಟೆ/Ne po:n
 ಪ್ರದಿಶ/Na po:n
 ಪ್ರದಿಶೆ/Ne po:n
-ಪ್ರದೀಪ/Na po:n
+ಪ್ರದೀಪ/NaNm po:n
 ಪ್ರದೀಪಕ/Aj po:adj
 ಪ್ರದೀಪಕ/Na po:n
 ಪ್ರದೀಪಕತೆ/Ne po:n

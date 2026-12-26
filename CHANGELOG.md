@@ -7,6 +7,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ### Added
 
 - Words joined to a finite verb: ಮಾಡಿದನಾದರೂ, ಮಾಡಿತಲ್ಲದೆ, ಮಾಡಿದರೆಂಬುದು, ಮಾಡಿತೆಂದರೆ and ಮಾಡಿತೆನ್ನಬಹುದು, in every 3rd person, and ಮಾಡಿದ್ದರ, ಮಾಡಿದ್ದರಿಂದಾಗಿ, ಮಾಡಿದರೇನು and ಮಾಡಿದರಾಯಿತು.
+- ಆದರೇನು and ಎಂದರೇನು joined to a noun: ಹಳ್ಳಿಯಾದರೇನು, ಧರ್ಮವೆಂದರೇನು. ಕತ್ತಲಾದರೇನು now has the base form ಕತ್ತಲು, "darkness", not ಕತ್ತು. The name ಪ್ರದೀಪ takes a person's endings (ಪ್ರದೀಪನು), and ದಸರಾ gets ದಸರಾದಂತೆ, ದಸರಾದೊಂದಿಗೆ and ದಸರಾಕ್ಕಾಗಿ.
 - The irregular pasts of 6 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು, ಕದ್ದು and ಉತ್ತು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
 - ಆಗು and ಇರು joined to ಅಂತೆ, after a verb or a noun: ಮಾಡುವಂತಿಲ್ಲ, ಮಾಡಿದಂತಾಯಿತು, ಮರದಂತಿದೆ. ಕೊಡು joined to a verb takes the perfect: ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ. ಬೇಕು joins ಇರು (ಬೇಕಿದೆ), and ಬಹಳಷ್ಟು, ಕೈಗೆತ್ತು and ಹೊರಗುಳಿ are listed words.
 - The passive of ಕೊಳ್ಳು and ಕೊಡು after a verb (ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು, ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ), ಎಲ್ಲ after a past with ಅಂತೆ (ಬಂದಂತೆಲ್ಲ), and ನಾನಿಲ್ಲ, ನೀನಿಲ್ಲದೆ, ನಾನಿನ್ನು and similar forms.

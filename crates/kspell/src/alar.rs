@@ -248,6 +248,7 @@ mod tests {
             "(masc.) one whose work is giving massages; masseur.",
             "an old, elderly or respectable, honourable man.",
             "an elder sister.",
+            "a very old, tall, thin and quiet man.",
             "the performer of a religious sacrifice.",
             "a religious ascetic.",
             "a dance-teacher.",
@@ -277,6 +278,7 @@ mod tests {
             "the counter where the merchant sits in his shop.",
             "that which a man likes.",
             "name of a river.",
+            "a very old, tall, thin, quiet and kind man.",
         ] {
             assert!(!is_person(text), "{text}");
         }

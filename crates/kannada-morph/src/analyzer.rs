@@ -397,7 +397,10 @@ mod tests {
             form("ಬಂದ", "ಬರು", Class::VerbPast, "v", ""),
             form("ಕಲಿತ", "ಕಲಿ", Class::VerbPast, "v", ""),
             Entry::new("ಕಲಿತ", Class::Noun(Declension::Tree)),
+            Entry::new("ಕತ್ತು", Class::Verb),
+            Entry::new("ಕತ್ತಲು", Class::Noun(Declension::Forest)),
         ]));
+        assert_eq!(a.stem("ಕತ್ತಲಾದರೇನು"), "ಕತ್ತಲು");
         assert_eq!(a.stem("ಕಲಿತವು"), "ಕಲಿ");
         assert_eq!(a.stem("ಕಲಿತವನ್ನು"), "ಕಲಿತ");
         assert_eq!(a.stem("ತಮ್ಮ"), "ತಾವು");
