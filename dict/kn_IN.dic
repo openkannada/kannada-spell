@@ -1,4 +1,4 @@
-144502
+144506
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -232,7 +232,7 @@
 ಅಂಗಮಚ್ಚ/Na po:n
 ಅಂಗಮಣಿ/Ne po:n
 ಅಂಗಮನ/Na po:n
-ಅಂಗಮರ್ದ/Na po:n
+ಅಂಗಮರ್ದ/Nm po:n
 ಅಂಗಮರ್ದಕ/Na po:n
 ಅಂಗಮರ್ದಕಿ/Nf po:n
 ಅಂಗಮರ್ದನ/Na po:n
@@ -1478,7 +1478,7 @@
 ಅಃ po:x
 ಅಅಃ po:intj
 ಅಕ/Px po:intj
-ಅಕ/Na po:n
+ಅಕ/NaNm po:n
 ಅಕಂಟಕ/Aj po:adj
 ಅಕಂಪನ/Nm po:n
 ಅಕಂಪಿತ/Aj po:adj
@@ -43621,7 +43621,7 @@
 ಕೇಣಿ/Ne po:n
 ಕೇಣಿಕ/Na po:n
 ಕೇಣ್ಸರ/Na po:n
-ಕೇತ/Na po:n
+ಕೇತ/NaNm po:n
 ಕೇತಕ/Na po:n
 ಕೇತಕಿ/Ne po:n
 ಕೇತಕೀಕುಸುಮ/Na po:n
@@ -64262,7 +64262,7 @@
 ಡೋಳೋತ್ಸವ/Na po:n
 ಡೋವಿ/Ne po:n
 ಡೋವೆ/Ne po:n
-ಡೋಹ/Na po:n
+ಡೋಹ/Nm po:n
 ಡೋಹರ/Na po:n
 ಡೋಹಾರ/Na po:n
 ಡೌಗಿ/Ne po:n
@@ -68351,7 +68351,7 @@
 ತೀರ್ಥ/NaNm po:n
 ತೀರ್ಥಂಕರ/Nm po:n
 ತೀರ್ಥಕ/Aj po:adj
-ತೀರ್ಥಕ/Na po:n
+ತೀರ್ಥಕ/NaNm po:n
 ತೀರ್ಥಕರ/Na po:n
 ತೀರ್ಥಕರತ್ವ/Na po:n
 ತೀರ್ಥಕ್ಷೇತ್ರ/Na po:n
@@ -70718,7 +70718,7 @@
 ತ್ರಿಜಾಯಿ/Ne po:n
 ತ್ರಿಜ್ಯ/Na po:n
 ತ್ರಿಜ್ಯಾಮಿತಿ/Ne po:n
-ತ್ರಿಣಯ/Na po:n
+ತ್ರಿಣಯ/Nm po:n
 ತ್ರಿಣಯನ/Na po:n
 ತ್ರಿಣಿಕೆ/Ne po:n
 ತ್ರಿಣೇತ್ರ/Na po:n
@@ -72112,7 +72112,11 @@
 ದಸಮಾಹೆ/Ne po:n
 ದಸರ/Na po:n
 ದಸರಾ/Nv po:n
+ದಸರಾಕ್ಕೆ st:ದಸರಾ po:n is:+dat
 ದಸರಾದ st:ದಸರಾ po:n is:+gen
+ದಸರಾದಂತಹ st:ದಸರಾ po:n is:+like
+ದಸರಾದಂಥ st:ದಸರಾ po:n is:+like
+ದಸರಾದಂದು st:ದಸರಾ po:n is:+day
 ದಸರಾದಲ್ಲಿ/Px st:ದಸರಾ po:n is:+loc
 ದಸರಾದಿಂದ st:ದಸರಾ po:n is:+ins
 ದಸರಿ/Ne po:n
@@ -77535,7 +77539,7 @@
 ನಟಯ್ಸು/Vb po:v
 ನಟರಾಜ/Nm po:n
 ನಟರುದ್ರ/Na po:n
-ನಟವ/Na po:n
+ನಟವ/Nm po:n
 ನಟವರ/Na po:n
 ನಟವಿಗ/Na po:n
 ನಟಸೂತ್ರ/Na po:n
@@ -78197,7 +78201,7 @@
 ನರವಲಿ/Ne po:n
 ನರವಲು/Nu po:n
 ನರವಾನರ/Nm po:n
-ನರವಾಹ/Na po:n
+ನರವಾಹ/Nm po:n
 ನರವಾಹನ/Na po:n
 ನರವು/Nu po:n
 ನರವುಲಿ/Ne po:n
@@ -79867,7 +79871,7 @@
 ನಿಕೃಷ್ಟ/Aj po:adj
 ನಿಕೃಷ್ಟ/Na po:n
 ನಿಕೃಷ್ಟತೆ/Ne po:n
-ನಿಕೇತ/Nm po:n
+ನಿಕೇತ/Na po:n
 ನಿಕೇತನ/Na po:n
 ನಿಕೋಚ/Na po:n
 ನಿಕೋಚಕ/Na po:n
@@ -81815,7 +81819,7 @@
 ನಿವೇದ್ಯಂಗೊಟ್ಟಿತು st:ನಿವೇದ್ಯಂಗೊಡು po:v is:+past.3sn
 ನಿವೇದ್ಯಂಗೊಟ್ಟು/Vc st:ನಿವೇದ್ಯಂಗೊಡು po:v
 ನಿವೇದ್ಯಂಗೊಡು/Vr po:v
-ನಿವೇಶ/Nm po:n
+ನಿವೇಶ/Na po:n
 ನಿವೇಶಕ/Na po:n
 ನಿವೇಶಣ/Na po:n
 ನಿವೇಶನ/Na po:n
@@ -83456,7 +83460,7 @@
 ನೆಂಜು/Vb po:v
 ನೆಂಟ/Nm po:n
 ನೆಂಟತನ/Na po:n
-ನೆಂಟಸ್ತ/Na po:n
+ನೆಂಟಸ್ತ/Nm po:n
 ನೆಂಟಸ್ತನ/Na po:n
 ನೆಂಟಸ್ತಿಕೆ/Ne po:n
 ನೆಂಟಸ್ಥ/Na po:n
@@ -114707,7 +114711,7 @@
 ಯಾಚಿತ/Na po:n
 ಯಾಚಿತಕ/Na po:n
 ಯಾಚಿಸು/Vb po:v
-ಯಾಜ/Na po:n
+ಯಾಜ/Nm po:n
 ಯಾಜಕ/Nm po:n
 ಯಾಜನ/Na po:n
 ಯಾಜಮಾನ್ಯ/Na po:n
@@ -130192,7 +130196,7 @@
 ಸಧಾರ/Na po:n
 ಸಧಾರತನ/Na po:n
 ಸನ/Na po:n
-ಸನಂದ/Na po:n
+ಸನಂದ/Nm po:n
 ಸನಂದನ/Na po:n
 ಸನಕಿ/Ne po:n
 ಸನಗು/Nu po:n
@@ -141915,7 +141919,7 @@
 ಹುತಾಗ್ನಿ/Ne po:n
 ಹುತಾತ್ಮ/Nm po:n
 ಹುತಾತ್ಮತೆ/Ne po:n
-ಹುತಾಶ/Na po:n
+ಹುತಾಶ/Nm po:n
 ಹುತಾಶನ/Na po:n
 ಹುತಾಶನಕುಂಡ/Na po:n
 ಹುತಾಶರಸ/Na po:n
@@ -143071,7 +143075,7 @@
 ಹೆಬ್ಬೊತ್ತಗೆ/Ne po:n
 ಹೆಬ್ಬೊತ್ತಿಗೆ/Ne po:n
 ಹೆಬ್ಭೇರಿ/Ne po:n
-ಹೆಮ್ಮ/Na po:n
+ಹೆಮ್ಮ/Nm po:n
 ಹೆಮ್ಮಗ/Nm po:n
 ಹೆಮ್ಮಗಳು/Nu po:n
 ಹೆಮ್ಮಗಾರೆ/Ne po:n

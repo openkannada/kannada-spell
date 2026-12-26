@@ -102,11 +102,8 @@ const NOT_PEOPLE: &[&str] = &["ಯವ", "ಯಾದ", "ಗಿದ್ದ", "ಗಾ�
 /// word: ಕೊಟ್ಟರು is "they gave" and ನಗರ "city", not forms of ಕೊಟ್ಟ and ನಗ, "jewel".
 fn belongs_to_another_word(stem: &str, form: &str, draft: &Analyzer) -> bool {
     draft.analyze(form).iter().any(|a| {
-        a.lemma != stem
-            && (a.pos == "v"
-                || a.lemma
-                    .strip_prefix(stem)
-                    .is_some_and(|rest| rest.starts_with(['ನ', 'ರ'])))
+        let rest = a.lemma.strip_prefix(stem);
+        a.pos == "v" || rest.is_some_and(|rest| rest.starts_with(['ನ', 'ರ']))
     })
 }
 
@@ -120,7 +117,7 @@ fn uses<'a>(
     let counts = evidence.counts;
     let all = |form: &str| counts.get(form);
     let draft = match evidence.draft {
-        Some(draft) if Class::Noun(Declension::Boy).accepts(stem) && !alar.is_person() => draft,
+        Some(draft) if !alar.is_person() => draft,
         _ => return Box::new(all),
     };
     let is_persons = move |form: &str| {
@@ -350,7 +347,7 @@ fn build_with(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::alar::AlarDef;
+    use crate::alar::{AlarDef, follow_references};
 
     fn alar(word: &str, kinds: &[&str]) -> AlarEntry {
         AlarEntry {
@@ -362,6 +359,7 @@ mod tests {
                     text: String::new(),
                 })
                 .collect(),
+            ..AlarEntry::default()
         }
     }
 
@@ -542,7 +540,14 @@ mod tests {
             ("ಯವರಲ್ಲಿ", "ಅವರು"),
             ("ಪ್ರಕಾಶರು", "ಪ್ರಕಾಶ"),
             ("ಪ್ರಕಾಶವನ್ನು", "ಪ್ರಕಾಶ"),
+            ("ತ್ರಿಣಯನೇ", "ತ್ರಿಣಯ"),
+            ("ದಸರಾದ", "ದಸರಾ"),
             ("ದಸರಾದಲ್ಲಿ", "ದಸರಾ"),
+            ("ದಸರಾದಿಂದ", "ದಸರಾ"),
+            ("ದಸರಾಕ್ಕೆ", "ದಸರಾ"),
+            ("ದಸರಾದಂದು", "ದಸರಾ"),
+            ("ದಸರಾದಂತಹ", "ದಸರಾ"),
+            ("ದಸರಾದಂಥ", "ದಸರಾ"),
             ("ಉತ್ತರಾ", "ಉತ್ತರಾ"),
             ("ಅಂದರೇನು", "ಅನ್ನು"),
         ] {
@@ -734,10 +739,47 @@ mod tests {
         assert_eq!(declensions("ಕೊಟ್ಟ", bamboo, &[("ಕೊಟ್ಟರು", 500)]), [Tree]);
         let without_end = "having no end.";
         let with_own = |n| declensions("ಅನಂತ", without_end, &[("ಅನಂತರ", 900), ("ಅನಂತನು", n)]);
-        assert_eq!(with_own(MIN_PERSON), [Boy]);
-        assert_eq!(with_own(MIN_PERSON - 1), [Tree]);
+        assert_eq!(with_own(4), [Boy]);
+        assert_eq!(with_own(3), [Tree]);
         let monarch = "a male monarch.";
         assert_eq!(declensions("ನೃಪ", monarch, &[("ನೃಪರು", 1)]), [Boy]);
+        let with_other = |n| declensions("ಅನಂತ", without_end, &[("ಅನಂತರ", n), ("ಅನಂತನು", 1)]);
+        assert_eq!(with_other(9), [Boy]);
+        assert_eq!(with_other(10), [Tree]);
+    }
+
+    #[test]
+    fn people_keep_their_endings_when_another_word_has_them_too() {
+        let old = "an old, elderly or respectable, honourable man.";
+        for (word, meaning, form) in [
+            ("ಹೆಮ್ಮ", old, "ಹೆಮ್ಮನು"),
+            (
+                "ಅಂಗಮರ್ದ",
+                "(masc.) one whose work is giving massages.",
+                "ಅಂಗಮರ್ದನು",
+            ),
+            ("ನೆಂಟಸ್ತ", "= ನೆಂಟ - 1.", "ನೆಂಟಸ್ತರು"),
+        ] {
+            let built = |meaning: &str| {
+                let mut entries = [
+                    alar("ನೆಂಟ", &["noun"]),
+                    alar(word, &["noun"]),
+                    alar(form, &["noun"]),
+                ];
+                entries[0].defs[0].text = "a man connected by blood.".to_string();
+                entries[1].defs[0].text = meaning.to_string();
+                follow_references(&mut entries);
+                let mut counts = Counts::default();
+                counts.add(form.to_string(), 3);
+                build(&entries, Lexicon::from_entries([]), &counts).lexicon
+            };
+            let is_boy = |lexicon: Lexicon| {
+                let person = Class::Noun(Declension::Boy);
+                lexicon.get(word).iter().any(|e| e.class == person)
+            };
+            assert!(is_boy(built(meaning)), "{word}");
+            assert!(!is_boy(built("a stone.")), "{word}");
+        }
     }
 
     #[test]
