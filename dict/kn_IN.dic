@@ -1,4 +1,4 @@
-148611
+148902
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -10120,8 +10120,37 @@
 ಅರವಟ್ಟಿಗೆ/Ne po:n
 ಅರವಟ್ಟು/Nu po:n
 ಅರವಡ್ಡಗಿ/Ne po:n
+ಅರವತ್ತನಾಲ್ಕನೆಯ st:ಅರವತ್ತನಾಲ್ಕು po:num is:+ord
+ಅರವತ್ತನಾಲ್ಕನೇ st:ಅರವತ್ತನಾಲ್ಕು po:num is:+ord
+ಅರವತ್ತನಾಲ್ಕು/Nd po:num
+ಅರವತ್ತನೆಯ st:ಅರವತ್ತು po:num is:+ord
+ಅರವತ್ತನೇ st:ಅರವತ್ತು po:num is:+ord
+ಅರವತ್ತಮೂರನೆಯ st:ಅರವತ್ತಮೂರು po:num is:+ord
+ಅರವತ್ತಮೂರನೇ st:ಅರವತ್ತಮೂರು po:num is:+ord
+ಅರವತ್ತಮೂರು/Nd po:num
+ಅರವತ್ತಾರನೆಯ st:ಅರವತ್ತಾರು po:num is:+ord
+ಅರವತ್ತಾರನೇ st:ಅರವತ್ತಾರು po:num is:+ord
+ಅರವತ್ತಾರು/Nd po:num
 ಅರವತ್ತು/Aj po:adj
 ಅರವತ್ತು/Nd po:n
+ಅರವತ್ತೆಂಟನೆಯ st:ಅರವತ್ತೆಂಟು po:num is:+ord
+ಅರವತ್ತೆಂಟನೇ st:ಅರವತ್ತೆಂಟು po:num is:+ord
+ಅರವತ್ತೆಂಟು/Nd po:num
+ಅರವತ್ತೆರಡನೆಯ st:ಅರವತ್ತೆರಡು po:num is:+ord
+ಅರವತ್ತೆರಡನೇ st:ಅರವತ್ತೆರಡು po:num is:+ord
+ಅರವತ್ತೆರಡು/Nd po:num
+ಅರವತ್ತೇಳನೆಯ st:ಅರವತ್ತೇಳು po:num is:+ord
+ಅರವತ್ತೇಳನೇ st:ಅರವತ್ತೇಳು po:num is:+ord
+ಅರವತ್ತೇಳು/Nd po:num
+ಅರವತ್ತೈದನೆಯ st:ಅರವತ್ತೈದು po:num is:+ord
+ಅರವತ್ತೈದನೇ st:ಅರವತ್ತೈದು po:num is:+ord
+ಅರವತ್ತೈದು/Nd po:num
+ಅರವತ್ತೊಂದನೆಯ st:ಅರವತ್ತೊಂದು po:num is:+ord
+ಅರವತ್ತೊಂದನೇ st:ಅರವತ್ತೊಂದು po:num is:+ord
+ಅರವತ್ತೊಂದು/Nd po:num
+ಅರವತ್ತೊಂಬತ್ತನೆಯ st:ಅರವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಅರವತ್ತೊಂಬತ್ತನೇ st:ಅರವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಅರವತ್ತೊಂಬತ್ತು/Nd po:num
 ಅರವರಿಸು/Vb po:v
 ಅರವಲ/Na po:n
 ಅರವಸಿರು/Nu po:n
@@ -16528,6 +16557,8 @@
 ಆರನಾಳ/Na po:n
 ಆರನಾಳಕ/Na po:n
 ಆರನಾಳಾಂಬು/Nu po:n
+ಆರನೆಯ st:ಆರು po:num is:+ord
+ಆರನೇ st:ಆರು po:num is:+ord
 ಆರಪಾರ/Px po:adv
 ಆರಬ್ದ/Aj po:adj
 ಆರಭಟಿ/Ne po:n
@@ -16604,6 +16635,10 @@
 ಆರುಗೆಲಸ/Na po:n
 ಆರುಗೋಲು/Nu po:n
 ಆರುಣ್ಯ/Na po:n
+ಆರುನೂರ st:ಆರುನೂರು po:num
+ಆರುನೂರನೆಯ st:ಆರುನೂರು po:num is:+ord
+ಆರುನೂರನೇ st:ಆರುನೂರು po:num is:+ord
+ಆರುನೂರು/Nd po:num
 ಆರುಪಾರ/Px po:adv
 ಆರುಬಟಿ/Ne po:n
 ಆರುಬಟೆ/Ne po:n
@@ -19053,6 +19088,9 @@
 ಇನ್ನುಡಿ/Ne po:n
 ಇನ್ನುಣಿಸು/Nu po:n
 ಇನ್ನೂ st:ಇನ್ನು po:adv is:+also
+ಇನ್ನೂರ st:ಇನ್ನೂರು po:num
+ಇನ್ನೂರನೆಯ st:ಇನ್ನೂರು po:num is:+ord
+ಇನ್ನೂರನೇ st:ಇನ್ನೂರು po:num is:+ord
 ಇನ್ನೂರು/Aj po:adj
 ಇನ್ನೂರು/Nd po:n
 ಇನ್ನೆ/Ne po:n
@@ -19075,8 +19113,37 @@
 ಇಪ್ಪಣ/Na po:n
 ಇಪ್ಪತು/Aj po:adj
 ಇಪ್ಪತು/Nu po:n
+ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ st:ಇಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
+ಇಪ್ಪತ್ತನಾಲ್ಕನೇ st:ಇಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
+ಇಪ್ಪತ್ತನಾಲ್ಕು/Nd po:num
+ಇಪ್ಪತ್ತನೆಯ st:ಇಪ್ಪತ್ತು po:num is:+ord
+ಇಪ್ಪತ್ತನೇ st:ಇಪ್ಪತ್ತು po:num is:+ord
+ಇಪ್ಪತ್ತಮೂರನೆಯ st:ಇಪ್ಪತ್ತಮೂರು po:num is:+ord
+ಇಪ್ಪತ್ತಮೂರನೇ st:ಇಪ್ಪತ್ತಮೂರು po:num is:+ord
+ಇಪ್ಪತ್ತಮೂರು/Nd po:num
+ಇಪ್ಪತ್ತಾರನೆಯ st:ಇಪ್ಪತ್ತಾರು po:num is:+ord
+ಇಪ್ಪತ್ತಾರನೇ st:ಇಪ್ಪತ್ತಾರು po:num is:+ord
+ಇಪ್ಪತ್ತಾರು/Nd po:num
 ಇಪ್ಪತ್ತು/Aj po:adj
 ಇಪ್ಪತ್ತು/Nd po:n
+ಇಪ್ಪತ್ತೆಂಟನೆಯ st:ಇಪ್ಪತ್ತೆಂಟು po:num is:+ord
+ಇಪ್ಪತ್ತೆಂಟನೇ st:ಇಪ್ಪತ್ತೆಂಟು po:num is:+ord
+ಇಪ್ಪತ್ತೆಂಟು/Nd po:num
+ಇಪ್ಪತ್ತೆರಡನೆಯ st:ಇಪ್ಪತ್ತೆರಡು po:num is:+ord
+ಇಪ್ಪತ್ತೆರಡನೇ st:ಇಪ್ಪತ್ತೆರಡು po:num is:+ord
+ಇಪ್ಪತ್ತೆರಡು/Nd po:num
+ಇಪ್ಪತ್ತೇಳನೆಯ st:ಇಪ್ಪತ್ತೇಳು po:num is:+ord
+ಇಪ್ಪತ್ತೇಳನೇ st:ಇಪ್ಪತ್ತೇಳು po:num is:+ord
+ಇಪ್ಪತ್ತೇಳು/Nd po:num
+ಇಪ್ಪತ್ತೈದನೆಯ st:ಇಪ್ಪತ್ತೈದು po:num is:+ord
+ಇಪ್ಪತ್ತೈದನೇ st:ಇಪ್ಪತ್ತೈದು po:num is:+ord
+ಇಪ್ಪತ್ತೈದು/Nd po:num
+ಇಪ್ಪತ್ತೊಂದನೆಯ st:ಇಪ್ಪತ್ತೊಂದು po:num is:+ord
+ಇಪ್ಪತ್ತೊಂದನೇ st:ಇಪ್ಪತ್ತೊಂದು po:num is:+ord
+ಇಪ್ಪತ್ತೊಂದು/Nd po:num
+ಇಪ್ಪತ್ತೊಂಬತ್ತನೆಯ st:ಇಪ್ಪತ್ತೊಂಬತ್ತು po:num is:+ord
+ಇಪ್ಪತ್ತೊಂಬತ್ತನೇ st:ಇಪ್ಪತ್ತೊಂಬತ್ತು po:num is:+ord
+ಇಪ್ಪತ್ತೊಂಬತ್ತು/Nd po:num
 ಇಪ್ಪದರ/Na po:n
 ಇಪ್ಪಯಣ/Na po:n
 ಇಪ್ಪಲ/Na po:n
@@ -24471,7 +24538,13 @@
 ಎಂಟಡಿ/Ne po:n
 ಎಂಟಡಿಗ/Na po:n
 ಎಂಟಡಿವರಿಜ/Na po:n
+ಎಂಟನೆಯ st:ಎಂಟು po:num is:+ord
+ಎಂಟನೇ st:ಎಂಟು po:num is:+ord
 ಎಂಟು/Nd po:num
+ಎಂಟುನೂರ st:ಎಂಟುನೂರು po:num
+ಎಂಟುನೂರನೆಯ st:ಎಂಟುನೂರು po:num is:+ord
+ಎಂಟುನೂರನೇ st:ಎಂಟುನೂರು po:num is:+ord
+ಎಂಟುನೂರು/Nd po:num
 ಎಂಟುಹಿಟ್ಟು/Nu po:n
 ಎಂಟೆಡೆ/Ne po:n
 ಎಂಟೆದೆ/Ne po:n
@@ -24517,8 +24590,37 @@
 ಎಂಪಾಲಾಡಿಸು/Vb po:v
 ಎಂಬ/Px po:conj
 ಎಂಬ st:ಎನ್ನು po:v is:+rel.npst
+ಎಂಬತ್ತನಾಲ್ಕನೆಯ st:ಎಂಬತ್ತನಾಲ್ಕು po:num is:+ord
+ಎಂಬತ್ತನಾಲ್ಕನೇ st:ಎಂಬತ್ತನಾಲ್ಕು po:num is:+ord
+ಎಂಬತ್ತನಾಲ್ಕು/Nd po:num
+ಎಂಬತ್ತನೆಯ st:ಎಂಬತ್ತು po:num is:+ord
+ಎಂಬತ್ತನೇ st:ಎಂಬತ್ತು po:num is:+ord
+ಎಂಬತ್ತಮೂರನೆಯ st:ಎಂಬತ್ತಮೂರು po:num is:+ord
+ಎಂಬತ್ತಮೂರನೇ st:ಎಂಬತ್ತಮೂರು po:num is:+ord
+ಎಂಬತ್ತಮೂರು/Nd po:num
+ಎಂಬತ್ತಾರನೆಯ st:ಎಂಬತ್ತಾರು po:num is:+ord
+ಎಂಬತ್ತಾರನೇ st:ಎಂಬತ್ತಾರು po:num is:+ord
+ಎಂಬತ್ತಾರು/Nd po:num
 ಎಂಬತ್ತು/Aj po:adj
 ಎಂಬತ್ತು/Nd po:n
+ಎಂಬತ್ತೆಂಟನೆಯ st:ಎಂಬತ್ತೆಂಟು po:num is:+ord
+ಎಂಬತ್ತೆಂಟನೇ st:ಎಂಬತ್ತೆಂಟು po:num is:+ord
+ಎಂಬತ್ತೆಂಟು/Nd po:num
+ಎಂಬತ್ತೆರಡನೆಯ st:ಎಂಬತ್ತೆರಡು po:num is:+ord
+ಎಂಬತ್ತೆರಡನೇ st:ಎಂಬತ್ತೆರಡು po:num is:+ord
+ಎಂಬತ್ತೆರಡು/Nd po:num
+ಎಂಬತ್ತೇಳನೆಯ st:ಎಂಬತ್ತೇಳು po:num is:+ord
+ಎಂಬತ್ತೇಳನೇ st:ಎಂಬತ್ತೇಳು po:num is:+ord
+ಎಂಬತ್ತೇಳು/Nd po:num
+ಎಂಬತ್ತೈದನೆಯ st:ಎಂಬತ್ತೈದು po:num is:+ord
+ಎಂಬತ್ತೈದನೇ st:ಎಂಬತ್ತೈದು po:num is:+ord
+ಎಂಬತ್ತೈದು/Nd po:num
+ಎಂಬತ್ತೊಂದನೆಯ st:ಎಂಬತ್ತೊಂದು po:num is:+ord
+ಎಂಬತ್ತೊಂದನೇ st:ಎಂಬತ್ತೊಂದು po:num is:+ord
+ಎಂಬತ್ತೊಂದು/Nd po:num
+ಎಂಬತ್ತೊಂಬತ್ತನೆಯ st:ಎಂಬತ್ತೊಂಬತ್ತು po:num is:+ord
+ಎಂಬತ್ತೊಂಬತ್ತನೇ st:ಎಂಬತ್ತೊಂಬತ್ತು po:num is:+ord
+ಎಂಬತ್ತೊಂಬತ್ತು/Nd po:num
 ಎಂಬಲ/Na po:n
 ಎಂಬವನು/Np st:ಎನ್ನು po:v is:+ag.3sm
 ಎಂಬವರು/Np st:ಎನ್ನು po:v is:+ag.3p
@@ -25543,8 +25645,37 @@
 ಎನ್ನು/Vr po:v
 ಎನ್ನೆಬರ/Px po:adv
 ಎಪರತೊಪರ/Px po:adv
+ಎಪ್ಪತ್ತನಾಲ್ಕನೆಯ st:ಎಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
+ಎಪ್ಪತ್ತನಾಲ್ಕನೇ st:ಎಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
+ಎಪ್ಪತ್ತನಾಲ್ಕು/Nd po:num
+ಎಪ್ಪತ್ತನೆಯ st:ಎಪ್ಪತ್ತು po:num is:+ord
+ಎಪ್ಪತ್ತನೇ st:ಎಪ್ಪತ್ತು po:num is:+ord
+ಎಪ್ಪತ್ತಮೂರನೆಯ st:ಎಪ್ಪತ್ತಮೂರು po:num is:+ord
+ಎಪ್ಪತ್ತಮೂರನೇ st:ಎಪ್ಪತ್ತಮೂರು po:num is:+ord
+ಎಪ್ಪತ್ತಮೂರು/Nd po:num
+ಎಪ್ಪತ್ತಾರನೆಯ st:ಎಪ್ಪತ್ತಾರು po:num is:+ord
+ಎಪ್ಪತ್ತಾರನೇ st:ಎಪ್ಪತ್ತಾರು po:num is:+ord
+ಎಪ್ಪತ್ತಾರು/Nd po:num
 ಎಪ್ಪತ್ತು/Aj po:adj
 ಎಪ್ಪತ್ತು/Nd po:n
+ಎಪ್ಪತ್ತೆಂಟನೆಯ st:ಎಪ್ಪತ್ತೆಂಟು po:num is:+ord
+ಎಪ್ಪತ್ತೆಂಟನೇ st:ಎಪ್ಪತ್ತೆಂಟು po:num is:+ord
+ಎಪ್ಪತ್ತೆಂಟು/Nd po:num
+ಎಪ್ಪತ್ತೆರಡನೆಯ st:ಎಪ್ಪತ್ತೆರಡು po:num is:+ord
+ಎಪ್ಪತ್ತೆರಡನೇ st:ಎಪ್ಪತ್ತೆರಡು po:num is:+ord
+ಎಪ್ಪತ್ತೆರಡು/Nd po:num
+ಎಪ್ಪತ್ತೇಳನೆಯ st:ಎಪ್ಪತ್ತೇಳು po:num is:+ord
+ಎಪ್ಪತ್ತೇಳನೇ st:ಎಪ್ಪತ್ತೇಳು po:num is:+ord
+ಎಪ್ಪತ್ತೇಳು/Nd po:num
+ಎಪ್ಪತ್ತೈದನೆಯ st:ಎಪ್ಪತ್ತೈದು po:num is:+ord
+ಎಪ್ಪತ್ತೈದನೇ st:ಎಪ್ಪತ್ತೈದು po:num is:+ord
+ಎಪ್ಪತ್ತೈದು/Nd po:num
+ಎಪ್ಪತ್ತೊಂದನೆಯ st:ಎಪ್ಪತ್ತೊಂದು po:num is:+ord
+ಎಪ್ಪತ್ತೊಂದನೇ st:ಎಪ್ಪತ್ತೊಂದು po:num is:+ord
+ಎಪ್ಪತ್ತೊಂದು/Nd po:num
+ಎಪ್ಪತ್ತೊಂಬತ್ತನೆಯ st:ಎಪ್ಪತ್ತೊಂಬತ್ತು po:num is:+ord
+ಎಪ್ಪತ್ತೊಂಬತ್ತನೇ st:ಎಪ್ಪತ್ತೊಂಬತ್ತು po:num is:+ord
+ಎಪ್ಪತ್ತೊಂಬತ್ತು/Nd po:num
 ಎಪ್ಪಲಾನಿ/Ne po:n
 ಎಪ್ಪೆ/Ne po:n
 ಎಪ್ಪೆಬೀಳು/Vb po:v
@@ -26910,6 +27041,8 @@
 ಏಳಕ್ಕಿ/Ne po:n
 ಏಳಗ/Na po:n
 ಏಳಡಿ/Ne po:n
+ಏಳನೆಯ st:ಏಳು po:num is:+ord
+ಏಳನೇ st:ಏಳು po:num is:+ord
 ಏಳಾಗಂಧ/Na po:n
 ಏಳಾಲ/Na po:n
 ಏಳಾವನ/Na po:n
@@ -26928,6 +27061,10 @@
 ಏಳಿಸು/Vb po:v
 ಏಳು/Nd po:num
 ಏಳು/Vr po:v
+ಏಳುನೂರ st:ಏಳುನೂರು po:num
+ಏಳುನೂರನೆಯ st:ಏಳುನೂರು po:num is:+ord
+ಏಳುನೂರನೇ st:ಏಳುನೂರು po:num is:+ord
+ಏಳುನೂರು/Nd po:num
 ಏಳುಬೆಸನ/Na po:n
 ಏಳುಹ/Na po:n
 ಏಳೆ/Ne po:n
@@ -27085,6 +27222,8 @@
 ಐತ್ವ/Na po:n
 ಐದಂಬ/Na po:n
 ಐದಂಬು/Nu po:n
+ಐದನೆಯ st:ಐದು po:num is:+ord
+ಐದನೇ st:ಐದು po:num is:+ord
 ಐದಲರ್ಗೋಲು/Nu po:n
 ಐದಲೆಯ/Na po:n
 ಐದಳ/Na po:n
@@ -27112,6 +27251,9 @@
 ಐನುಜಮಾ/Nv po:n
 ಐನುಜಮೆ/Ne po:n
 ಐನುತಾಳಿ/Ne po:n
+ಐನೂರ st:ಐನೂರು po:num
+ಐನೂರನೆಯ st:ಐನೂರು po:num is:+ord
+ಐನೂರನೇ st:ಐನೂರು po:num is:+ord
 ಐನೂರು/Aj po:adj
 ಐನೂರು/Nd po:n
 ಐನ್ po:adj
@@ -27179,8 +27321,37 @@
 ಐವಡಿಗಣೆಯ/Na po:n
 ಐವಡಿಸು/Vb po:v
 ಐವಣ್ಣ/Na po:n
+ಐವತ್ತನಾಲ್ಕನೆಯ st:ಐವತ್ತನಾಲ್ಕು po:num is:+ord
+ಐವತ್ತನಾಲ್ಕನೇ st:ಐವತ್ತನಾಲ್ಕು po:num is:+ord
+ಐವತ್ತನಾಲ್ಕು/Nd po:num
+ಐವತ್ತನೆಯ st:ಐವತ್ತು po:num is:+ord
+ಐವತ್ತನೇ st:ಐವತ್ತು po:num is:+ord
+ಐವತ್ತಮೂರನೆಯ st:ಐವತ್ತಮೂರು po:num is:+ord
+ಐವತ್ತಮೂರನೇ st:ಐವತ್ತಮೂರು po:num is:+ord
+ಐವತ್ತಮೂರು/Nd po:num
+ಐವತ್ತಾರನೆಯ st:ಐವತ್ತಾರು po:num is:+ord
+ಐವತ್ತಾರನೇ st:ಐವತ್ತಾರು po:num is:+ord
+ಐವತ್ತಾರು/Nd po:num
 ಐವತ್ತು/Aj po:adj
 ಐವತ್ತು/Nd po:n
+ಐವತ್ತೆಂಟನೆಯ st:ಐವತ್ತೆಂಟು po:num is:+ord
+ಐವತ್ತೆಂಟನೇ st:ಐವತ್ತೆಂಟು po:num is:+ord
+ಐವತ್ತೆಂಟು/Nd po:num
+ಐವತ್ತೆರಡನೆಯ st:ಐವತ್ತೆರಡು po:num is:+ord
+ಐವತ್ತೆರಡನೇ st:ಐವತ್ತೆರಡು po:num is:+ord
+ಐವತ್ತೆರಡು/Nd po:num
+ಐವತ್ತೇಳನೆಯ st:ಐವತ್ತೇಳು po:num is:+ord
+ಐವತ್ತೇಳನೇ st:ಐವತ್ತೇಳು po:num is:+ord
+ಐವತ್ತೇಳು/Nd po:num
+ಐವತ್ತೈದನೆಯ st:ಐವತ್ತೈದು po:num is:+ord
+ಐವತ್ತೈದನೇ st:ಐವತ್ತೈದು po:num is:+ord
+ಐವತ್ತೈದು/Nd po:num
+ಐವತ್ತೊಂದನೆಯ st:ಐವತ್ತೊಂದು po:num is:+ord
+ಐವತ್ತೊಂದನೇ st:ಐವತ್ತೊಂದು po:num is:+ord
+ಐವತ್ತೊಂದು/Nd po:num
+ಐವತ್ತೊಂಬತ್ತನೆಯ st:ಐವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಐವತ್ತೊಂಬತ್ತನೇ st:ಐವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಐವತ್ತೊಂಬತ್ತು/Nd po:num
 ಐವರು/Nu po:n
 ಐವರ್/Nl po:n
 ಐವಾಯ/Na po:n
@@ -27292,10 +27463,16 @@
 ಒಂದೆಸೆ/Ne po:n
 ಒಂಬತು/Aj po:adj
 ಒಂಬತು/Nu po:n
+ಒಂಬತ್ತನೆಯ st:ಒಂಬತ್ತು po:num is:+ord
+ಒಂಬತ್ತನೇ st:ಒಂಬತ್ತು po:num is:+ord
 ಒಂಬತ್ತು/Nd po:num
 ಒಂಬಯ್ನೂರು/Aj po:adj
 ಒಂಬಯ್ನೂರು/Nu po:n
 ಒಂಬು/Vb po:v
+ಒಂಬೈನೂರ st:ಒಂಬೈನೂರು po:num
+ಒಂಬೈನೂರನೆಯ st:ಒಂಬೈನೂರು po:num is:+ord
+ಒಂಬೈನೂರನೇ st:ಒಂಬೈನೂರು po:num is:+ord
+ಒಂಬೈನೂರು/Nd po:num
 ಒಂಭತ್ತು/Aj po:adj
 ಒಂಭತ್ತು/Nd po:n
 ಒಂಭೈನೂರು/Aj po:adj
@@ -71612,8 +71789,37 @@
 ತೊಂಪೆ/Ne po:n
 ತೊಂಬತು/Aj po:adj
 ತೊಂಬತು/Nu po:n
+ತೊಂಬತ್ತನಾಲ್ಕನೆಯ st:ತೊಂಬತ್ತನಾಲ್ಕು po:num is:+ord
+ತೊಂಬತ್ತನಾಲ್ಕನೇ st:ತೊಂಬತ್ತನಾಲ್ಕು po:num is:+ord
+ತೊಂಬತ್ತನಾಲ್ಕು/Nd po:num
+ತೊಂಬತ್ತನೆಯ st:ತೊಂಬತ್ತು po:num is:+ord
+ತೊಂಬತ್ತನೇ st:ತೊಂಬತ್ತು po:num is:+ord
+ತೊಂಬತ್ತಮೂರನೆಯ st:ತೊಂಬತ್ತಮೂರು po:num is:+ord
+ತೊಂಬತ್ತಮೂರನೇ st:ತೊಂಬತ್ತಮೂರು po:num is:+ord
+ತೊಂಬತ್ತಮೂರು/Nd po:num
+ತೊಂಬತ್ತಾರನೆಯ st:ತೊಂಬತ್ತಾರು po:num is:+ord
+ತೊಂಬತ್ತಾರನೇ st:ತೊಂಬತ್ತಾರು po:num is:+ord
+ತೊಂಬತ್ತಾರು/Nd po:num
 ತೊಂಬತ್ತು/Aj po:adj
 ತೊಂಬತ್ತು/Nd po:n
+ತೊಂಬತ್ತೆಂಟನೆಯ st:ತೊಂಬತ್ತೆಂಟು po:num is:+ord
+ತೊಂಬತ್ತೆಂಟನೇ st:ತೊಂಬತ್ತೆಂಟು po:num is:+ord
+ತೊಂಬತ್ತೆಂಟು/Nd po:num
+ತೊಂಬತ್ತೆರಡನೆಯ st:ತೊಂಬತ್ತೆರಡು po:num is:+ord
+ತೊಂಬತ್ತೆರಡನೇ st:ತೊಂಬತ್ತೆರಡು po:num is:+ord
+ತೊಂಬತ್ತೆರಡು/Nd po:num
+ತೊಂಬತ್ತೇಳನೆಯ st:ತೊಂಬತ್ತೇಳು po:num is:+ord
+ತೊಂಬತ್ತೇಳನೇ st:ತೊಂಬತ್ತೇಳು po:num is:+ord
+ತೊಂಬತ್ತೇಳು/Nd po:num
+ತೊಂಬತ್ತೈದನೆಯ st:ತೊಂಬತ್ತೈದು po:num is:+ord
+ತೊಂಬತ್ತೈದನೇ st:ತೊಂಬತ್ತೈದು po:num is:+ord
+ತೊಂಬತ್ತೈದು/Nd po:num
+ತೊಂಬತ್ತೊಂದನೆಯ st:ತೊಂಬತ್ತೊಂದು po:num is:+ord
+ತೊಂಬತ್ತೊಂದನೇ st:ತೊಂಬತ್ತೊಂದು po:num is:+ord
+ತೊಂಬತ್ತೊಂದು/Nd po:num
+ತೊಂಬತ್ತೊಂಬತ್ತನೆಯ st:ತೊಂಬತ್ತೊಂಬತ್ತು po:num is:+ord
+ತೊಂಬತ್ತೊಂಬತ್ತನೇ st:ತೊಂಬತ್ತೊಂಬತ್ತು po:num is:+ord
+ತೊಂಬತ್ತೊಂಬತ್ತು/Nd po:num
 ತೊಂಬರೆ/Ne po:n
 ತೊಂಬಲ/Na po:n
 ತೊಂಬಲು/Nu po:n
@@ -80287,8 +80493,37 @@
 ನಲಗು/Vb po:v
 ನಲದ/Na po:n
 ನಲಮೀನ/Na po:n
+ನಲವತ್ತನಾಲ್ಕನೆಯ st:ನಲವತ್ತನಾಲ್ಕು po:num is:+ord
+ನಲವತ್ತನಾಲ್ಕನೇ st:ನಲವತ್ತನಾಲ್ಕು po:num is:+ord
+ನಲವತ್ತನಾಲ್ಕು/Nd po:num
+ನಲವತ್ತನೆಯ st:ನಲವತ್ತು po:num is:+ord
+ನಲವತ್ತನೇ st:ನಲವತ್ತು po:num is:+ord
+ನಲವತ್ತಮೂರನೆಯ st:ನಲವತ್ತಮೂರು po:num is:+ord
+ನಲವತ್ತಮೂರನೇ st:ನಲವತ್ತಮೂರು po:num is:+ord
+ನಲವತ್ತಮೂರು/Nd po:num
+ನಲವತ್ತಾರನೆಯ st:ನಲವತ್ತಾರು po:num is:+ord
+ನಲವತ್ತಾರನೇ st:ನಲವತ್ತಾರು po:num is:+ord
+ನಲವತ್ತಾರು/Nd po:num
 ನಲವತ್ತು/Aj po:adj
 ನಲವತ್ತು/Nd po:n
+ನಲವತ್ತೆಂಟನೆಯ st:ನಲವತ್ತೆಂಟು po:num is:+ord
+ನಲವತ್ತೆಂಟನೇ st:ನಲವತ್ತೆಂಟು po:num is:+ord
+ನಲವತ್ತೆಂಟು/Nd po:num
+ನಲವತ್ತೆರಡನೆಯ st:ನಲವತ್ತೆರಡು po:num is:+ord
+ನಲವತ್ತೆರಡನೇ st:ನಲವತ್ತೆರಡು po:num is:+ord
+ನಲವತ್ತೆರಡು/Nd po:num
+ನಲವತ್ತೇಳನೆಯ st:ನಲವತ್ತೇಳು po:num is:+ord
+ನಲವತ್ತೇಳನೇ st:ನಲವತ್ತೇಳು po:num is:+ord
+ನಲವತ್ತೇಳು/Nd po:num
+ನಲವತ್ತೈದನೆಯ st:ನಲವತ್ತೈದು po:num is:+ord
+ನಲವತ್ತೈದನೇ st:ನಲವತ್ತೈದು po:num is:+ord
+ನಲವತ್ತೈದು/Nd po:num
+ನಲವತ್ತೊಂದನೆಯ st:ನಲವತ್ತೊಂದು po:num is:+ord
+ನಲವತ್ತೊಂದನೇ st:ನಲವತ್ತೊಂದು po:num is:+ord
+ನಲವತ್ತೊಂದು/Nd po:num
+ನಲವತ್ತೊಂಬತ್ತನೆಯ st:ನಲವತ್ತೊಂಬತ್ತು po:num is:+ord
+ನಲವತ್ತೊಂಬತ್ತನೇ st:ನಲವತ್ತೊಂಬತ್ತು po:num is:+ord
+ನಲವತ್ತೊಂಬತ್ತು/Nd po:num
 ನಲವರಕೆ/Ne po:n
 ನಲವರಿ/Vb po:v
 ನಲವರಿಕೆ/Ne po:n
@@ -81135,6 +81370,9 @@
 ನಾನಾಲಿಂಗ/Na po:n
 ನಾನಾವಚನ/Na po:n
 ನಾನು/Aj po:pron
+ನಾನೂರ st:ನಾನೂರು po:num
+ನಾನೂರನೆಯ st:ನಾನೂರು po:num is:+ord
+ನಾನೂರನೇ st:ನಾನೂರು po:num is:+ord
 ನಾನೂರು/Aj po:adj
 ನಾನೂರು/Nd po:n
 ನಾನೆತ/Na po:n
@@ -81503,9 +81741,8 @@
 ನಾಲುಸಾಸಿರ/Na po:n
 ನಾಲೆ/Ne po:n
 ನಾಲ್ po:adj
-ನಾಲ್ಕನೆಯ/Aj po:adj
-ನಾಲ್ಕನೆಯ/Na po:n
-ನಾಲ್ಕನೇ/Aj po:adj
+ನಾಲ್ಕನೆಯ st:ನಾಲ್ಕು po:num is:+ord
+ನಾಲ್ಕನೇ st:ನಾಲ್ಕು po:num is:+ord
 ನಾಲ್ಕು/Nd po:num
 ನಾಲ್ಛಾಸಿರ/Aj po:adj
 ನಾಲ್ಛಾಸಿರ/Na po:n
@@ -85478,6 +85715,8 @@
 ನೂಪುರ/Na po:n
 ನೂಪುರಪಾದ/Na po:n
 ನೂರಡಿ/Ne po:n
+ನೂರನೆಯ st:ನೂರು po:num is:+ord
+ನೂರನೇ st:ನೂರು po:num is:+ord
 ನೂರು/Nd po:num
 ನೂರುಕಾಲ/Na po:n
 ನೂರುಮಡಿ/Aj po:adj
@@ -114243,6 +114482,9 @@
 ಮುನ್ನುಡಿ/Ne po:n
 ಮುನ್ನುಲಿ/Ne po:n
 ಮುನ್ನೂಕು/Vb po:v
+ಮುನ್ನೂರ st:ಮುನ್ನೂರು po:num
+ಮುನ್ನೂರನೆಯ st:ಮುನ್ನೂರು po:num is:+ord
+ಮುನ್ನೂರನೇ st:ಮುನ್ನೂರು po:num is:+ord
 ಮುನ್ನೂರು/Aj po:adj
 ಮುನ್ನೂರು/Nd po:n
 ಮುನ್ನೆಗಪು/Vb po:v
@@ -115366,8 +115608,37 @@
 ಮೂವಡಿ/Ne po:n
 ಮೂವಡಿನಾಡು/Nu po:n
 ಮೂವಡಿಸು/Vb po:v
+ಮೂವತ್ತನಾಲ್ಕನೆಯ st:ಮೂವತ್ತನಾಲ್ಕು po:num is:+ord
+ಮೂವತ್ತನಾಲ್ಕನೇ st:ಮೂವತ್ತನಾಲ್ಕು po:num is:+ord
+ಮೂವತ್ತನಾಲ್ಕು/Nd po:num
+ಮೂವತ್ತನೆಯ st:ಮೂವತ್ತು po:num is:+ord
+ಮೂವತ್ತನೇ st:ಮೂವತ್ತು po:num is:+ord
+ಮೂವತ್ತಮೂರನೆಯ st:ಮೂವತ್ತಮೂರು po:num is:+ord
+ಮೂವತ್ತಮೂರನೇ st:ಮೂವತ್ತಮೂರು po:num is:+ord
+ಮೂವತ್ತಮೂರು/Nd po:num
+ಮೂವತ್ತಾರನೆಯ st:ಮೂವತ್ತಾರು po:num is:+ord
+ಮೂವತ್ತಾರನೇ st:ಮೂವತ್ತಾರು po:num is:+ord
+ಮೂವತ್ತಾರು/Nd po:num
 ಮೂವತ್ತು/Aj po:adj
 ಮೂವತ್ತು/Nd po:n
+ಮೂವತ್ತೆಂಟನೆಯ st:ಮೂವತ್ತೆಂಟು po:num is:+ord
+ಮೂವತ್ತೆಂಟನೇ st:ಮೂವತ್ತೆಂಟು po:num is:+ord
+ಮೂವತ್ತೆಂಟು/Nd po:num
+ಮೂವತ್ತೆರಡನೆಯ st:ಮೂವತ್ತೆರಡು po:num is:+ord
+ಮೂವತ್ತೆರಡನೇ st:ಮೂವತ್ತೆರಡು po:num is:+ord
+ಮೂವತ್ತೆರಡು/Nd po:num
+ಮೂವತ್ತೇಳನೆಯ st:ಮೂವತ್ತೇಳು po:num is:+ord
+ಮೂವತ್ತೇಳನೇ st:ಮೂವತ್ತೇಳು po:num is:+ord
+ಮೂವತ್ತೇಳು/Nd po:num
+ಮೂವತ್ತೈದನೆಯ st:ಮೂವತ್ತೈದು po:num is:+ord
+ಮೂವತ್ತೈದನೇ st:ಮೂವತ್ತೈದು po:num is:+ord
+ಮೂವತ್ತೈದು/Nd po:num
+ಮೂವತ್ತೊಂದನೆಯ st:ಮೂವತ್ತೊಂದು po:num is:+ord
+ಮೂವತ್ತೊಂದನೇ st:ಮೂವತ್ತೊಂದು po:num is:+ord
+ಮೂವತ್ತೊಂದು/Nd po:num
+ಮೂವತ್ತೊಂಬತ್ತನೆಯ st:ಮೂವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಮೂವತ್ತೊಂಬತ್ತನೇ st:ಮೂವತ್ತೊಂಬತ್ತು po:num is:+ord
+ಮೂವತ್ತೊಂಬತ್ತು/Nd po:num
 ಮೂವರು/Nu po:n
 ಮೂವಳಸು/Nu po:n
 ಮೂವಳಸು/Vb po:v
@@ -142890,6 +143161,8 @@
 ಹತ್ತಗಟ್ಟು/Vb po:v
 ಹತ್ತಗಡೆ/Ne po:n
 ಹತ್ತಡಿ/Ne po:n
+ಹತ್ತನೆಯ st:ಹತ್ತು po:num is:+ord
+ಹತ್ತನೇ st:ಹತ್ತು po:num is:+ord
 ಹತ್ತರ/Aj po:adj
 ಹತ್ತರ/Px po:adv
 ಹತ್ತರ/Na po:n
@@ -142930,6 +143203,8 @@
 ಹತ್ತೆಗಟ್ಟು/Vb po:v
 ಹತ್ತೆವಿಡಿ/Vb po:v
 ಹತ್ತೆಹಿಡಿ/Vb po:v
+ಹತ್ತೊಂಬತ್ತನೆಯ st:ಹತ್ತೊಂಬತ್ತು po:num is:+ord
+ಹತ್ತೊಂಬತ್ತನೇ st:ಹತ್ತೊಂಬತ್ತು po:num is:+ord
 ಹತ್ತೊಂಬತ್ತು/Aj po:adj
 ಹತ್ತೊಂಬತ್ತು/Nd po:n
 ಹತ್ಯ/Na po:n
@@ -143013,21 +143288,33 @@
 ಹದಿನಯ್ದು/Nu po:n
 ಹದಿನಾಕು/Aj po:adj
 ಹದಿನಾಕು/Nu po:n
+ಹದಿನಾರನೆಯ st:ಹದಿನಾರು po:num is:+ord
+ಹದಿನಾರನೇ st:ಹದಿನಾರು po:num is:+ord
 ಹದಿನಾರು/Aj po:adj
 ಹದಿನಾರು/Nd po:n
+ಹದಿನಾಲ್ಕನೆಯ st:ಹದಿನಾಲ್ಕು po:num is:+ord
+ಹದಿನಾಲ್ಕನೇ st:ಹದಿನಾಲ್ಕು po:num is:+ord
 ಹದಿನಾಲ್ಕು/Aj po:adj
 ಹದಿನಾಲ್ಕು/Nd po:n
+ಹದಿನೆಂಟನೆಯ st:ಹದಿನೆಂಟು po:num is:+ord
+ಹದಿನೆಂಟನೇ st:ಹದಿನೆಂಟು po:num is:+ord
 ಹದಿನೆಂಟಿ/Ne po:n
 ಹದಿನೆಂಟು/Aj po:adj
 ಹದಿನೆಂಟು/Nd po:n
 ಹದಿನೆರಡು/Aj po:adj
 ಹದಿನೆರಡು/Nu po:n
+ಹದಿನೇಳನೆಯ st:ಹದಿನೇಳು po:num is:+ord
+ಹದಿನೇಳನೇ st:ಹದಿನೇಳು po:num is:+ord
 ಹದಿನೇಳು/Aj po:adj
 ಹದಿನೇಳು/Nd po:n
+ಹದಿನೈದನೆಯ st:ಹದಿನೈದು po:num is:+ord
+ಹದಿನೈದನೇ st:ಹದಿನೈದು po:num is:+ord
 ಹದಿನೈದು/Aj po:adj
 ಹದಿನೈದು/Nd po:n
 ಹದಿಬತೆ/Ne po:n
 ಹದಿಬದೆ/Ne po:n
+ಹದಿಮೂರನೆಯ st:ಹದಿಮೂರು po:num is:+ord
+ಹದಿಮೂರನೇ st:ಹದಿಮೂರು po:num is:+ord
 ಹದಿಮೂರು/Aj po:adj
 ಹದಿಮೂರು/Nd po:n
 ಹದಿರಾಟ/Na po:n
@@ -143141,9 +143428,13 @@
 ಹನ್ನಿಬ್ಬರು/Nu po:n
 ಹನ್ನಿರ್ಕಯಿ/Ne po:n
 ಹನ್ನುಸಿಗ/Na po:n
+ಹನ್ನೆರಡನೆಯ st:ಹನ್ನೆರಡು po:num is:+ord
+ಹನ್ನೆರಡನೇ st:ಹನ್ನೆರಡು po:num is:+ord
 ಹನ್ನೆರಡು/Aj po:adj
 ಹನ್ನೆರಡು/Nd po:n
 ಹನ್ನೆಸೆಣಬು/Nu po:n
+ಹನ್ನೊಂದನೆಯ st:ಹನ್ನೊಂದು po:num is:+ord
+ಹನ್ನೊಂದನೇ st:ಹನ್ನೊಂದು po:num is:+ord
 ಹನ್ನೊಂದು/Nd po:n
 ಹಪ/Na po:n
 ಹಪತಾಪ/Na po:n

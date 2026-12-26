@@ -270,8 +270,8 @@ pub fn build(alar: &[AlarEntry], closed: Lexicon, counts: &Counts) -> Built {
 mod tests {
     use super::*;
     use crate::alar::AlarDef;
-    use kannada_morph::Lexicon;
     use kannada_morph::noun::Declension;
+    use kannada_morph::{Analyzer, Lexicon};
 
     fn alar(word: &str, kinds: &[&str]) -> AlarEntry {
         AlarEntry {
@@ -349,7 +349,6 @@ mod tests {
     #[test]
     fn lexicon_entries_of_an_irregular_verb_accept_all_its_forms() {
         use kannada_morph::verb::irregular_verb_forms;
-        use kannada_morph::{Analyzer, Lexicon};
         for root in ["ಬರು", "ಇರು", "ಎನ್ನು", "ಒಳಗೊಳ್ಳು", "ಕಲಿ"]
         {
             let stems = irregular_stems(root).unwrap();
@@ -375,7 +374,7 @@ mod tests {
         let stems: Vec<&str> = lexicon.entries().iter().map(|e| e.stem.as_str()).collect();
         assert_eq!(stems.len(), 2);
         assert!(stems.contains(&"ತಹಶೀಲ್ದಾರ್"));
-        let analyzer = kannada_morph::Analyzer::new(lexicon);
+        let analyzer = Analyzer::new(lexicon);
         assert!(analyzer.accepts("ತಹಶೀಲ್ದಾರ್") && analyzer.accepts("ತಹಸೀಲ್ದಾರ್"));
     }
 
@@ -406,14 +405,62 @@ mod tests {
         );
     }
 
-    #[test]
-    fn closed_class_pronouns_take_only_their_own_forms() {
+    fn closed_class() -> Analyzer {
         let text = std::fs::read_to_string(concat!(
             env!("CARGO_MANIFEST_DIR"),
             "/../../data/closed-class.tsv"
         ))
         .unwrap();
-        let analyzer = kannada_morph::Analyzer::new(Lexicon::parse(&text).unwrap());
+        Analyzer::new(Lexicon::parse(&text).unwrap())
+    }
+
+    #[test]
+    fn number_words_to_99_and_their_ordinals_are_closed_class() {
+        const TENS: &[&str] = &[
+            "ಇಪ್ಪತ್ತ",
+            "ಮೂವತ್ತ",
+            "ನಲವತ್ತ",
+            "ಐವತ್ತ",
+            "ಅರವತ್ತ",
+            "ಎಪ್ಪತ್ತ",
+            "ಎಂಬತ್ತ",
+            "ತೊಂಬತ್ತ",
+        ];
+        const UNITS: &[&str] = &[
+            "ೊಂದು",
+            "ೆರಡು",
+            "ಮೂರು",
+            "ನಾಲ್ಕು",
+            "ೈದು",
+            "ಾರು",
+            "ೇಳು",
+            "ೆಂಟು",
+            "ೊಂಬತ್ತು",
+        ];
+        let analyzer = closed_class();
+        for word in TENS
+            .iter()
+            .flat_map(|t| UNITS.iter().map(move |u| format!("{t}{u}")))
+        {
+            let stem = word.strip_suffix('ು').unwrap();
+            for form in [
+                word.clone(),
+                format!("{stem}ರಲ್ಲಿ"),
+                format!("{stem}ನೇ"),
+                format!("{stem}ನೆಯ"),
+            ] {
+                assert!(analyzer.accepts(&form), "{form}");
+            }
+        }
+        for form in ["ಒಂಬೈನೂರು", "ಒಂಬೈನೂರ", "ಏಳನೇ", "ನೂರನೇ"]
+        {
+            assert!(analyzer.accepts(form), "{form}");
+        }
+    }
+
+    #[test]
+    fn closed_class_pronouns_take_only_their_own_forms() {
+        let analyzer = closed_class();
         for good in [
             "ನಾನಾಗಿ",
             "ತಾನಾಗಿಯೇ",

@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- Number words from 21 to 99 and the hundreds, with their case forms and ordinals (ಅರವತ್ತನಾಲ್ಕು, ಇಪ್ಪತ್ತೈದರಂದು, ಐವತ್ತೊಂದನೇ), as Unicode CLDR spells them. 59 of the 72 compound numbers were marked as mistakes.
+- `kspell induce` learns verbs as well as names: ಸಕ್ರಿಯಗೊಳಿಸು, ಚಿತ್ರೀಕರಿಸು and ಪ್ರದರ್ಶನಗೊಳ್ಳು, in all their forms, from their use in Kannada Wikipedia.
 - Written grammar the paradigms lacked: the progressive of the passive, of ಕೊಳ್ಳು and of the copula (ಬಳಸಲಾಗುತ್ತಿದೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ, ಮಳೆಯಾಗುತ್ತಿದೆ), "is about to" (ಮಾಡಲಿದೆ, ಮಾಡಲಿದ್ದಾರೆ), "can" and "cannot" in every person (ಮಾಡಬಲ್ಲರು, ಮಾಡಲಾರೆ), endings on a finite verb (ಮಾಡುತ್ತೀರಾ, ಮಾಡುತ್ತಾರೆಯೇ, ಮಾಡಿದರಂತೆ, ಮಾಡುತ್ತಾರೆಂದು), and ಇರು in every person after a question word (ಹೇಗಿದ್ದೀರಿ, ಎಲ್ಲಿದ್ದಾರೆ).
 - `data/spelling-variants.tsv` now names the standard spelling of each pair. Both spellings are core words, and misspellings of either, such as ತಹಸಿಲ್ದಾರ್ and ತಹಶಿಲ್ದಾರ್, get the standard ತಹಶೀಲ್ದಾರ್ as the first suggestion through whole-word `REP` rules.
 - `dict/kn_IN-government`, an add-on of office titles, scheme names, loanwords and other words of Karnataka government writing, induced from 774 government publications (CC BY 4.0). Both packages carry it. `kspell corpus --documents` reads a folder of documents, and `kspell induce` gained `--documents`, `--reference` and `--dropped-signs` to keep font conversion damage and misspellings out.
