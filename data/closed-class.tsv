@@ -3,7 +3,7 @@
 # Pronouns, numerals, determiners and function words, written for this project.
 # Columns: form, class flag, lemma, part of speech, tags. See docs/tags.md.
 # Np and Nd stems decline (ಅವನು: ಅವನನ್ನು, ಅವನಿಗೆ, ಅವನ). Aj forms take the copula and clitics (ನಾನಾಗಿ),
-# Px forms take ಊ and ಏ, and Fx forms take nothing. A stem listed here replaces Alar's entries for it.
+# Px forms take ಊ and ಏ, Pq forms also ಇರು and the copula (ಹೇಗಿದ್ದೀರಿ, ಏನಾಗಿದೆ), and Fx forms take nothing. A stem listed here replaces Alar's entries for it.
 ಅವನು	Np	ಅವನು	pron
 ಅವಳು	Np	ಅವಳು	pron
 ಅವರು	Np	ಅವರು	pron
@@ -11,10 +11,11 @@
 ಇವಳು	Np	ಇವಳು	pron
 ಇವರು	Np	ಇವರು	pron
 ಯಾರು	Np	ಯಾರು	pron
+ಯಾರು	Pq	ಯಾರು	pron
 ಅದು	Nd	ಅದು	pron
 ಇದು	Nd	ಇದು	pron
 ಯಾವುದು	Nd	ಯಾವುದು	pron
-ಏನು	Px	ಏನು	pron
+ಏನು	Pq	ಏನು	pron
 ಏನನ್ನು	Px	ಏನು	pron	+acc
 ಏಕೆ	Px	ಏನು	pron	+dat
 ಏತಕ್ಕೆ	Px	ಏನು	pron	+dat
@@ -128,9 +129,9 @@
 ಕುರಿತು	Px	ಕುರಿತು	postp
 ವರೆಗೆ	Px	ವರೆಗೆ	postp
 ತನಕ	Px	ತನಕ	postp
-ಇಲ್ಲಿ	Px	ಇಲ್ಲಿ	adv
-ಅಲ್ಲಿ	Px	ಅಲ್ಲಿ	adv
-ಎಲ್ಲಿ	Px	ಎಲ್ಲಿ	adv
+ಇಲ್ಲಿ	Pq	ಇಲ್ಲಿ	adv
+ಅಲ್ಲಿ	Pq	ಅಲ್ಲಿ	adv
+ಎಲ್ಲಿ	Pq	ಎಲ್ಲಿ	adv
 ಇಲ್ಲಿನ	Fx	ಇಲ್ಲಿ	adv	+attr
 ಅಲ್ಲಿನ	Fx	ಅಲ್ಲಿ	adv	+attr
 ಈಗ	Fx	ಈಗ	adv
@@ -139,9 +140,9 @@
 ಆಗಲೂ	Fx	ಆಗ	adv	+also
 ಯಾವಾಗ	Fx	ಯಾವಾಗ	adv
 ಯಾವಾಗಲೂ	Fx	ಯಾವಾಗ	adv	+also
-ಹೇಗೆ	Px	ಹೇಗೆ	adv
-ಹಾಗೆ	Px	ಹಾಗೆ	adv
-ಹೀಗೆ	Px	ಹೀಗೆ	adv
+ಹೇಗೆ	Pq	ಹೇಗೆ	adv
+ಹಾಗೆ	Pq	ಹಾಗೆ	adv
+ಹೀಗೆ	Pq	ಹೀಗೆ	adv
 ಇನ್ನು	Px	ಇನ್ನು	adv
 ಇನ್ನೂ	Fx	ಇನ್ನು	adv	+also
 ಮತ್ತೆ	Px	ಮತ್ತೆ	adv

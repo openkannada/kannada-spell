@@ -9,7 +9,7 @@ use kannada_morph::class::Class;
 use kannada_morph::classify::{choose, choose_attested};
 use kannada_morph::lexicon::{Entry, Lexicon};
 use kannada_morph::script::{ANUSVARA, VIRAMA, akshara_count, is_kannada_word, normalize};
-use kannada_morph::verb::{IRREGULAR_VERBS, Stems, irregular_stems};
+use kannada_morph::verb::{IRREGULAR_VERBS, Stems, irregular_listed_forms, irregular_stems};
 
 use crate::alar::AlarEntry;
 use crate::counts::Counts;
@@ -67,14 +67,9 @@ pub fn irregular_entries(verb: &Stems) -> Vec<Entry> {
             .map(|p| with_lemma(p, Class::VerbParticiple, "")),
     );
     entries.extend(
-        verb.past_3sn
+        irregular_listed_forms(verb)
             .iter()
-            .map(|p| with_lemma(p, Class::Fixed, "+past.3sn")),
-    );
-    entries.extend(
-        verb.extra
-            .iter()
-            .map(|(form, tags)| with_lemma(form, Class::Fixed, tags)),
+            .map(|f| with_lemma(&f.text, Class::Fixed, &f.tags)),
     );
     entries.extend(
         verb.nouns
