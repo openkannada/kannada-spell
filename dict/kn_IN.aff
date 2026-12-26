@@ -12197,7 +12197,7 @@ SFX Pq ೆ ಿವೆ ೆ is:|ಇರು+v+pres.3pn
 SFX Pq ೆ ಿವೆಯೇ ೆ is:|ಇರು+v+pres.3pn+emph
 
 # Verb
-SFX Vb Y 25503
+SFX Vb Y 25783
 SFX Vb 0 ತ್ತ ು is:+simul
 SFX Vb 0 ತ್ತದಂತೆ ು is:+npst.3sn+hearsay
 SFX Vb 0 ತ್ತದಾ ು is:+npst.3sn+q
@@ -12638,7 +12638,10 @@ SFX Vb 0 ತ್ತಿರಬಹುದಾ ು is:+simul|ಇರು+v+perm+q
 SFX Vb 0 ತ್ತಿರಬಹುದಾಗಿ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ತ್ತಿರಬಹುದಾಗಿತ್ತು ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬಹುದಾಗಿದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ತ್ತಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬಹುದಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ತ್ತಿರಬಹುದಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬಹುದಾದ ು is:+simul|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ತ್ತಿರಬಹುದಾದರೂ ು is:+simul|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ತ್ತಿರಬಹುದಾದರೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cond
@@ -12648,6 +12651,7 @@ SFX Vb 0 ತ್ತಿರಬಹುದಿದೆ ು is:+simul|ಇರು+v+perm|ಇ
 SFX Vb 0 ತ್ತಿರಬಹುದಿರುವ ು is:+simul|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ತ್ತಿರಬಹುದು ು is:+simul|ಇರು+v+perm
 SFX Vb 0 ತ್ತಿರಬಹುದೂ ು is:+simul|ಇರು+v+perm+also
+SFX Vb 0 ತ್ತಿರಬಹುದೆಂದರೆ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ತ್ತಿರಬಹುದೆಂದು ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ತ್ತಿರಬಹುದೆಂದೂ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ತ್ತಿರಬಹುದೆಂಬ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -12660,7 +12664,10 @@ SFX Vb 0 ತ್ತಿರಬಾರದಾ ು is:+simul|ಇರು+v+proh+q
 SFX Vb 0 ತ್ತಿರಬಾರದಾಗಿ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ತ್ತಿರಬಾರದಾಗಿತ್ತು ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬಾರದಾಗಿದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ತ್ತಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬಾರದಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ತ್ತಿರಬಾರದಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬಾರದಾದ ು is:+simul|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ತ್ತಿರಬಾರದಾದರೂ ು is:+simul|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ತ್ತಿರಬಾರದಾದರೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cond
@@ -12670,6 +12677,7 @@ SFX Vb 0 ತ್ತಿರಬಾರದಿದೆ ು is:+simul|ಇರು+v+proh|ಇ
 SFX Vb 0 ತ್ತಿರಬಾರದಿರುವ ು is:+simul|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ತ್ತಿರಬಾರದು ು is:+simul|ಇರು+v+proh
 SFX Vb 0 ತ್ತಿರಬಾರದೂ ು is:+simul|ಇರು+v+proh+also
+SFX Vb 0 ತ್ತಿರಬಾರದೆಂದರೆ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ತ್ತಿರಬಾರದೆಂದು ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ತ್ತಿರಬಾರದೆಂದೂ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ತ್ತಿರಬಾರದೆಂಬ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -12682,7 +12690,10 @@ SFX Vb 0 ತ್ತಿರಬೇಕಾ ು is:+simul|ಇರು+v+deb+q
 SFX Vb 0 ತ್ತಿರಬೇಕಾಗಿ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ತ್ತಿರಬೇಕಾಗಿತ್ತು ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬೇಕಾಗಿದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ತ್ತಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬೇಕಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ತ್ತಿರಬೇಕಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ತ್ತಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ತ್ತಿರಬೇಕಾದ ು is:+simul|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ತ್ತಿರಬೇಕಾದರೂ ು is:+simul|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ತ್ತಿರಬೇಕಾದರೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cond
@@ -12692,6 +12703,7 @@ SFX Vb 0 ತ್ತಿರಬೇಕಿದೆ ು is:+simul|ಇರು+v+deb|ಇರ�
 SFX Vb 0 ತ್ತಿರಬೇಕಿರುವ ು is:+simul|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ತ್ತಿರಬೇಕು ು is:+simul|ಇರು+v+deb
 SFX Vb 0 ತ್ತಿರಬೇಕೂ ು is:+simul|ಇರು+v+deb+also
+SFX Vb 0 ತ್ತಿರಬೇಕೆಂದರೆ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ತ್ತಿರಬೇಕೆಂದು ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ತ್ತಿರಬೇಕೆಂದೂ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ತ್ತಿರಬೇಕೆಂಬ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -13032,6 +13044,8 @@ SFX Vb 0 ತ್ತಿರುವುದಿಲ್ಲವೇ ು is:+simul|ಇರು+v
 SFX Vb 0 ತ್ತಿರುವುದಿಲ್ಲವೋ ು is:+simul|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ತ್ತಿರುವುದು ು is:+simul|ಇರು+v+vn
 SFX Vb 0 ತ್ತಿರುವುದೂ ು is:+simul|ಇರು+v+vn+also
+SFX Vb 0 ತ್ತಿರುವುದೆಂದು ು is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ತ್ತಿರುವುದೆಂದೂ ು is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ತ್ತಿರುವುದೇ ು is:+simul|ಇರು+v+vn+emph
 SFX Vb 0 ತ್ತಿರುವುವು ು is:+simul|ಇರು+v+fut.3pn
 SFX Vb 0 ತ್ತಿರುವೆ ು is:+simul|ಇರು+v+fut.1s
@@ -14719,7 +14733,10 @@ SFX Vb 0 ದಿರಬಹುದಾ [ಿೆ] is:+cp|ಇರು+v+perm+q
 SFX Vb 0 ದಿರಬಹುದಾಗಿ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ದಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ದಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬಹುದಾದ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ದಿರಬಹುದಾದರೂ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ದಿರಬಹುದಾದರೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -14729,6 +14746,7 @@ SFX Vb 0 ದಿರಬಹುದಿದೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಇರ�
 SFX Vb 0 ದಿರಬಹುದಿರುವ [ಿೆ] is:+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ದಿರಬಹುದು [ಿೆ] is:+cp|ಇರು+v+perm
 SFX Vb 0 ದಿರಬಹುದೂ [ಿೆ] is:+cp|ಇರು+v+perm+also
+SFX Vb 0 ದಿರಬಹುದೆಂದರೆ [ಿೆ] is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ದಿರಬಹುದೆಂದು [ಿೆ] is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ದಿರಬಹುದೆಂದೂ [ಿೆ] is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದಿರಬಹುದೆಂಬ [ಿೆ] is:+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -14741,7 +14759,10 @@ SFX Vb 0 ದಿರಬಾರದಾ [ಿೆ] is:+cp|ಇರು+v+proh+q
 SFX Vb 0 ದಿರಬಾರದಾಗಿ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ದಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ದಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬಾರದಾದ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ದಿರಬಾರದಾದರೂ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ದಿರಬಾರದಾದರೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -14751,6 +14772,7 @@ SFX Vb 0 ದಿರಬಾರದಿದೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಇರ�
 SFX Vb 0 ದಿರಬಾರದಿರುವ [ಿೆ] is:+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ದಿರಬಾರದು [ಿೆ] is:+cp|ಇರು+v+proh
 SFX Vb 0 ದಿರಬಾರದೂ [ಿೆ] is:+cp|ಇರು+v+proh+also
+SFX Vb 0 ದಿರಬಾರದೆಂದರೆ [ಿೆ] is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ದಿರಬಾರದೆಂದು [ಿೆ] is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ದಿರಬಾರದೆಂದೂ [ಿೆ] is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದಿರಬಾರದೆಂಬ [ಿೆ] is:+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -14763,7 +14785,10 @@ SFX Vb 0 ದಿರಬೇಕಾ [ಿೆ] is:+cp|ಇರು+v+deb+q
 SFX Vb 0 ದಿರಬೇಕಾಗಿ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ದಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ದಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದಿರಬೇಕಾದ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ದಿರಬೇಕಾದರೂ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ದಿರಬೇಕಾದರೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -14773,6 +14798,7 @@ SFX Vb 0 ದಿರಬೇಕಿದೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಇರು+v
 SFX Vb 0 ದಿರಬೇಕಿರುವ [ಿೆ] is:+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ದಿರಬೇಕು [ಿೆ] is:+cp|ಇರು+v+deb
 SFX Vb 0 ದಿರಬೇಕೂ [ಿೆ] is:+cp|ಇರು+v+deb+also
+SFX Vb 0 ದಿರಬೇಕೆಂದರೆ [ಿೆ] is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ದಿರಬೇಕೆಂದು [ಿೆ] is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ದಿರಬೇಕೆಂದೂ [ಿೆ] is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದಿರಬೇಕೆಂಬ [ಿೆ] is:+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -15115,6 +15141,8 @@ SFX Vb 0 ದಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+cp|ಇರು+v+nps
 SFX Vb 0 ದಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+cp|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ದಿರುವುದು [ಿೆ] is:+cp|ಇರು+v+vn
 SFX Vb 0 ದಿರುವುದೂ [ಿೆ] is:+cp|ಇರು+v+vn+also
+SFX Vb 0 ದಿರುವುದೆಂದು [ಿೆ] is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ದಿರುವುದೆಂದೂ [ಿೆ] is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದಿರುವುದೇ [ಿೆ] is:+cp|ಇರು+v+vn+emph
 SFX Vb 0 ದಿರುವುವು [ಿೆ] is:+cp|ಇರು+v+fut.3pn
 SFX Vb 0 ದಿರುವೆ [ಿೆ] is:+cp|ಇರು+v+fut.1s
@@ -15716,7 +15744,10 @@ SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾ [ಿೆ] is:+cp|ಕೊಳ್ಳ
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -15726,6 +15757,7 @@ SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಿದೆ [ಿೆ] is:+cp|ಕೊಳ
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm+also
+SFX Vb 0 ದುಕೊಂಡಿರಬಹುದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಂಡಿರಬಹುದೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -15738,7 +15770,10 @@ SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾ [ಿೆ] is:+cp|ಕೊಳ್ಳ
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -15748,6 +15783,7 @@ SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಿದೆ [ಿೆ] is:+cp|ಕೊಳ
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh+also
+SFX Vb 0 ದುಕೊಂಡಿರಬಾರದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಂಡಿರಬಾರದೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -15760,7 +15796,10 @@ SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾ [ಿೆ] is:+cp|ಕೊಳ್ಳು
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -15770,6 +15809,7 @@ SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಿದೆ [ಿೆ] is:+cp|ಕೊಳ್
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb+also
+SFX Vb 0 ದುಕೊಂಡಿರಬೇಕೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಂಡಿರಬೇಕೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -16112,6 +16152,8 @@ SFX Vb 0 ದುಕೊಂಡಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+cp|
 SFX Vb 0 ದುಕೊಂಡಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ದುಕೊಂಡಿರುವುದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn
 SFX Vb 0 ದುಕೊಂಡಿರುವುದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+also
+SFX Vb 0 ದುಕೊಂಡಿರುವುದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಕೊಂಡಿರುವುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಂಡಿರುವುದೇ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+emph
 SFX Vb 0 ದುಕೊಂಡಿರುವುವು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.3pn
 SFX Vb 0 ದುಕೊಂಡಿರುವೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.1s
@@ -16487,7 +16529,10 @@ SFX Vb 0 ದುಕೊಡಬಹುದಾ [ಿೆ] is:+cp|ಕೊಡು+v+perm+q
 SFX Vb 0 ದುಕೊಡಬಹುದಾಗಿ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಡಬಹುದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬಹುದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಡಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಡಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬಹುದಾದ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಡಬಹುದಾದರೂ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಡಬಹುದಾದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cond
@@ -16497,6 +16542,7 @@ SFX Vb 0 ದುಕೊಡಬಹುದಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+per
 SFX Vb 0 ದುಕೊಡಬಹುದಿರುವ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಡಬಹುದು [ಿೆ] is:+cp|ಕೊಡು+v+perm
 SFX Vb 0 ದುಕೊಡಬಹುದೂ [ಿೆ] is:+cp|ಕೊಡು+v+perm+also
+SFX Vb 0 ದುಕೊಡಬಹುದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಡಬಹುದೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಡಬಹುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಡಬಹುದೆಂಬ [ಿೆ] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -16509,7 +16555,10 @@ SFX Vb 0 ದುಕೊಡಬಾರದಾ [ಿೆ] is:+cp|ಕೊಡು+v+proh+q
 SFX Vb 0 ದುಕೊಡಬಾರದಾಗಿ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಡಬಾರದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬಾರದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಡಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಡಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬಾರದಾದ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಡಬಾರದಾದರೂ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಡಬಾರದಾದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cond
@@ -16519,6 +16568,7 @@ SFX Vb 0 ದುಕೊಡಬಾರದಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+pro
 SFX Vb 0 ದುಕೊಡಬಾರದಿರುವ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಡಬಾರದು [ಿೆ] is:+cp|ಕೊಡು+v+proh
 SFX Vb 0 ದುಕೊಡಬಾರದೂ [ಿೆ] is:+cp|ಕೊಡು+v+proh+also
+SFX Vb 0 ದುಕೊಡಬಾರದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಡಬಾರದೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಡಬಾರದೆಂದೂ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಡಬಾರದೆಂಬ [ಿೆ] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -16531,7 +16581,10 @@ SFX Vb 0 ದುಕೊಡಬೇಕಾ [ಿೆ] is:+cp|ಕೊಡು+v+deb+q
 SFX Vb 0 ದುಕೊಡಬೇಕಾಗಿ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಡಬೇಕಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬೇಕಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಡಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಡಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಡಬೇಕಾದ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಡಬೇಕಾದರೂ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಡಬೇಕಾದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cond
@@ -16541,6 +16594,7 @@ SFX Vb 0 ದುಕೊಡಬೇಕಿದೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|�
 SFX Vb 0 ದುಕೊಡಬೇಕಿರುವ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಡಬೇಕು [ಿೆ] is:+cp|ಕೊಡು+v+deb
 SFX Vb 0 ದುಕೊಡಬೇಕೂ [ಿೆ] is:+cp|ಕೊಡು+v+deb+also
+SFX Vb 0 ದುಕೊಡಬೇಕೆಂದರೆ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಡಬೇಕೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಡಬೇಕೆಂದೂ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಡಬೇಕೆಂಬ [ಿೆ] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -16881,6 +16935,8 @@ SFX Vb 0 ದುಕೊಡುವುದಿಲ್ಲವೇ [ಿೆ] is:+cp|ಕೊಡ
 SFX Vb 0 ದುಕೊಡುವುದಿಲ್ಲವೋ [ಿೆ] is:+cp|ಕೊಡು+v+npst.neg+doubt
 SFX Vb 0 ದುಕೊಡುವುದು [ಿೆ] is:+cp|ಕೊಡು+v+vn
 SFX Vb 0 ದುಕೊಡುವುದೂ [ಿೆ] is:+cp|ಕೊಡು+v+vn+also
+SFX Vb 0 ದುಕೊಡುವುದೆಂದು [ಿೆ] is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಕೊಡುವುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಡುವುದೇ [ಿೆ] is:+cp|ಕೊಡು+v+vn+emph
 SFX Vb 0 ದುಕೊಡುವುವು [ಿೆ] is:+cp|ಕೊಡು+v+fut.3pn
 SFX Vb 0 ದುಕೊಡುವೆ [ಿೆ] is:+cp|ಕೊಡು+v+fut.1s
@@ -16914,7 +16970,10 @@ SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾ [ಿೆ] is:+cp|ಕೊಳ್ಳು
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cond
@@ -16924,6 +16983,7 @@ SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಿದೆ [ಿೆ] is:+cp|ಕೊಳ್
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm+also
+SFX Vb 0 ದುಕೊಳ್ಳಬಹುದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಳ್ಳಬಹುದೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+rel.npst
@@ -16936,7 +16996,10 @@ SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾ [ಿೆ] is:+cp|ಕೊಳ್ಳು
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cond
@@ -16946,6 +17009,7 @@ SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಿದೆ [ಿೆ] is:+cp|ಕೊಳ್
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh+also
+SFX Vb 0 ದುಕೊಳ್ಳಬಾರದೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಳ್ಳಬಾರದೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+rel.npst
@@ -16958,7 +17022,10 @@ SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗಿ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾದ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾದರೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಾದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cond
@@ -16968,6 +17035,7 @@ SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಿದೆ [ಿೆ] is:+cp|ಕೊಳ್ಳ
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕಿರುವ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb+also
+SFX Vb 0 ದುಕೊಳ್ಳಬೇಕೆಂದರೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಳ್ಳಬೇಕೆಂಬ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+rel.npst
@@ -17559,6 +17627,8 @@ SFX Vb 0 ದುಕೊಳ್ಳುವುದಿಲ್ಲವೇ [ಿೆ] is:+cp|ಕ
 SFX Vb 0 ದುಕೊಳ್ಳುವುದಿಲ್ಲವೋ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+npst.neg+doubt
 SFX Vb 0 ದುಕೊಳ್ಳುವುದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+vn
 SFX Vb 0 ದುಕೊಳ್ಳುವುದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+vn+also
+SFX Vb 0 ದುಕೊಳ್ಳುವುದೆಂದು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಕೊಳ್ಳುವುದೆಂದೂ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಕೊಳ್ಳುವುದೇ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+vn+emph
 SFX Vb 0 ದುಕೊಳ್ಳುವುವು [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+fut.3pn
 SFX Vb 0 ದುಕೊಳ್ಳುವೆ [ಿೆ] is:+cp|ಕೊಳ್ಳು+v+fut.1s
@@ -18149,7 +18219,10 @@ SFX Vb 0 ದುಬಿಡಬಹುದಾ [ಿೆ] is:+cp|ಬಿಡು+v+perm+q
 SFX Vb 0 ದುಬಿಡಬಹುದಾಗಿ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ದುಬಿಡಬಹುದಾಗಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬಹುದಾಗಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಬಿಡಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಬಿಡಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬಹುದಾದ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ದುಬಿಡಬಹುದಾದರೂ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ದುಬಿಡಬಹುದಾದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cond
@@ -18159,6 +18232,7 @@ SFX Vb 0 ದುಬಿಡಬಹುದಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+per
 SFX Vb 0 ದುಬಿಡಬಹುದಿರುವ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ದುಬಿಡಬಹುದು [ಿೆ] is:+cp|ಬಿಡು+v+perm
 SFX Vb 0 ದುಬಿಡಬಹುದೂ [ಿೆ] is:+cp|ಬಿಡು+v+perm+also
+SFX Vb 0 ದುಬಿಡಬಹುದೆಂದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಬಿಡಬಹುದೆಂದು [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಬಿಡಬಹುದೆಂದೂ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಬಿಡಬಹುದೆಂಬ [ಿೆ] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -18171,7 +18245,10 @@ SFX Vb 0 ದುಬಿಡಬಾರದಾ [ಿೆ] is:+cp|ಬಿಡು+v+proh+q
 SFX Vb 0 ದುಬಿಡಬಾರದಾಗಿ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ದುಬಿಡಬಾರದಾಗಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬಾರದಾಗಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಬಿಡಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಬಿಡಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬಾರದಾದ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ದುಬಿಡಬಾರದಾದರೂ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ದುಬಿಡಬಾರದಾದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cond
@@ -18181,6 +18258,7 @@ SFX Vb 0 ದುಬಿಡಬಾರದಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+pro
 SFX Vb 0 ದುಬಿಡಬಾರದಿರುವ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ದುಬಿಡಬಾರದು [ಿೆ] is:+cp|ಬಿಡು+v+proh
 SFX Vb 0 ದುಬಿಡಬಾರದೂ [ಿೆ] is:+cp|ಬಿಡು+v+proh+also
+SFX Vb 0 ದುಬಿಡಬಾರದೆಂದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಬಿಡಬಾರದೆಂದು [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಬಿಡಬಾರದೆಂದೂ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಬಿಡಬಾರದೆಂಬ [ಿೆ] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -18193,7 +18271,10 @@ SFX Vb 0 ದುಬಿಡಬೇಕಾ [ಿೆ] is:+cp|ಬಿಡು+v+deb+q
 SFX Vb 0 ದುಬಿಡಬೇಕಾಗಿ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ದುಬಿಡಬೇಕಾಗಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬೇಕಾಗಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ದುಬಿಡಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ದುಬಿಡಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ದುಬಿಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ದುಬಿಡಬೇಕಾದ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ದುಬಿಡಬೇಕಾದರೂ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ದುಬಿಡಬೇಕಾದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cond
@@ -18203,6 +18284,7 @@ SFX Vb 0 ದುಬಿಡಬೇಕಿದೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|�
 SFX Vb 0 ದುಬಿಡಬೇಕಿರುವ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ದುಬಿಡಬೇಕು [ಿೆ] is:+cp|ಬಿಡು+v+deb
 SFX Vb 0 ದುಬಿಡಬೇಕೂ [ಿೆ] is:+cp|ಬಿಡು+v+deb+also
+SFX Vb 0 ದುಬಿಡಬೇಕೆಂದರೆ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ದುಬಿಡಬೇಕೆಂದು [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ದುಬಿಡಬೇಕೆಂದೂ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಬಿಡಬೇಕೆಂಬ [ಿೆ] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -18543,6 +18625,8 @@ SFX Vb 0 ದುಬಿಡುವುದಿಲ್ಲವೇ [ಿೆ] is:+cp|ಬಿಡ
 SFX Vb 0 ದುಬಿಡುವುದಿಲ್ಲವೋ [ಿೆ] is:+cp|ಬಿಡು+v+npst.neg+doubt
 SFX Vb 0 ದುಬಿಡುವುದು [ಿೆ] is:+cp|ಬಿಡು+v+vn
 SFX Vb 0 ದುಬಿಡುವುದೂ [ಿೆ] is:+cp|ಬಿಡು+v+vn+also
+SFX Vb 0 ದುಬಿಡುವುದೆಂದು [ಿೆ] is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ದುಬಿಡುವುದೆಂದೂ [ಿೆ] is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ದುಬಿಡುವುದೇ [ಿೆ] is:+cp|ಬಿಡು+v+vn+emph
 SFX Vb 0 ದುಬಿಡುವುವು [ಿೆ] is:+cp|ಬಿಡು+v+fut.3pn
 SFX Vb 0 ದುಬಿಡುವೆ [ಿೆ] is:+cp|ಬಿಡು+v+fut.1s
@@ -19806,7 +19890,10 @@ SFX Vb 0 ಯಲಾಗಬಹುದಾ [ಿೆ] is:+pass|ಆಗು+v+perm+q
 SFX Vb 0 ಯಲಾಗಬಹುದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬಹುದಾದ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಬಹುದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಬಹುದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cond
@@ -19816,6 +19903,7 @@ SFX Vb 0 ಯಲಾಗಬಹುದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|�
 SFX Vb 0 ಯಲಾಗಬಹುದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಬಹುದು [ಿೆ] is:+pass|ಆಗು+v+perm
 SFX Vb 0 ಯಲಾಗಬಹುದೂ [ಿೆ] is:+pass|ಆಗು+v+perm+also
+SFX Vb 0 ಯಲಾಗಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಬಹುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಬಹುದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+rel.npst
@@ -19828,7 +19916,10 @@ SFX Vb 0 ಯಲಾಗಬಾರದಾ [ಿೆ] is:+pass|ಆಗು+v+proh+q
 SFX Vb 0 ಯಲಾಗಬಾರದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬಾರದಾದ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಬಾರದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಬಾರದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cond
@@ -19838,6 +19929,7 @@ SFX Vb 0 ಯಲಾಗಬಾರದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|�
 SFX Vb 0 ಯಲಾಗಬಾರದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಬಾರದು [ಿೆ] is:+pass|ಆಗು+v+proh
 SFX Vb 0 ಯಲಾಗಬಾರದೂ [ಿೆ] is:+pass|ಆಗು+v+proh+also
+SFX Vb 0 ಯಲಾಗಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಬಾರದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಬಾರದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+rel.npst
@@ -19850,7 +19942,10 @@ SFX Vb 0 ಯಲಾಗಬೇಕಾ [ಿೆ] is:+pass|ಆಗು+v+deb+q
 SFX Vb 0 ಯಲಾಗಬೇಕಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಬೇಕಾದ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಬೇಕಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಬೇಕಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cond
@@ -19860,6 +19955,7 @@ SFX Vb 0 ಯಲಾಗಬೇಕಿದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಇರ
 SFX Vb 0 ಯಲಾಗಬೇಕಿರುವ [ಿೆ] is:+pass|ಆಗು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಬೇಕು [ಿೆ] is:+pass|ಆಗು+v+deb
 SFX Vb 0 ಯಲಾಗಬೇಕೂ [ಿೆ] is:+pass|ಆಗು+v+deb+also
+SFX Vb 0 ಯಲಾಗಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಬೇಕೆಂದು [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಬೇಕೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+rel.npst
@@ -20410,7 +20506,10 @@ SFX Vb 0 ಯಲಾಗಿರಬಹುದಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -20420,6 +20519,7 @@ SFX Vb 0 ಯಲಾಗಿರಬಹುದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+c
 SFX Vb 0 ಯಲಾಗಿರಬಹುದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಿರಬಹುದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm
 SFX Vb 0 ಯಲಾಗಿರಬಹುದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm+also
+SFX Vb 0 ಯಲಾಗಿರಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಿರಬಹುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಿರಬಹುದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -20432,7 +20532,10 @@ SFX Vb 0 ಯಲಾಗಿರಬಾರದಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -20442,6 +20545,7 @@ SFX Vb 0 ಯಲಾಗಿರಬಾರದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+c
 SFX Vb 0 ಯಲಾಗಿರಬಾರದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಿರಬಾರದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh
 SFX Vb 0 ಯಲಾಗಿರಬಾರದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh+also
+SFX Vb 0 ಯಲಾಗಿರಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಿರಬಾರದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಿರಬಾರದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -20454,7 +20558,10 @@ SFX Vb 0 ಯಲಾಗಿರಬೇಕಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರ�
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲಾಗಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -20464,6 +20571,7 @@ SFX Vb 0 ಯಲಾಗಿರಬೇಕಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|�
 SFX Vb 0 ಯಲಾಗಿರಬೇಕಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲಾಗಿರಬೇಕು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb
 SFX Vb 0 ಯಲಾಗಿರಬೇಕೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb+also
+SFX Vb 0 ಯಲಾಗಿರಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲಾಗಿರಬೇಕೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲಾಗಿರಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಿರಬೇಕೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -20805,6 +20913,8 @@ SFX Vb 0 ಯಲಾಗಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಆ�
 SFX Vb 0 ಯಲಾಗಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ಯಲಾಗಿರುವುದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn
 SFX Vb 0 ಯಲಾಗಿರುವುದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn+also
+SFX Vb 0 ಯಲಾಗಿರುವುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲಾಗಿರುವುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗಿರುವುದೇ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn+emph
 SFX Vb 0 ಯಲಾಗಿರುವುವು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+fut.3pn
 SFX Vb 0 ಯಲಾಗಿರುವೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+fut.1s
@@ -21246,6 +21356,8 @@ SFX Vb 0 ಯಲಾಗುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಆಗು+
 SFX Vb 0 ಯಲಾಗುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಆಗು+v+npst.neg+doubt
 SFX Vb 0 ಯಲಾಗುವುದು [ಿೆ] is:+pass|ಆಗು+v+vn
 SFX Vb 0 ಯಲಾಗುವುದೂ [ಿೆ] is:+pass|ಆಗು+v+vn+also
+SFX Vb 0 ಯಲಾಗುವುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲಾಗುವುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲಾಗುವುದೇ [ಿೆ] is:+pass|ಆಗು+v+vn+emph
 SFX Vb 0 ಯಲಾಗುವುವು [ಿೆ] is:+pass|ಆಗು+v+fut.3pn
 SFX Vb 0 ಯಲಾಗುವೆ [ಿೆ] is:+pass|ಆಗು+v+fut.1s
@@ -22237,7 +22349,10 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾ [ಿೆ] is:+pass|ಪಡು+
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -22247,6 +22362,7 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಿದೆ [ಿೆ] is:+pass|ಪ�
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm+also
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -22259,7 +22375,10 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾ [ಿೆ] is:+pass|ಪಡು+
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -22269,6 +22388,7 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಿದೆ [ಿೆ] is:+pass|ಪ�
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh+also
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -22281,7 +22401,10 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾ [ಿೆ] is:+pass|ಪಡು+v+c
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -22291,6 +22414,7 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಿದೆ [ಿೆ] is:+pass|ಪಡ�
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb+also
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -22633,6 +22757,8 @@ SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn+also
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುದೇ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn+emph
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವುವು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+fut.3pn
 SFX Vb 0 ಯಲ್ಪಟ್ಟಿರುವೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+fut.1s
@@ -22754,7 +22880,10 @@ SFX Vb 0 ಯಲ್ಪಡಬಹುದಾ [ಿೆ] is:+pass|ಪಡು+v+perm+q
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾದ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cond
@@ -22764,6 +22893,7 @@ SFX Vb 0 ಯಲ್ಪಡಬಹುದಿದೆ [ಿೆ] is:+pass|ಪಡು+v+perm
 SFX Vb 0 ಯಲ್ಪಡಬಹುದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಡಬಹುದು [ಿೆ] is:+pass|ಪಡು+v+perm
 SFX Vb 0 ಯಲ್ಪಡಬಹುದೂ [ಿೆ] is:+pass|ಪಡು+v+perm+also
+SFX Vb 0 ಯಲ್ಪಡಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಡಬಹುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಡಬಹುದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -22776,7 +22906,10 @@ SFX Vb 0 ಯಲ್ಪಡಬಾರದಾ [ಿೆ] is:+pass|ಪಡು+v+proh+q
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾದ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cond
@@ -22786,6 +22919,7 @@ SFX Vb 0 ಯಲ್ಪಡಬಾರದಿದೆ [ಿೆ] is:+pass|ಪಡು+v+proh
 SFX Vb 0 ಯಲ್ಪಡಬಾರದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಡಬಾರದು [ಿೆ] is:+pass|ಪಡು+v+proh
 SFX Vb 0 ಯಲ್ಪಡಬಾರದೂ [ಿೆ] is:+pass|ಪಡು+v+proh+also
+SFX Vb 0 ಯಲ್ಪಡಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಡಬಾರದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಡಬಾರದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -22798,7 +22932,10 @@ SFX Vb 0 ಯಲ್ಪಡಬೇಕಾ [ಿೆ] is:+pass|ಪಡು+v+deb+q
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯಲ್ಪಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾದ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cond
@@ -22808,6 +22945,7 @@ SFX Vb 0 ಯಲ್ಪಡಬೇಕಿದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಇ
 SFX Vb 0 ಯಲ್ಪಡಬೇಕಿರುವ [ಿೆ] is:+pass|ಪಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ಯಲ್ಪಡಬೇಕು [ಿೆ] is:+pass|ಪಡು+v+deb
 SFX Vb 0 ಯಲ್ಪಡಬೇಕೂ [ಿೆ] is:+pass|ಪಡು+v+deb+also
+SFX Vb 0 ಯಲ್ಪಡಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ಯಲ್ಪಡಬೇಕೆಂದು [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ಯಲ್ಪಡಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಡಬೇಕೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -23393,6 +23531,8 @@ SFX Vb 0 ಯಲ್ಪಡುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಪಡ�
 SFX Vb 0 ಯಲ್ಪಡುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಪಡು+v+npst.neg+doubt
 SFX Vb 0 ಯಲ್ಪಡುವುದು [ಿೆ] is:+pass|ಪಡು+v+vn
 SFX Vb 0 ಯಲ್ಪಡುವುದೂ [ಿೆ] is:+pass|ಪಡು+v+vn+also
+SFX Vb 0 ಯಲ್ಪಡುವುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ಯಲ್ಪಡುವುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯಲ್ಪಡುವುದೇ [ಿೆ] is:+pass|ಪಡು+v+vn+emph
 SFX Vb 0 ಯಲ್ಪಡುವುವು [ಿೆ] is:+pass|ಪಡು+v+fut.3pn
 SFX Vb 0 ಯಲ್ಪಡುವೆ [ಿೆ] is:+pass|ಪಡು+v+fut.1s
@@ -23849,7 +23989,10 @@ SFX Vb 0 ಯುತ್ತಿರಬಹುದಾ [ಿೆ] is:+simul|ಇರು+v+per
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗಿ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾದ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾದರೂ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಾದರೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cond
@@ -23859,6 +24002,7 @@ SFX Vb 0 ಯುತ್ತಿರಬಹುದಿದೆ [ಿೆ] is:+simul|ಇರು
 SFX Vb 0 ಯುತ್ತಿರಬಹುದಿರುವ [ಿೆ] is:+simul|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb 0 ಯುತ್ತಿರಬಹುದು [ಿೆ] is:+simul|ಇರು+v+perm
 SFX Vb 0 ಯುತ್ತಿರಬಹುದೂ [ಿೆ] is:+simul|ಇರು+v+perm+also
+SFX Vb 0 ಯುತ್ತಿರಬಹುದೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb 0 ಯುತ್ತಿರಬಹುದೆಂದು [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬಹುದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯುತ್ತಿರಬಹುದೆಂಬ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -23871,7 +24015,10 @@ SFX Vb 0 ಯುತ್ತಿರಬಾರದಾ [ಿೆ] is:+simul|ಇರು+v+pro
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗಿ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾದ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾದರೂ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಾದರೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cond
@@ -23881,6 +24028,7 @@ SFX Vb 0 ಯುತ್ತಿರಬಾರದಿದೆ [ಿೆ] is:+simul|ಇರು
 SFX Vb 0 ಯುತ್ತಿರಬಾರದಿರುವ [ಿೆ] is:+simul|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb 0 ಯುತ್ತಿರಬಾರದು [ಿೆ] is:+simul|ಇರು+v+proh
 SFX Vb 0 ಯುತ್ತಿರಬಾರದೂ [ಿೆ] is:+simul|ಇರು+v+proh+also
+SFX Vb 0 ಯುತ್ತಿರಬಾರದೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb 0 ಯುತ್ತಿರಬಾರದೆಂದು [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬಾರದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯುತ್ತಿರಬಾರದೆಂಬ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -23893,7 +24041,10 @@ SFX Vb 0 ಯುತ್ತಿರಬೇಕಾ [ಿೆ] is:+simul|ಇರು+v+deb+q
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗಿ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb 0 ಯುತ್ತಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾದ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾದರೂ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಾದರೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cond
@@ -23903,6 +24054,7 @@ SFX Vb 0 ಯುತ್ತಿರಬೇಕಿದೆ [ಿೆ] is:+simul|ಇರು+v+
 SFX Vb 0 ಯುತ್ತಿರಬೇಕಿರುವ [ಿೆ] is:+simul|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb 0 ಯುತ್ತಿರಬೇಕು [ಿೆ] is:+simul|ಇರು+v+deb
 SFX Vb 0 ಯುತ್ತಿರಬೇಕೂ [ಿೆ] is:+simul|ಇರು+v+deb+also
+SFX Vb 0 ಯುತ್ತಿರಬೇಕೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb 0 ಯುತ್ತಿರಬೇಕೆಂದು [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb 0 ಯುತ್ತಿರಬೇಕೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯುತ್ತಿರಬೇಕೆಂಬ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -24243,6 +24395,8 @@ SFX Vb 0 ಯುತ್ತಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+simul|
 SFX Vb 0 ಯುತ್ತಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+simul|ಇರು+v+npst.neg+doubt
 SFX Vb 0 ಯುತ್ತಿರುವುದು [ಿೆ] is:+simul|ಇರು+v+vn
 SFX Vb 0 ಯುತ್ತಿರುವುದೂ [ಿೆ] is:+simul|ಇರು+v+vn+also
+SFX Vb 0 ಯುತ್ತಿರುವುದೆಂದು [ಿೆ] is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb 0 ಯುತ್ತಿರುವುದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb 0 ಯುತ್ತಿರುವುದೇ [ಿೆ] is:+simul|ಇರು+v+vn+emph
 SFX Vb 0 ಯುತ್ತಿರುವುವು [ಿೆ] is:+simul|ಇರು+v+fut.3pn
 SFX Vb 0 ಯುತ್ತಿರುವೆ [ಿೆ] is:+simul|ಇರು+v+fut.1s
@@ -28629,7 +28783,10 @@ SFX Vb ು ಲಾಗಬಹುದಾ ು is:+pass|ಆಗು+v+perm+q
 SFX Vb ು ಲಾಗಬಹುದಾಗಿ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಬಹುದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬಹುದಾಗಿದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬಹುದಾದ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಬಹುದಾದರೂ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಬಹುದಾದರೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cond
@@ -28639,6 +28796,7 @@ SFX Vb ು ಲಾಗಬಹುದಿದೆ ು is:+pass|ಆಗು+v+perm|ಇರ�
 SFX Vb ು ಲಾಗಬಹುದಿರುವ ು is:+pass|ಆಗು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಬಹುದು ು is:+pass|ಆಗು+v+perm
 SFX Vb ು ಲಾಗಬಹುದೂ ು is:+pass|ಆಗು+v+perm+also
+SFX Vb ು ಲಾಗಬಹುದೆಂದರೆ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಬಹುದೆಂದು ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಬಹುದೆಂದೂ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಬಹುದೆಂಬ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+rel.npst
@@ -28651,7 +28809,10 @@ SFX Vb ು ಲಾಗಬಾರದಾ ು is:+pass|ಆಗು+v+proh+q
 SFX Vb ು ಲಾಗಬಾರದಾಗಿ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಬಾರದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬಾರದಾಗಿದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬಾರದಾದ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಬಾರದಾದರೂ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಬಾರದಾದರೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cond
@@ -28661,6 +28822,7 @@ SFX Vb ು ಲಾಗಬಾರದಿದೆ ು is:+pass|ಆಗು+v+proh|ಇರ�
 SFX Vb ು ಲಾಗಬಾರದಿರುವ ು is:+pass|ಆಗು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಬಾರದು ು is:+pass|ಆಗು+v+proh
 SFX Vb ು ಲಾಗಬಾರದೂ ು is:+pass|ಆಗು+v+proh+also
+SFX Vb ು ಲಾಗಬಾರದೆಂದರೆ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಬಾರದೆಂದು ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಬಾರದೆಂದೂ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಬಾರದೆಂಬ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+rel.npst
@@ -28673,7 +28835,10 @@ SFX Vb ು ಲಾಗಬೇಕಾ ು is:+pass|ಆಗು+v+deb+q
 SFX Vb ು ಲಾಗಬೇಕಾಗಿ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಬೇಕಾಗಿತ್ತು ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬೇಕಾಗಿದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಬೇಕಾದ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಬೇಕಾದರೂ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಬೇಕಾದರೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cond
@@ -28683,6 +28848,7 @@ SFX Vb ು ಲಾಗಬೇಕಿದೆ ು is:+pass|ಆಗು+v+deb|ಇರು+v+
 SFX Vb ು ಲಾಗಬೇಕಿರುವ ು is:+pass|ಆಗು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಬೇಕು ು is:+pass|ಆಗು+v+deb
 SFX Vb ು ಲಾಗಬೇಕೂ ು is:+pass|ಆಗು+v+deb+also
+SFX Vb ು ಲಾಗಬೇಕೆಂದರೆ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಬೇಕೆಂದು ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಬೇಕೆಂದೂ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಬೇಕೆಂಬ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+rel.npst
@@ -29233,7 +29399,10 @@ SFX Vb ು ಲಾಗಿರಬಹುದಾ ು is:+pass|ಆಗು+v+cp|ಇರು+
 SFX Vb ು ಲಾಗಿರಬಹುದಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಿರಬಹುದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬಹುದಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಿರಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬಹುದಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಿರಬಹುದಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಿರಬಹುದಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -29243,6 +29412,7 @@ SFX Vb ು ಲಾಗಿರಬಹುದಿದೆ ು is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vb ು ಲಾಗಿರಬಹುದಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಿರಬಹುದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm
 SFX Vb ು ಲಾಗಿರಬಹುದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm+also
+SFX Vb ು ಲಾಗಿರಬಹುದೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಿರಬಹುದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಿರಬಹುದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಿರಬಹುದೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -29255,7 +29425,10 @@ SFX Vb ು ಲಾಗಿರಬಾರದಾ ು is:+pass|ಆಗು+v+cp|ಇರು+
 SFX Vb ು ಲಾಗಿರಬಾರದಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಿರಬಾರದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬಾರದಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಿರಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬಾರದಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಿರಬಾರದಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಿರಬಾರದಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -29265,6 +29438,7 @@ SFX Vb ು ಲಾಗಿರಬಾರದಿದೆ ು is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vb ು ಲಾಗಿರಬಾರದಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಿರಬಾರದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh
 SFX Vb ು ಲಾಗಿರಬಾರದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh+also
+SFX Vb ು ಲಾಗಿರಬಾರದೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಿರಬಾರದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಿರಬಾರದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಿರಬಾರದೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -29277,7 +29451,10 @@ SFX Vb ು ಲಾಗಿರಬೇಕಾ ು is:+pass|ಆಗು+v+cp|ಇರು+v+d
 SFX Vb ು ಲಾಗಿರಬೇಕಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಲಾಗಿರಬೇಕಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬೇಕಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲಾಗಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲಾಗಿರಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಲಾಗಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲಾಗಿರಬೇಕಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಲಾಗಿರಬೇಕಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಲಾಗಿರಬೇಕಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -29287,6 +29464,7 @@ SFX Vb ು ಲಾಗಿರಬೇಕಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರ�
 SFX Vb ು ಲಾಗಿರಬೇಕಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಲಾಗಿರಬೇಕು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb
 SFX Vb ು ಲಾಗಿರಬೇಕೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb+also
+SFX Vb ು ಲಾಗಿರಬೇಕೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಲಾಗಿರಬೇಕೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಲಾಗಿರಬೇಕೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಿರಬೇಕೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -29628,6 +29806,8 @@ SFX Vb ು ಲಾಗಿರುವುದಿಲ್ಲವೇ ು is:+pass|ಆಗು+
 SFX Vb ು ಲಾಗಿರುವುದಿಲ್ಲವೋ ು is:+pass|ಆಗು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb ು ಲಾಗಿರುವುದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn
 SFX Vb ು ಲಾಗಿರುವುದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn+also
+SFX Vb ು ಲಾಗಿರುವುದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಲಾಗಿರುವುದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗಿರುವುದೇ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn+emph
 SFX Vb ು ಲಾಗಿರುವುವು ು is:+pass|ಆಗು+v+cp|ಇರು+v+fut.3pn
 SFX Vb ು ಲಾಗಿರುವೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+fut.1s
@@ -30069,6 +30249,8 @@ SFX Vb ು ಲಾಗುವುದಿಲ್ಲವೇ ು is:+pass|ಆಗು+v+npst
 SFX Vb ು ಲಾಗುವುದಿಲ್ಲವೋ ು is:+pass|ಆಗು+v+npst.neg+doubt
 SFX Vb ು ಲಾಗುವುದು ು is:+pass|ಆಗು+v+vn
 SFX Vb ು ಲಾಗುವುದೂ ು is:+pass|ಆಗು+v+vn+also
+SFX Vb ು ಲಾಗುವುದೆಂದು ು is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಲಾಗುವುದೆಂದೂ ು is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲಾಗುವುದೇ ು is:+pass|ಆಗು+v+vn+emph
 SFX Vb ು ಲಾಗುವುವು ು is:+pass|ಆಗು+v+fut.3pn
 SFX Vb ು ಲಾಗುವೆ ು is:+pass|ಆಗು+v+fut.1s
@@ -31060,7 +31242,10 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾ ು is:+pass|ಪಡು+v+cp|�
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -31070,6 +31255,7 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಿದೆ ು is:+pass|ಪಡು+
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm+also
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -31082,7 +31268,10 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾ ು is:+pass|ಪಡು+v+cp|�
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -31092,6 +31281,7 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಿದೆ ು is:+pass|ಪಡು+
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh+also
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -31104,7 +31294,10 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾ ು is:+pass|ಪಡು+v+cp|ಇ�
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -31114,6 +31307,7 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಿದೆ ು is:+pass|ಪಡು+v+c
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb+also
+SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -31456,6 +31650,8 @@ SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೇ ು is:+pass|�
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೋ ು is:+pass|ಪಡು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn+also
+SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವುದೇ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn+emph
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವುವು ು is:+pass|ಪಡು+v+cp|ಇರು+v+fut.3pn
 SFX Vb ು ಲ್ಪಟ್ಟಿರುವೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+fut.1s
@@ -31577,7 +31773,10 @@ SFX Vb ು ಲ್ಪಡಬಹುದಾ ು is:+pass|ಪಡು+v+perm+q
 SFX Vb ು ಲ್ಪಡಬಹುದಾಗಿ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಡಬಹುದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬಹುದಾಗಿದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಡಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಡಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬಹುದಾದ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಡಬಹುದಾದರೂ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಡಬಹುದಾದರೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cond
@@ -31587,6 +31786,7 @@ SFX Vb ು ಲ್ಪಡಬಹುದಿದೆ ು is:+pass|ಪಡು+v+perm|ಇ�
 SFX Vb ು ಲ್ಪಡಬಹುದಿರುವ ು is:+pass|ಪಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಡಬಹುದು ು is:+pass|ಪಡು+v+perm
 SFX Vb ು ಲ್ಪಡಬಹುದೂ ು is:+pass|ಪಡು+v+perm+also
+SFX Vb ು ಲ್ಪಡಬಹುದೆಂದರೆ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಡಬಹುದೆಂದು ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಡಬಹುದೆಂದೂ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಡಬಹುದೆಂಬ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -31599,7 +31799,10 @@ SFX Vb ು ಲ್ಪಡಬಾರದಾ ು is:+pass|ಪಡು+v+proh+q
 SFX Vb ು ಲ್ಪಡಬಾರದಾಗಿ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಡಬಾರದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬಾರದಾಗಿದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಡಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಡಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬಾರದಾದ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಡಬಾರದಾದರೂ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಡಬಾರದಾದರೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cond
@@ -31609,6 +31812,7 @@ SFX Vb ು ಲ್ಪಡಬಾರದಿದೆ ು is:+pass|ಪಡು+v+proh|ಇ�
 SFX Vb ು ಲ್ಪಡಬಾರದಿರುವ ು is:+pass|ಪಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಡಬಾರದು ು is:+pass|ಪಡು+v+proh
 SFX Vb ು ಲ್ಪಡಬಾರದೂ ು is:+pass|ಪಡು+v+proh+also
+SFX Vb ು ಲ್ಪಡಬಾರದೆಂದರೆ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಡಬಾರದೆಂದು ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಡಬಾರದೆಂದೂ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಡಬಾರದೆಂಬ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -31621,7 +31825,10 @@ SFX Vb ು ಲ್ಪಡಬೇಕಾ ು is:+pass|ಪಡು+v+deb+q
 SFX Vb ು ಲ್ಪಡಬೇಕಾಗಿ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಲ್ಪಡಬೇಕಾಗಿತ್ತು ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬೇಕಾಗಿದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಲ್ಪಡಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಲ್ಪಡಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಲ್ಪಡಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಲ್ಪಡಬೇಕಾದ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಲ್ಪಡಬೇಕಾದರೂ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಲ್ಪಡಬೇಕಾದರೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cond
@@ -31631,6 +31838,7 @@ SFX Vb ು ಲ್ಪಡಬೇಕಿದೆ ು is:+pass|ಪಡು+v+deb|ಇರು
 SFX Vb ು ಲ್ಪಡಬೇಕಿರುವ ು is:+pass|ಪಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಲ್ಪಡಬೇಕು ು is:+pass|ಪಡು+v+deb
 SFX Vb ು ಲ್ಪಡಬೇಕೂ ು is:+pass|ಪಡು+v+deb+also
+SFX Vb ು ಲ್ಪಡಬೇಕೆಂದರೆ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಲ್ಪಡಬೇಕೆಂದು ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಲ್ಪಡಬೇಕೆಂದೂ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಡಬೇಕೆಂಬ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -32216,6 +32424,8 @@ SFX Vb ು ಲ್ಪಡುವುದಿಲ್ಲವೇ ು is:+pass|ಪಡು+v+n
 SFX Vb ು ಲ್ಪಡುವುದಿಲ್ಲವೋ ು is:+pass|ಪಡು+v+npst.neg+doubt
 SFX Vb ು ಲ್ಪಡುವುದು ು is:+pass|ಪಡು+v+vn
 SFX Vb ು ಲ್ಪಡುವುದೂ ು is:+pass|ಪಡು+v+vn+also
+SFX Vb ು ಲ್ಪಡುವುದೆಂದು ು is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಲ್ಪಡುವುದೆಂದೂ ು is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಲ್ಪಡುವುದೇ ು is:+pass|ಪಡು+v+vn+emph
 SFX Vb ು ಲ್ಪಡುವುವು ು is:+pass|ಪಡು+v+fut.3pn
 SFX Vb ು ಲ್ಪಡುವೆ ು is:+pass|ಪಡು+v+fut.1s
@@ -32779,7 +32989,10 @@ SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾ ು is:+cp|ಕೊಳ್ಳು+v+
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾದ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -32789,6 +33002,7 @@ SFX Vb ು ಿಕೊಂಡಿರಬಹುದಿದೆ ು is:+cp|ಕೊಳ್ಳ
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm+also
+SFX Vb ು ಿಕೊಂಡಿರಬಹುದೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಂಡಿರಬಹುದೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -32801,7 +33015,10 @@ SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾ ು is:+cp|ಕೊಳ್ಳು+v+
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾದ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -32811,6 +33028,7 @@ SFX Vb ು ಿಕೊಂಡಿರಬಾರದಿದೆ ು is:+cp|ಕೊಳ್ಳ
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh+also
+SFX Vb ು ಿಕೊಂಡಿರಬಾರದೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಂಡಿರಬಾರದೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -32823,7 +33041,10 @@ SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾ ು is:+cp|ಕೊಳ್ಳು+v+cp|
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾದ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -32833,6 +33054,7 @@ SFX Vb ು ಿಕೊಂಡಿರಬೇಕಿದೆ ು is:+cp|ಕೊಳ್ಳು
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb+also
+SFX Vb ು ಿಕೊಂಡಿರಬೇಕೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಂಡಿರಬೇಕೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -33175,6 +33397,8 @@ SFX Vb ು ಿಕೊಂಡಿರುವುದಿಲ್ಲವೇ ು is:+cp|ಕೊ
 SFX Vb ು ಿಕೊಂಡಿರುವುದಿಲ್ಲವೋ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vb ು ಿಕೊಂಡಿರುವುದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn
 SFX Vb ು ಿಕೊಂಡಿರುವುದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+also
+SFX Vb ು ಿಕೊಂಡಿರುವುದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಿಕೊಂಡಿರುವುದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಂಡಿರುವುದೇ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+emph
 SFX Vb ು ಿಕೊಂಡಿರುವುವು ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.3pn
 SFX Vb ು ಿಕೊಂಡಿರುವೆ ು is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.1s
@@ -33550,7 +33774,10 @@ SFX Vb ು ಿಕೊಡಬಹುದಾ ು is:+cp|ಕೊಡು+v+perm+q
 SFX Vb ು ಿಕೊಡಬಹುದಾಗಿ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಡಬಹುದಾಗಿತ್ತು ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬಹುದಾಗಿದೆ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಡಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಡಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬಹುದಾದ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಡಬಹುದಾದರೂ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಡಬಹುದಾದರೆ ು is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cond
@@ -33560,6 +33787,7 @@ SFX Vb ು ಿಕೊಡಬಹುದಿದೆ ು is:+cp|ಕೊಡು+v+perm|ಇ�
 SFX Vb ು ಿಕೊಡಬಹುದಿರುವ ು is:+cp|ಕೊಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಡಬಹುದು ು is:+cp|ಕೊಡು+v+perm
 SFX Vb ು ಿಕೊಡಬಹುದೂ ು is:+cp|ಕೊಡು+v+perm+also
+SFX Vb ು ಿಕೊಡಬಹುದೆಂದರೆ ು is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಡಬಹುದೆಂದು ು is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಡಬಹುದೆಂದೂ ು is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಡಬಹುದೆಂಬ ು is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -33572,7 +33800,10 @@ SFX Vb ು ಿಕೊಡಬಾರದಾ ು is:+cp|ಕೊಡು+v+proh+q
 SFX Vb ು ಿಕೊಡಬಾರದಾಗಿ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಡಬಾರದಾಗಿತ್ತು ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬಾರದಾಗಿದೆ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಡಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಡಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬಾರದಾದ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಡಬಾರದಾದರೂ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಡಬಾರದಾದರೆ ು is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cond
@@ -33582,6 +33813,7 @@ SFX Vb ು ಿಕೊಡಬಾರದಿದೆ ು is:+cp|ಕೊಡು+v+proh|ಇ�
 SFX Vb ು ಿಕೊಡಬಾರದಿರುವ ು is:+cp|ಕೊಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಡಬಾರದು ು is:+cp|ಕೊಡು+v+proh
 SFX Vb ು ಿಕೊಡಬಾರದೂ ು is:+cp|ಕೊಡು+v+proh+also
+SFX Vb ು ಿಕೊಡಬಾರದೆಂದರೆ ು is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಡಬಾರದೆಂದು ು is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಡಬಾರದೆಂದೂ ು is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಡಬಾರದೆಂಬ ು is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -33594,7 +33826,10 @@ SFX Vb ು ಿಕೊಡಬೇಕಾ ು is:+cp|ಕೊಡು+v+deb+q
 SFX Vb ು ಿಕೊಡಬೇಕಾಗಿ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಡಬೇಕಾಗಿತ್ತು ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬೇಕಾಗಿದೆ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಡಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಡಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಡಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಡಬೇಕಾದ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಡಬೇಕಾದರೂ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಡಬೇಕಾದರೆ ು is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cond
@@ -33604,6 +33839,7 @@ SFX Vb ು ಿಕೊಡಬೇಕಿದೆ ು is:+cp|ಕೊಡು+v+deb|ಇರ�
 SFX Vb ು ಿಕೊಡಬೇಕಿರುವ ು is:+cp|ಕೊಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಡಬೇಕು ು is:+cp|ಕೊಡು+v+deb
 SFX Vb ು ಿಕೊಡಬೇಕೂ ು is:+cp|ಕೊಡು+v+deb+also
+SFX Vb ು ಿಕೊಡಬೇಕೆಂದರೆ ು is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಡಬೇಕೆಂದು ು is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಡಬೇಕೆಂದೂ ು is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಡಬೇಕೆಂಬ ು is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -33944,6 +34180,8 @@ SFX Vb ು ಿಕೊಡುವುದಿಲ್ಲವೇ ು is:+cp|ಕೊಡು+v+
 SFX Vb ು ಿಕೊಡುವುದಿಲ್ಲವೋ ು is:+cp|ಕೊಡು+v+npst.neg+doubt
 SFX Vb ು ಿಕೊಡುವುದು ು is:+cp|ಕೊಡು+v+vn
 SFX Vb ು ಿಕೊಡುವುದೂ ು is:+cp|ಕೊಡು+v+vn+also
+SFX Vb ು ಿಕೊಡುವುದೆಂದು ು is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಿಕೊಡುವುದೆಂದೂ ು is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಡುವುದೇ ು is:+cp|ಕೊಡು+v+vn+emph
 SFX Vb ು ಿಕೊಡುವುವು ು is:+cp|ಕೊಡು+v+fut.3pn
 SFX Vb ು ಿಕೊಡುವೆ ು is:+cp|ಕೊಡು+v+fut.1s
@@ -33977,7 +34215,10 @@ SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾ ು is:+cp|ಕೊಳ್ಳು+v+per
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾದ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cond
@@ -33987,6 +34228,7 @@ SFX Vb ು ಿಕೊಳ್ಳಬಹುದಿದೆ ು is:+cp|ಕೊಳ್ಳು
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದು ು is:+cp|ಕೊಳ್ಳು+v+perm
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದೂ ು is:+cp|ಕೊಳ್ಳು+v+perm+also
+SFX Vb ು ಿಕೊಳ್ಳಬಹುದೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಳ್ಳಬಹುದೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+rel.npst
@@ -33999,7 +34241,10 @@ SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾ ು is:+cp|ಕೊಳ್ಳು+v+pro
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾದ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cond
@@ -34009,6 +34254,7 @@ SFX Vb ು ಿಕೊಳ್ಳಬಾರದಿದೆ ು is:+cp|ಕೊಳ್ಳು
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದು ು is:+cp|ಕೊಳ್ಳು+v+proh
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದೂ ು is:+cp|ಕೊಳ್ಳು+v+proh+also
+SFX Vb ು ಿಕೊಳ್ಳಬಾರದೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಳ್ಳಬಾರದೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+rel.npst
@@ -34021,7 +34267,10 @@ SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾ ು is:+cp|ಕೊಳ್ಳು+v+deb+q
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗಿ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾದ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾದರೂ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಾದರೆ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cond
@@ -34031,6 +34280,7 @@ SFX Vb ು ಿಕೊಳ್ಳಬೇಕಿದೆ ು is:+cp|ಕೊಳ್ಳು+v+
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕಿರುವ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕು ು is:+cp|ಕೊಳ್ಳು+v+deb
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕೂ ು is:+cp|ಕೊಳ್ಳು+v+deb+also
+SFX Vb ು ಿಕೊಳ್ಳಬೇಕೆಂದರೆ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಳ್ಳಬೇಕೆಂಬ ು is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+rel.npst
@@ -34622,6 +34872,8 @@ SFX Vb ು ಿಕೊಳ್ಳುವುದಿಲ್ಲವೇ ು is:+cp|ಕೊಳ
 SFX Vb ು ಿಕೊಳ್ಳುವುದಿಲ್ಲವೋ ು is:+cp|ಕೊಳ್ಳು+v+npst.neg+doubt
 SFX Vb ು ಿಕೊಳ್ಳುವುದು ು is:+cp|ಕೊಳ್ಳು+v+vn
 SFX Vb ು ಿಕೊಳ್ಳುವುದೂ ು is:+cp|ಕೊಳ್ಳು+v+vn+also
+SFX Vb ು ಿಕೊಳ್ಳುವುದೆಂದು ು is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಿಕೊಳ್ಳುವುದೆಂದೂ ು is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಕೊಳ್ಳುವುದೇ ು is:+cp|ಕೊಳ್ಳು+v+vn+emph
 SFX Vb ು ಿಕೊಳ್ಳುವುವು ು is:+cp|ಕೊಳ್ಳು+v+fut.3pn
 SFX Vb ು ಿಕೊಳ್ಳುವೆ ು is:+cp|ಕೊಳ್ಳು+v+fut.1s
@@ -36839,7 +37091,10 @@ SFX Vb ು ಿಬಿಡಬಹುದಾ ು is:+cp|ಬಿಡು+v+perm+q
 SFX Vb ು ಿಬಿಡಬಹುದಾಗಿ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಿಬಿಡಬಹುದಾಗಿತ್ತು ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬಹುದಾಗಿದೆ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಬಿಡಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಬಿಡಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬಹುದಾದ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಿಬಿಡಬಹುದಾದರೂ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಿಬಿಡಬಹುದಾದರೆ ು is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cond
@@ -36849,6 +37104,7 @@ SFX Vb ು ಿಬಿಡಬಹುದಿದೆ ು is:+cp|ಬಿಡು+v+perm|ಇ�
 SFX Vb ು ಿಬಿಡಬಹುದಿರುವ ು is:+cp|ಬಿಡು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಿಬಿಡಬಹುದು ು is:+cp|ಬಿಡು+v+perm
 SFX Vb ು ಿಬಿಡಬಹುದೂ ು is:+cp|ಬಿಡು+v+perm+also
+SFX Vb ು ಿಬಿಡಬಹುದೆಂದರೆ ು is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಿಬಿಡಬಹುದೆಂದು ು is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಿಬಿಡಬಹುದೆಂದೂ ು is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಬಿಡಬಹುದೆಂಬ ು is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -36861,7 +37117,10 @@ SFX Vb ು ಿಬಿಡಬಾರದಾ ು is:+cp|ಬಿಡು+v+proh+q
 SFX Vb ು ಿಬಿಡಬಾರದಾಗಿ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಿಬಿಡಬಾರದಾಗಿತ್ತು ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬಾರದಾಗಿದೆ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಬಿಡಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಬಿಡಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬಾರದಾದ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಿಬಿಡಬಾರದಾದರೂ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಿಬಿಡಬಾರದಾದರೆ ು is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cond
@@ -36871,6 +37130,7 @@ SFX Vb ು ಿಬಿಡಬಾರದಿದೆ ು is:+cp|ಬಿಡು+v+proh|ಇ�
 SFX Vb ು ಿಬಿಡಬಾರದಿರುವ ು is:+cp|ಬಿಡು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಿಬಿಡಬಾರದು ು is:+cp|ಬಿಡು+v+proh
 SFX Vb ು ಿಬಿಡಬಾರದೂ ು is:+cp|ಬಿಡು+v+proh+also
+SFX Vb ು ಿಬಿಡಬಾರದೆಂದರೆ ು is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಿಬಿಡಬಾರದೆಂದು ು is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಿಬಿಡಬಾರದೆಂದೂ ು is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಬಿಡಬಾರದೆಂಬ ು is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -36883,7 +37143,10 @@ SFX Vb ು ಿಬಿಡಬೇಕಾ ು is:+cp|ಬಿಡು+v+deb+q
 SFX Vb ು ಿಬಿಡಬೇಕಾಗಿ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಿಬಿಡಬೇಕಾಗಿತ್ತು ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬೇಕಾಗಿದೆ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿಬಿಡಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿಬಿಡಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಿಬಿಡಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿಬಿಡಬೇಕಾದ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಿಬಿಡಬೇಕಾದರೂ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಿಬಿಡಬೇಕಾದರೆ ು is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cond
@@ -36893,6 +37156,7 @@ SFX Vb ು ಿಬಿಡಬೇಕಿದೆ ು is:+cp|ಬಿಡು+v+deb|ಇರ�
 SFX Vb ು ಿಬಿಡಬೇಕಿರುವ ು is:+cp|ಬಿಡು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಿಬಿಡಬೇಕು ು is:+cp|ಬಿಡು+v+deb
 SFX Vb ು ಿಬಿಡಬೇಕೂ ು is:+cp|ಬಿಡು+v+deb+also
+SFX Vb ು ಿಬಿಡಬೇಕೆಂದರೆ ು is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಿಬಿಡಬೇಕೆಂದು ು is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಿಬಿಡಬೇಕೆಂದೂ ು is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಬಿಡಬೇಕೆಂಬ ು is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -37233,6 +37497,8 @@ SFX Vb ು ಿಬಿಡುವುದಿಲ್ಲವೇ ು is:+cp|ಬಿಡು+v+
 SFX Vb ು ಿಬಿಡುವುದಿಲ್ಲವೋ ು is:+cp|ಬಿಡು+v+npst.neg+doubt
 SFX Vb ು ಿಬಿಡುವುದು ು is:+cp|ಬಿಡು+v+vn
 SFX Vb ು ಿಬಿಡುವುದೂ ು is:+cp|ಬಿಡು+v+vn+also
+SFX Vb ು ಿಬಿಡುವುದೆಂದು ು is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಿಬಿಡುವುದೆಂದೂ ು is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿಬಿಡುವುದೇ ು is:+cp|ಬಿಡು+v+vn+emph
 SFX Vb ು ಿಬಿಡುವುವು ು is:+cp|ಬಿಡು+v+fut.3pn
 SFX Vb ು ಿಬಿಡುವೆ ು is:+cp|ಬಿಡು+v+fut.1s
@@ -37268,7 +37534,10 @@ SFX Vb ು ಿರಬಹುದಾ ು is:+cp|ಇರು+v+perm+q
 SFX Vb ು ಿರಬಹುದಾಗಿ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vb ು ಿರಬಹುದಾಗಿತ್ತು ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬಹುದಾಗಿದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿರಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿರಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vb ು ಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬಹುದಾದ ು is:+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vb ು ಿರಬಹುದಾದರೂ ು is:+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vb ು ಿರಬಹುದಾದರೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -37278,6 +37547,7 @@ SFX Vb ು ಿರಬಹುದಿದೆ ು is:+cp|ಇರು+v+perm|ಇರು+v+p
 SFX Vb ು ಿರಬಹುದಿರುವ ು is:+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vb ು ಿರಬಹುದು ು is:+cp|ಇರು+v+perm
 SFX Vb ು ಿರಬಹುದೂ ು is:+cp|ಇರು+v+perm+also
+SFX Vb ು ಿರಬಹುದೆಂದರೆ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vb ು ಿರಬಹುದೆಂದು ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vb ು ಿರಬಹುದೆಂದೂ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿರಬಹುದೆಂಬ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -37290,7 +37560,10 @@ SFX Vb ು ಿರಬಾರದಾ ು is:+cp|ಇರು+v+proh+q
 SFX Vb ು ಿರಬಾರದಾಗಿ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vb ು ಿರಬಾರದಾಗಿತ್ತು ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬಾರದಾಗಿದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿರಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿರಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vb ು ಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬಾರದಾದ ು is:+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vb ು ಿರಬಾರದಾದರೂ ು is:+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vb ು ಿರಬಾರದಾದರೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -37300,6 +37573,7 @@ SFX Vb ು ಿರಬಾರದಿದೆ ು is:+cp|ಇರು+v+proh|ಇರು+v+p
 SFX Vb ು ಿರಬಾರದಿರುವ ು is:+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vb ು ಿರಬಾರದು ು is:+cp|ಇರು+v+proh
 SFX Vb ು ಿರಬಾರದೂ ು is:+cp|ಇರು+v+proh+also
+SFX Vb ು ಿರಬಾರದೆಂದರೆ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vb ು ಿರಬಾರದೆಂದು ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vb ು ಿರಬಾರದೆಂದೂ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿರಬಾರದೆಂಬ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -37312,7 +37586,10 @@ SFX Vb ು ಿರಬೇಕಾ ು is:+cp|ಇರು+v+deb+q
 SFX Vb ು ಿರಬೇಕಾಗಿ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vb ು ಿರಬೇಕಾಗಿತ್ತು ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬೇಕಾಗಿದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vb ು ಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vb ು ಿರಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vb ು ಿರಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vb ು ಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vb ು ಿರಬೇಕಾದ ು is:+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vb ು ಿರಬೇಕಾದರೂ ು is:+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vb ು ಿರಬೇಕಾದರೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -37322,6 +37599,7 @@ SFX Vb ು ಿರಬೇಕಿದೆ ು is:+cp|ಇರು+v+deb|ಇರು+v+pres.
 SFX Vb ು ಿರಬೇಕಿರುವ ು is:+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vb ು ಿರಬೇಕು ು is:+cp|ಇರು+v+deb
 SFX Vb ು ಿರಬೇಕೂ ು is:+cp|ಇರು+v+deb+also
+SFX Vb ು ಿರಬೇಕೆಂದರೆ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vb ು ಿರಬೇಕೆಂದು ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vb ು ಿರಬೇಕೆಂದೂ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿರಬೇಕೆಂಬ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -37663,6 +37941,8 @@ SFX Vb ು ಿರುವುದಿಲ್ಲವೇ ು is:+cp|ಇರು+v+npst.neg+
 SFX Vb ು ಿರುವುದಿಲ್ಲವೋ ು is:+cp|ಇರು+v+npst.neg+doubt
 SFX Vb ು ಿರುವುದು ು is:+cp|ಇರು+v+vn
 SFX Vb ು ಿರುವುದೂ ು is:+cp|ಇರು+v+vn+also
+SFX Vb ು ಿರುವುದೆಂದು ು is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vb ು ಿರುವುದೆಂದೂ ು is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vb ು ಿರುವುದೇ ು is:+cp|ಇರು+v+vn+emph
 SFX Vb ು ಿರುವುವು ು is:+cp|ಇರು+v+fut.3pn
 SFX Vb ು ಿರುವೆ ು is:+cp|ಇರು+v+fut.1s
@@ -37703,7 +37983,7 @@ SFX Vb ು ಿವೆಯೋ ು is:+cp|ಇರು+v+pres.3pn+doubt
 SFX Vb ು ೋಣ ು is:+hort.1p
 
 # VerbRoot
-SFX Vr Y 14549
+SFX Vr Y 14689
 SFX Vr 0 ತ್ತ ು is:+simul
 SFX Vr 0 ತ್ತದಂತೆ ು is:+npst.3sn+hearsay
 SFX Vr 0 ತ್ತದಾ ು is:+npst.3sn+q
@@ -38144,7 +38424,10 @@ SFX Vr 0 ತ್ತಿರಬಹುದಾ ು is:+simul|ಇರು+v+perm+q
 SFX Vr 0 ತ್ತಿರಬಹುದಾಗಿ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ತ್ತಿರಬಹುದಾಗಿತ್ತು ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬಹುದಾಗಿದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ತ್ತಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬಹುದಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ತ್ತಿರಬಹುದಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬಹುದಾದ ು is:+simul|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ತ್ತಿರಬಹುದಾದರೂ ು is:+simul|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ತ್ತಿರಬಹುದಾದರೆ ು is:+simul|ಇರು+v+perm|ಆಗು+v+cond
@@ -38154,6 +38437,7 @@ SFX Vr 0 ತ್ತಿರಬಹುದಿದೆ ು is:+simul|ಇರು+v+perm|ಇ
 SFX Vr 0 ತ್ತಿರಬಹುದಿರುವ ು is:+simul|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ತ್ತಿರಬಹುದು ು is:+simul|ಇರು+v+perm
 SFX Vr 0 ತ್ತಿರಬಹುದೂ ು is:+simul|ಇರು+v+perm+also
+SFX Vr 0 ತ್ತಿರಬಹುದೆಂದರೆ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ತ್ತಿರಬಹುದೆಂದು ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ತ್ತಿರಬಹುದೆಂದೂ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ತ್ತಿರಬಹುದೆಂಬ ು is:+simul|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -38166,7 +38450,10 @@ SFX Vr 0 ತ್ತಿರಬಾರದಾ ು is:+simul|ಇರು+v+proh+q
 SFX Vr 0 ತ್ತಿರಬಾರದಾಗಿ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ತ್ತಿರಬಾರದಾಗಿತ್ತು ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬಾರದಾಗಿದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ತ್ತಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬಾರದಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ತ್ತಿರಬಾರದಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬಾರದಾದ ು is:+simul|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ತ್ತಿರಬಾರದಾದರೂ ು is:+simul|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ತ್ತಿರಬಾರದಾದರೆ ು is:+simul|ಇರು+v+proh|ಆಗು+v+cond
@@ -38176,6 +38463,7 @@ SFX Vr 0 ತ್ತಿರಬಾರದಿದೆ ು is:+simul|ಇರು+v+proh|ಇ
 SFX Vr 0 ತ್ತಿರಬಾರದಿರುವ ು is:+simul|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ತ್ತಿರಬಾರದು ು is:+simul|ಇರು+v+proh
 SFX Vr 0 ತ್ತಿರಬಾರದೂ ು is:+simul|ಇರು+v+proh+also
+SFX Vr 0 ತ್ತಿರಬಾರದೆಂದರೆ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ತ್ತಿರಬಾರದೆಂದು ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ತ್ತಿರಬಾರದೆಂದೂ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ತ್ತಿರಬಾರದೆಂಬ ು is:+simul|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -38188,7 +38476,10 @@ SFX Vr 0 ತ್ತಿರಬೇಕಾ ು is:+simul|ಇರು+v+deb+q
 SFX Vr 0 ತ್ತಿರಬೇಕಾಗಿ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ತ್ತಿರಬೇಕಾಗಿತ್ತು ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬೇಕಾಗಿದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ತ್ತಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬೇಕಾಗಿಲ್ಲ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ತ್ತಿರಬೇಕಾಗುತ್ತದೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ತ್ತಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+simul|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ತ್ತಿರಬೇಕಾದ ು is:+simul|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ತ್ತಿರಬೇಕಾದರೂ ು is:+simul|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ತ್ತಿರಬೇಕಾದರೆ ು is:+simul|ಇರು+v+deb|ಆಗು+v+cond
@@ -38198,6 +38489,7 @@ SFX Vr 0 ತ್ತಿರಬೇಕಿದೆ ು is:+simul|ಇರು+v+deb|ಇರ�
 SFX Vr 0 ತ್ತಿರಬೇಕಿರುವ ು is:+simul|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ತ್ತಿರಬೇಕು ು is:+simul|ಇರು+v+deb
 SFX Vr 0 ತ್ತಿರಬೇಕೂ ು is:+simul|ಇರು+v+deb+also
+SFX Vr 0 ತ್ತಿರಬೇಕೆಂದರೆ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ತ್ತಿರಬೇಕೆಂದು ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ತ್ತಿರಬೇಕೆಂದೂ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ತ್ತಿರಬೇಕೆಂಬ ು is:+simul|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -38538,6 +38830,8 @@ SFX Vr 0 ತ್ತಿರುವುದಿಲ್ಲವೇ ು is:+simul|ಇರು+v
 SFX Vr 0 ತ್ತಿರುವುದಿಲ್ಲವೋ ು is:+simul|ಇರು+v+npst.neg+doubt
 SFX Vr 0 ತ್ತಿರುವುದು ು is:+simul|ಇರು+v+vn
 SFX Vr 0 ತ್ತಿರುವುದೂ ು is:+simul|ಇರು+v+vn+also
+SFX Vr 0 ತ್ತಿರುವುದೆಂದು ು is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ತ್ತಿರುವುದೆಂದೂ ು is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ತ್ತಿರುವುದೇ ು is:+simul|ಇರು+v+vn+emph
 SFX Vr 0 ತ್ತಿರುವುವು ು is:+simul|ಇರು+v+fut.3pn
 SFX Vr 0 ತ್ತಿರುವೆ ು is:+simul|ಇರು+v+fut.1s
@@ -39845,7 +40139,10 @@ SFX Vr 0 ಯಲಾಗಬಹುದಾ [ಿೆ] is:+pass|ಆಗು+v+perm+q
 SFX Vr 0 ಯಲಾಗಬಹುದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬಹುದಾದ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಬಹುದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಬಹುದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಆಗು+v+cond
@@ -39855,6 +40152,7 @@ SFX Vr 0 ಯಲಾಗಬಹುದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+perm|�
 SFX Vr 0 ಯಲಾಗಬಹುದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಬಹುದು [ಿೆ] is:+pass|ಆಗು+v+perm
 SFX Vr 0 ಯಲಾಗಬಹುದೂ [ಿೆ] is:+pass|ಆಗು+v+perm+also
+SFX Vr 0 ಯಲಾಗಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಬಹುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಬಹುದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+rel.npst
@@ -39867,7 +40165,10 @@ SFX Vr 0 ಯಲಾಗಬಾರದಾ [ಿೆ] is:+pass|ಆಗು+v+proh+q
 SFX Vr 0 ಯಲಾಗಬಾರದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬಾರದಾದ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಬಾರದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಬಾರದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಆಗು+v+cond
@@ -39877,6 +40178,7 @@ SFX Vr 0 ಯಲಾಗಬಾರದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+proh|�
 SFX Vr 0 ಯಲಾಗಬಾರದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಬಾರದು [ಿೆ] is:+pass|ಆಗು+v+proh
 SFX Vr 0 ಯಲಾಗಬಾರದೂ [ಿೆ] is:+pass|ಆಗು+v+proh+also
+SFX Vr 0 ಯಲಾಗಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಬಾರದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಬಾರದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+rel.npst
@@ -39889,7 +40191,10 @@ SFX Vr 0 ಯಲಾಗಬೇಕಾ [ಿೆ] is:+pass|ಆಗು+v+deb+q
 SFX Vr 0 ಯಲಾಗಬೇಕಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಬೇಕಾದ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಬೇಕಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಬೇಕಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಆಗು+v+cond
@@ -39899,6 +40204,7 @@ SFX Vr 0 ಯಲಾಗಬೇಕಿದೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಇರ
 SFX Vr 0 ಯಲಾಗಬೇಕಿರುವ [ಿೆ] is:+pass|ಆಗು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಬೇಕು [ಿೆ] is:+pass|ಆಗು+v+deb
 SFX Vr 0 ಯಲಾಗಬೇಕೂ [ಿೆ] is:+pass|ಆಗು+v+deb+also
+SFX Vr 0 ಯಲಾಗಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಬೇಕೆಂದು [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಬೇಕೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+rel.npst
@@ -40449,7 +40755,10 @@ SFX Vr 0 ಯಲಾಗಿರಬಹುದಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -40459,6 +40768,7 @@ SFX Vr 0 ಯಲಾಗಿರಬಹುದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+c
 SFX Vr 0 ಯಲಾಗಿರಬಹುದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಿರಬಹುದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm
 SFX Vr 0 ಯಲಾಗಿರಬಹುದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm+also
+SFX Vr 0 ಯಲಾಗಿರಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಿರಬಹುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಿರಬಹುದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -40471,7 +40781,10 @@ SFX Vr 0 ಯಲಾಗಿರಬಾರದಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -40481,6 +40794,7 @@ SFX Vr 0 ಯಲಾಗಿರಬಾರದಿದೆ [ಿೆ] is:+pass|ಆಗು+v+c
 SFX Vr 0 ಯಲಾಗಿರಬಾರದಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಿರಬಾರದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh
 SFX Vr 0 ಯಲಾಗಿರಬಾರದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh+also
+SFX Vr 0 ಯಲಾಗಿರಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಿರಬಾರದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಿರಬಾರದೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -40493,7 +40807,10 @@ SFX Vr 0 ಯಲಾಗಿರಬೇಕಾ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರ�
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗಿ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲಾಗಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾದ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾದರೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಾದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -40503,6 +40820,7 @@ SFX Vr 0 ಯಲಾಗಿರಬೇಕಿದೆ [ಿೆ] is:+pass|ಆಗು+v+cp|�
 SFX Vr 0 ಯಲಾಗಿರಬೇಕಿರುವ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲಾಗಿರಬೇಕು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb
 SFX Vr 0 ಯಲಾಗಿರಬೇಕೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb+also
+SFX Vr 0 ಯಲಾಗಿರಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲಾಗಿರಬೇಕೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲಾಗಿರಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಿರಬೇಕೆಂಬ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -40844,6 +41162,8 @@ SFX Vr 0 ಯಲಾಗಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಆ�
 SFX Vr 0 ಯಲಾಗಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vr 0 ಯಲಾಗಿರುವುದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn
 SFX Vr 0 ಯಲಾಗಿರುವುದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn+also
+SFX Vr 0 ಯಲಾಗಿರುವುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲಾಗಿರುವುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗಿರುವುದೇ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+vn+emph
 SFX Vr 0 ಯಲಾಗಿರುವುವು [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+fut.3pn
 SFX Vr 0 ಯಲಾಗಿರುವೆ [ಿೆ] is:+pass|ಆಗು+v+cp|ಇರು+v+fut.1s
@@ -41285,6 +41605,8 @@ SFX Vr 0 ಯಲಾಗುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಆಗು+
 SFX Vr 0 ಯಲಾಗುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಆಗು+v+npst.neg+doubt
 SFX Vr 0 ಯಲಾಗುವುದು [ಿೆ] is:+pass|ಆಗು+v+vn
 SFX Vr 0 ಯಲಾಗುವುದೂ [ಿೆ] is:+pass|ಆಗು+v+vn+also
+SFX Vr 0 ಯಲಾಗುವುದೆಂದು [ಿೆ] is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲಾಗುವುದೆಂದೂ [ಿೆ] is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲಾಗುವುದೇ [ಿೆ] is:+pass|ಆಗು+v+vn+emph
 SFX Vr 0 ಯಲಾಗುವುವು [ಿೆ] is:+pass|ಆಗು+v+fut.3pn
 SFX Vr 0 ಯಲಾಗುವೆ [ಿೆ] is:+pass|ಆಗು+v+fut.1s
@@ -42276,7 +42598,10 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾ [ಿೆ] is:+pass|ಪಡು+
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -42286,6 +42611,7 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಿದೆ [ಿೆ] is:+pass|ಪ�
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm+also
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಹುದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -42298,7 +42624,10 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾ [ಿೆ] is:+pass|ಪಡು+
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -42308,6 +42637,7 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಿದೆ [ಿೆ] is:+pass|ಪ�
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh+also
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬಾರದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -42320,7 +42650,10 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾ [ಿೆ] is:+pass|ಪಡು+v+c
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -42330,6 +42663,7 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಿದೆ [ಿೆ] is:+pass|ಪಡ�
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕಿರುವ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb+also
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರಬೇಕೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -42672,6 +43006,8 @@ SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn+also
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುದೇ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+vn+emph
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವುವು [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+fut.3pn
 SFX Vr 0 ಯಲ್ಪಟ್ಟಿರುವೆ [ಿೆ] is:+pass|ಪಡು+v+cp|ಇರು+v+fut.1s
@@ -42793,7 +43129,10 @@ SFX Vr 0 ಯಲ್ಪಡಬಹುದಾ [ಿೆ] is:+pass|ಪಡು+v+perm+q
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾದ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಆಗು+v+cond
@@ -42803,6 +43142,7 @@ SFX Vr 0 ಯಲ್ಪಡಬಹುದಿದೆ [ಿೆ] is:+pass|ಪಡು+v+perm
 SFX Vr 0 ಯಲ್ಪಡಬಹುದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಡಬಹುದು [ಿೆ] is:+pass|ಪಡು+v+perm
 SFX Vr 0 ಯಲ್ಪಡಬಹುದೂ [ಿೆ] is:+pass|ಪಡು+v+perm+also
+SFX Vr 0 ಯಲ್ಪಡಬಹುದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಡಬಹುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬಹುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಡಬಹುದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -42815,7 +43155,10 @@ SFX Vr 0 ಯಲ್ಪಡಬಾರದಾ [ಿೆ] is:+pass|ಪಡು+v+proh+q
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾದ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಆಗು+v+cond
@@ -42825,6 +43168,7 @@ SFX Vr 0 ಯಲ್ಪಡಬಾರದಿದೆ [ಿೆ] is:+pass|ಪಡು+v+proh
 SFX Vr 0 ಯಲ್ಪಡಬಾರದಿರುವ [ಿೆ] is:+pass|ಪಡು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಡಬಾರದು [ಿೆ] is:+pass|ಪಡು+v+proh
 SFX Vr 0 ಯಲ್ಪಡಬಾರದೂ [ಿೆ] is:+pass|ಪಡು+v+proh+also
+SFX Vr 0 ಯಲ್ಪಡಬಾರದೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಡಬಾರದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬಾರದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಡಬಾರದೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -42837,7 +43181,10 @@ SFX Vr 0 ಯಲ್ಪಡಬೇಕಾ [ಿೆ] is:+pass|ಪಡು+v+deb+q
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗಿ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗಿದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯಲ್ಪಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾದ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾದರೂ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಾದರೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಆಗು+v+cond
@@ -42847,6 +43194,7 @@ SFX Vr 0 ಯಲ್ಪಡಬೇಕಿದೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಇ
 SFX Vr 0 ಯಲ್ಪಡಬೇಕಿರುವ [ಿೆ] is:+pass|ಪಡು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ಯಲ್ಪಡಬೇಕು [ಿೆ] is:+pass|ಪಡು+v+deb
 SFX Vr 0 ಯಲ್ಪಡಬೇಕೂ [ಿೆ] is:+pass|ಪಡು+v+deb+also
+SFX Vr 0 ಯಲ್ಪಡಬೇಕೆಂದರೆ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ಯಲ್ಪಡಬೇಕೆಂದು [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ಯಲ್ಪಡಬೇಕೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಡಬೇಕೆಂಬ [ಿೆ] is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -43432,6 +43780,8 @@ SFX Vr 0 ಯಲ್ಪಡುವುದಿಲ್ಲವೇ [ಿೆ] is:+pass|ಪಡ�
 SFX Vr 0 ಯಲ್ಪಡುವುದಿಲ್ಲವೋ [ಿೆ] is:+pass|ಪಡು+v+npst.neg+doubt
 SFX Vr 0 ಯಲ್ಪಡುವುದು [ಿೆ] is:+pass|ಪಡು+v+vn
 SFX Vr 0 ಯಲ್ಪಡುವುದೂ [ಿೆ] is:+pass|ಪಡು+v+vn+also
+SFX Vr 0 ಯಲ್ಪಡುವುದೆಂದು [ಿೆ] is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ಯಲ್ಪಡುವುದೆಂದೂ [ಿೆ] is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯಲ್ಪಡುವುದೇ [ಿೆ] is:+pass|ಪಡು+v+vn+emph
 SFX Vr 0 ಯಲ್ಪಡುವುವು [ಿೆ] is:+pass|ಪಡು+v+fut.3pn
 SFX Vr 0 ಯಲ್ಪಡುವೆ [ಿೆ] is:+pass|ಪಡು+v+fut.1s
@@ -43878,7 +44228,10 @@ SFX Vr 0 ಯುತ್ತಿರಬಹುದಾ [ಿೆ] is:+simul|ಇರು+v+per
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗಿ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾದ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾದರೂ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಾದರೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಆಗು+v+cond
@@ -43888,6 +44241,7 @@ SFX Vr 0 ಯುತ್ತಿರಬಹುದಿದೆ [ಿೆ] is:+simul|ಇರು
 SFX Vr 0 ಯುತ್ತಿರಬಹುದಿರುವ [ಿೆ] is:+simul|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr 0 ಯುತ್ತಿರಬಹುದು [ಿೆ] is:+simul|ಇರು+v+perm
 SFX Vr 0 ಯುತ್ತಿರಬಹುದೂ [ಿೆ] is:+simul|ಇರು+v+perm+also
+SFX Vr 0 ಯುತ್ತಿರಬಹುದೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr 0 ಯುತ್ತಿರಬಹುದೆಂದು [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬಹುದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯುತ್ತಿರಬಹುದೆಂಬ [ಿೆ] is:+simul|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -43900,7 +44254,10 @@ SFX Vr 0 ಯುತ್ತಿರಬಾರದಾ [ಿೆ] is:+simul|ಇರು+v+pro
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗಿ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾದ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾದರೂ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಾದರೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಆಗು+v+cond
@@ -43910,6 +44267,7 @@ SFX Vr 0 ಯುತ್ತಿರಬಾರದಿದೆ [ಿೆ] is:+simul|ಇರು
 SFX Vr 0 ಯುತ್ತಿರಬಾರದಿರುವ [ಿೆ] is:+simul|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr 0 ಯುತ್ತಿರಬಾರದು [ಿೆ] is:+simul|ಇರು+v+proh
 SFX Vr 0 ಯುತ್ತಿರಬಾರದೂ [ಿೆ] is:+simul|ಇರು+v+proh+also
+SFX Vr 0 ಯುತ್ತಿರಬಾರದೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr 0 ಯುತ್ತಿರಬಾರದೆಂದು [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬಾರದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯುತ್ತಿರಬಾರದೆಂಬ [ಿೆ] is:+simul|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -43922,7 +44280,10 @@ SFX Vr 0 ಯುತ್ತಿರಬೇಕಾ [ಿೆ] is:+simul|ಇರು+v+deb+q
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗಿ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗಿದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗಿಲ್ಲ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗುತ್ತದೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr 0 ಯುತ್ತಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾದ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾದರೂ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಾದರೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಆಗು+v+cond
@@ -43932,6 +44293,7 @@ SFX Vr 0 ಯುತ್ತಿರಬೇಕಿದೆ [ಿೆ] is:+simul|ಇರು+v+
 SFX Vr 0 ಯುತ್ತಿರಬೇಕಿರುವ [ಿೆ] is:+simul|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr 0 ಯುತ್ತಿರಬೇಕು [ಿೆ] is:+simul|ಇರು+v+deb
 SFX Vr 0 ಯುತ್ತಿರಬೇಕೂ [ಿೆ] is:+simul|ಇರು+v+deb+also
+SFX Vr 0 ಯುತ್ತಿರಬೇಕೆಂದರೆ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr 0 ಯುತ್ತಿರಬೇಕೆಂದು [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr 0 ಯುತ್ತಿರಬೇಕೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯುತ್ತಿರಬೇಕೆಂಬ [ಿೆ] is:+simul|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -44272,6 +44634,8 @@ SFX Vr 0 ಯುತ್ತಿರುವುದಿಲ್ಲವೇ [ಿೆ] is:+simul|
 SFX Vr 0 ಯುತ್ತಿರುವುದಿಲ್ಲವೋ [ಿೆ] is:+simul|ಇರು+v+npst.neg+doubt
 SFX Vr 0 ಯುತ್ತಿರುವುದು [ಿೆ] is:+simul|ಇರು+v+vn
 SFX Vr 0 ಯುತ್ತಿರುವುದೂ [ಿೆ] is:+simul|ಇರು+v+vn+also
+SFX Vr 0 ಯುತ್ತಿರುವುದೆಂದು [ಿೆ] is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr 0 ಯುತ್ತಿರುವುದೆಂದೂ [ಿೆ] is:+simul|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr 0 ಯುತ್ತಿರುವುದೇ [ಿೆ] is:+simul|ಇರು+v+vn+emph
 SFX Vr 0 ಯುತ್ತಿರುವುವು [ಿೆ] is:+simul|ಇರು+v+fut.3pn
 SFX Vr 0 ಯುತ್ತಿರುವೆ [ಿೆ] is:+simul|ಇರು+v+fut.1s
@@ -48658,7 +49022,10 @@ SFX Vr ು ಲಾಗಬಹುದಾ ು is:+pass|ಆಗು+v+perm+q
 SFX Vr ು ಲಾಗಬಹುದಾಗಿ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಬಹುದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬಹುದಾಗಿದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬಹುದಾದ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಬಹುದಾದರೂ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಬಹುದಾದರೆ ು is:+pass|ಆಗು+v+perm|ಆಗು+v+cond
@@ -48668,6 +49035,7 @@ SFX Vr ು ಲಾಗಬಹುದಿದೆ ು is:+pass|ಆಗು+v+perm|ಇರ�
 SFX Vr ು ಲಾಗಬಹುದಿರುವ ು is:+pass|ಆಗು+v+perm|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಬಹುದು ು is:+pass|ಆಗು+v+perm
 SFX Vr ು ಲಾಗಬಹುದೂ ು is:+pass|ಆಗು+v+perm+also
+SFX Vr ು ಲಾಗಬಹುದೆಂದರೆ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಬಹುದೆಂದು ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಬಹುದೆಂದೂ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಬಹುದೆಂಬ ು is:+pass|ಆಗು+v+perm|ಎನ್ನು+v+rel.npst
@@ -48680,7 +49048,10 @@ SFX Vr ು ಲಾಗಬಾರದಾ ು is:+pass|ಆಗು+v+proh+q
 SFX Vr ು ಲಾಗಬಾರದಾಗಿ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಬಾರದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬಾರದಾಗಿದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬಾರದಾದ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಬಾರದಾದರೂ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಬಾರದಾದರೆ ು is:+pass|ಆಗು+v+proh|ಆಗು+v+cond
@@ -48690,6 +49061,7 @@ SFX Vr ು ಲಾಗಬಾರದಿದೆ ು is:+pass|ಆಗು+v+proh|ಇರ�
 SFX Vr ು ಲಾಗಬಾರದಿರುವ ು is:+pass|ಆಗು+v+proh|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಬಾರದು ು is:+pass|ಆಗು+v+proh
 SFX Vr ು ಲಾಗಬಾರದೂ ು is:+pass|ಆಗು+v+proh+also
+SFX Vr ು ಲಾಗಬಾರದೆಂದರೆ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಬಾರದೆಂದು ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಬಾರದೆಂದೂ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಬಾರದೆಂಬ ು is:+pass|ಆಗು+v+proh|ಎನ್ನು+v+rel.npst
@@ -48702,7 +49074,10 @@ SFX Vr ು ಲಾಗಬೇಕಾ ು is:+pass|ಆಗು+v+deb+q
 SFX Vr ು ಲಾಗಬೇಕಾಗಿ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಬೇಕಾಗಿತ್ತು ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬೇಕಾಗಿದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಬೇಕಾದ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಬೇಕಾದರೂ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಬೇಕಾದರೆ ು is:+pass|ಆಗು+v+deb|ಆಗು+v+cond
@@ -48712,6 +49087,7 @@ SFX Vr ು ಲಾಗಬೇಕಿದೆ ು is:+pass|ಆಗು+v+deb|ಇರು+v+
 SFX Vr ು ಲಾಗಬೇಕಿರುವ ು is:+pass|ಆಗು+v+deb|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಬೇಕು ು is:+pass|ಆಗು+v+deb
 SFX Vr ು ಲಾಗಬೇಕೂ ು is:+pass|ಆಗು+v+deb+also
+SFX Vr ು ಲಾಗಬೇಕೆಂದರೆ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಬೇಕೆಂದು ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಬೇಕೆಂದೂ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಬೇಕೆಂಬ ು is:+pass|ಆಗು+v+deb|ಎನ್ನು+v+rel.npst
@@ -49262,7 +49638,10 @@ SFX Vr ು ಲಾಗಿರಬಹುದಾ ು is:+pass|ಆಗು+v+cp|ಇರು+
 SFX Vr ು ಲಾಗಿರಬಹುದಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಿರಬಹುದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬಹುದಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಿರಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬಹುದಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಿರಬಹುದಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಿರಬಹುದಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -49272,6 +49651,7 @@ SFX Vr ು ಲಾಗಿರಬಹುದಿದೆ ು is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vr ು ಲಾಗಿರಬಹುದಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಿರಬಹುದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm
 SFX Vr ು ಲಾಗಿರಬಹುದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm+also
+SFX Vr ು ಲಾಗಿರಬಹುದೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಿರಬಹುದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಿರಬಹುದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಿರಬಹುದೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -49284,7 +49664,10 @@ SFX Vr ು ಲಾಗಿರಬಾರದಾ ು is:+pass|ಆಗು+v+cp|ಇರು+
 SFX Vr ು ಲಾಗಿರಬಾರದಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಿರಬಾರದಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬಾರದಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಿರಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬಾರದಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಿರಬಾರದಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಿರಬಾರದಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -49294,6 +49677,7 @@ SFX Vr ು ಲಾಗಿರಬಾರದಿದೆ ು is:+pass|ಆಗು+v+cp|ಇ�
 SFX Vr ು ಲಾಗಿರಬಾರದಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಿರಬಾರದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh
 SFX Vr ು ಲಾಗಿರಬಾರದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh+also
+SFX Vr ು ಲಾಗಿರಬಾರದೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಿರಬಾರದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಿರಬಾರದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಿರಬಾರದೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -49306,7 +49690,10 @@ SFX Vr ು ಲಾಗಿರಬೇಕಾ ು is:+pass|ಆಗು+v+cp|ಇರು+v+d
 SFX Vr ು ಲಾಗಿರಬೇಕಾಗಿ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr ು ಲಾಗಿರಬೇಕಾಗಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬೇಕಾಗಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲಾಗಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲಾಗಿರಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr ು ಲಾಗಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲಾಗಿರಬೇಕಾದ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr ು ಲಾಗಿರಬೇಕಾದರೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr ು ಲಾಗಿರಬೇಕಾದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -49316,6 +49703,7 @@ SFX Vr ು ಲಾಗಿರಬೇಕಿದೆ ು is:+pass|ಆಗು+v+cp|ಇರ�
 SFX Vr ು ಲಾಗಿರಬೇಕಿರುವ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr ು ಲಾಗಿರಬೇಕು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb
 SFX Vr ು ಲಾಗಿರಬೇಕೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb+also
+SFX Vr ು ಲಾಗಿರಬೇಕೆಂದರೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr ು ಲಾಗಿರಬೇಕೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr ು ಲಾಗಿರಬೇಕೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಿರಬೇಕೆಂಬ ು is:+pass|ಆಗು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -49657,6 +50045,8 @@ SFX Vr ು ಲಾಗಿರುವುದಿಲ್ಲವೇ ು is:+pass|ಆಗು+
 SFX Vr ು ಲಾಗಿರುವುದಿಲ್ಲವೋ ು is:+pass|ಆಗು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vr ು ಲಾಗಿರುವುದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn
 SFX Vr ು ಲಾಗಿರುವುದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn+also
+SFX Vr ು ಲಾಗಿರುವುದೆಂದು ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr ು ಲಾಗಿರುವುದೆಂದೂ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗಿರುವುದೇ ು is:+pass|ಆಗು+v+cp|ಇರು+v+vn+emph
 SFX Vr ು ಲಾಗಿರುವುವು ು is:+pass|ಆಗು+v+cp|ಇರು+v+fut.3pn
 SFX Vr ು ಲಾಗಿರುವೆ ು is:+pass|ಆಗು+v+cp|ಇರು+v+fut.1s
@@ -50098,6 +50488,8 @@ SFX Vr ು ಲಾಗುವುದಿಲ್ಲವೇ ು is:+pass|ಆಗು+v+npst
 SFX Vr ು ಲಾಗುವುದಿಲ್ಲವೋ ು is:+pass|ಆಗು+v+npst.neg+doubt
 SFX Vr ು ಲಾಗುವುದು ು is:+pass|ಆಗು+v+vn
 SFX Vr ು ಲಾಗುವುದೂ ು is:+pass|ಆಗು+v+vn+also
+SFX Vr ು ಲಾಗುವುದೆಂದು ು is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp
+SFX Vr ು ಲಾಗುವುದೆಂದೂ ು is:+pass|ಆಗು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲಾಗುವುದೇ ು is:+pass|ಆಗು+v+vn+emph
 SFX Vr ು ಲಾಗುವುವು ು is:+pass|ಆಗು+v+fut.3pn
 SFX Vr ು ಲಾಗುವೆ ು is:+pass|ಆಗು+v+fut.1s
@@ -51089,7 +51481,10 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾ ು is:+pass|ಪಡು+v+cp|�
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -51099,6 +51494,7 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಿದೆ ು is:+pass|ಪಡು+
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm+also
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಹುದೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -51111,7 +51507,10 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾ ು is:+pass|ಪಡು+v+cp|�
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -51121,6 +51520,7 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಿದೆ ು is:+pass|ಪಡು+
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh+also
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬಾರದೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -51133,7 +51533,10 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾ ು is:+pass|ಪಡು+v+cp|ಇ�
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾದ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾದರೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಾದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -51143,6 +51546,7 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಿದೆ ು is:+pass|ಪಡು+v+c
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕಿರುವ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb+also
+SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದರೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಟ್ಟಿರಬೇಕೆಂಬ ು is:+pass|ಪಡು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -51485,6 +51889,8 @@ SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೇ ು is:+pass|�
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದಿಲ್ಲವೋ ು is:+pass|ಪಡು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn+also
+SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದೆಂದು ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದೆಂದೂ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವುದೇ ು is:+pass|ಪಡು+v+cp|ಇರು+v+vn+emph
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವುವು ು is:+pass|ಪಡು+v+cp|ಇರು+v+fut.3pn
 SFX Vr ು ಲ್ಪಟ್ಟಿರುವೆ ು is:+pass|ಪಡು+v+cp|ಇರು+v+fut.1s
@@ -51606,7 +52012,10 @@ SFX Vr ು ಲ್ಪಡಬಹುದಾ ು is:+pass|ಪಡು+v+perm+q
 SFX Vr ು ಲ್ಪಡಬಹುದಾಗಿ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಡಬಹುದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬಹುದಾಗಿದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಡಬಹುದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬಹುದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಡಬಹುದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬಹುದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬಹುದಾದ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಡಬಹುದಾದರೂ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಡಬಹುದಾದರೆ ು is:+pass|ಪಡು+v+perm|ಆಗು+v+cond
@@ -51616,6 +52025,7 @@ SFX Vr ು ಲ್ಪಡಬಹುದಿದೆ ು is:+pass|ಪಡು+v+perm|ಇ�
 SFX Vr ು ಲ್ಪಡಬಹುದಿರುವ ು is:+pass|ಪಡು+v+perm|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಡಬಹುದು ು is:+pass|ಪಡು+v+perm
 SFX Vr ು ಲ್ಪಡಬಹುದೂ ು is:+pass|ಪಡು+v+perm+also
+SFX Vr ು ಲ್ಪಡಬಹುದೆಂದರೆ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಡಬಹುದೆಂದು ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಡಬಹುದೆಂದೂ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಡಬಹುದೆಂಬ ು is:+pass|ಪಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -51628,7 +52038,10 @@ SFX Vr ು ಲ್ಪಡಬಾರದಾ ು is:+pass|ಪಡು+v+proh+q
 SFX Vr ು ಲ್ಪಡಬಾರದಾಗಿ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಡಬಾರದಾಗಿತ್ತು ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬಾರದಾಗಿದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಡಬಾರದಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬಾರದಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಡಬಾರದಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬಾರದಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬಾರದಾದ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಡಬಾರದಾದರೂ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಡಬಾರದಾದರೆ ು is:+pass|ಪಡು+v+proh|ಆಗು+v+cond
@@ -51638,6 +52051,7 @@ SFX Vr ು ಲ್ಪಡಬಾರದಿದೆ ು is:+pass|ಪಡು+v+proh|ಇ�
 SFX Vr ು ಲ್ಪಡಬಾರದಿರುವ ು is:+pass|ಪಡು+v+proh|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಡಬಾರದು ು is:+pass|ಪಡು+v+proh
 SFX Vr ು ಲ್ಪಡಬಾರದೂ ು is:+pass|ಪಡು+v+proh+also
+SFX Vr ು ಲ್ಪಡಬಾರದೆಂದರೆ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಡಬಾರದೆಂದು ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಡಬಾರದೆಂದೂ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಡಬಾರದೆಂಬ ು is:+pass|ಪಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -51650,7 +52064,10 @@ SFX Vr ು ಲ್ಪಡಬೇಕಾ ು is:+pass|ಪಡು+v+deb+q
 SFX Vr ು ಲ್ಪಡಬೇಕಾಗಿ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp
 SFX Vr ು ಲ್ಪಡಬೇಕಾಗಿತ್ತು ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬೇಕಾಗಿದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vr ು ಲ್ಪಡಬೇಕಾಗಿರುತ್ತದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬೇಕಾಗಿಲ್ಲ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vr ು ಲ್ಪಡಬೇಕಾಗುತ್ತದೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vr ು ಲ್ಪಡಬೇಕಾಗುತ್ತಿತ್ತು ು is:+pass|ಪಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vr ು ಲ್ಪಡಬೇಕಾದ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+rel.past
 SFX Vr ು ಲ್ಪಡಬೇಕಾದರೂ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+conc
 SFX Vr ು ಲ್ಪಡಬೇಕಾದರೆ ು is:+pass|ಪಡು+v+deb|ಆಗು+v+cond
@@ -51660,6 +52077,7 @@ SFX Vr ು ಲ್ಪಡಬೇಕಿದೆ ು is:+pass|ಪಡು+v+deb|ಇರು
 SFX Vr ು ಲ್ಪಡಬೇಕಿರುವ ು is:+pass|ಪಡು+v+deb|ಇರು+v+rel.npst
 SFX Vr ು ಲ್ಪಡಬೇಕು ು is:+pass|ಪಡು+v+deb
 SFX Vr ು ಲ್ಪಡಬೇಕೂ ು is:+pass|ಪಡು+v+deb+also
+SFX Vr ು ಲ್ಪಡಬೇಕೆಂದರೆ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vr ು ಲ್ಪಡಬೇಕೆಂದು ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vr ು ಲ್ಪಡಬೇಕೆಂದೂ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಡಬೇಕೆಂಬ ು is:+pass|ಪಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -52245,6 +52663,8 @@ SFX Vr ು ಲ್ಪಡುವುದಿಲ್ಲವೇ ು is:+pass|ಪಡು+v+n
 SFX Vr ು ಲ್ಪಡುವುದಿಲ್ಲವೋ ು is:+pass|ಪಡು+v+npst.neg+doubt
 SFX Vr ು ಲ್ಪಡುವುದು ು is:+pass|ಪಡು+v+vn
 SFX Vr ು ಲ್ಪಡುವುದೂ ು is:+pass|ಪಡು+v+vn+also
+SFX Vr ು ಲ್ಪಡುವುದೆಂದು ು is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vr ು ಲ್ಪಡುವುದೆಂದೂ ು is:+pass|ಪಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vr ು ಲ್ಪಡುವುದೇ ು is:+pass|ಪಡು+v+vn+emph
 SFX Vr ು ಲ್ಪಡುವುವು ು is:+pass|ಪಡು+v+fut.3pn
 SFX Vr ು ಲ್ಪಡುವೆ ು is:+pass|ಪಡು+v+fut.1s
@@ -53842,7 +54262,7 @@ SFX Vp 0 ೆನು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನ
 SFX Vp 0 ೆವು [ಕಖಗಘಙಚಛಜಝಞಟಠಡಢಣತಥದಧನಪಫಬಭಮಯರಱಲವಶಷಸಹಳೞ] is:+past.1p
 
 # VerbParticiple
-SFX Vc Y 4674
+SFX Vc Y 4758
 SFX Vc 0 ಕೊಂಡ [ಿು] is:+cp|ಕೊಳ್ಳು+v+rel.past
 SFX Vc 0 ಕೊಂಡಂತಹ [ಿು] is:+cp|ಕೊಳ್ಳು+v+like
 SFX Vc 0 ಕೊಂಡಂತೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+sim
@@ -54399,7 +54819,10 @@ SFX Vc 0 ಕೊಂಡಿರಬಹುದಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಹುದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -54409,6 +54832,7 @@ SFX Vc 0 ಕೊಂಡಿರಬಹುದಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳ
 SFX Vc 0 ಕೊಂಡಿರಬಹುದಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಂಡಿರಬಹುದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm
 SFX Vc 0 ಕೊಂಡಿರಬಹುದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm+also
+SFX Vc 0 ಕೊಂಡಿರಬಹುದೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಂಡಿರಬಹುದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬಹುದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಂಡಿರಬಹುದೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -54421,7 +54845,10 @@ SFX Vc 0 ಕೊಂಡಿರಬಾರದಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬಾರದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -54431,6 +54858,7 @@ SFX Vc 0 ಕೊಂಡಿರಬಾರದಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳ
 SFX Vc 0 ಕೊಂಡಿರಬಾರದಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಂಡಿರಬಾರದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh
 SFX Vc 0 ಕೊಂಡಿರಬಾರದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh+also
+SFX Vc 0 ಕೊಂಡಿರಬಾರದೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಂಡಿರಬಾರದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬಾರದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಂಡಿರಬಾರದೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -54443,7 +54871,10 @@ SFX Vc 0 ಕೊಂಡಿರಬೇಕಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಂಡಿರಬೇಕಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -54453,6 +54884,7 @@ SFX Vc 0 ಕೊಂಡಿರಬೇಕಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು
 SFX Vc 0 ಕೊಂಡಿರಬೇಕಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಂಡಿರಬೇಕು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb
 SFX Vc 0 ಕೊಂಡಿರಬೇಕೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb+also
+SFX Vc 0 ಕೊಂಡಿರಬೇಕೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಂಡಿರಬೇಕೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಂಡಿರಬೇಕೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಂಡಿರಬೇಕೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -54795,6 +55227,8 @@ SFX Vc 0 ಕೊಂಡಿರುವುದಿಲ್ಲವೇ [ಿು] is:+cp|ಕೊ
 SFX Vc 0 ಕೊಂಡಿರುವುದಿಲ್ಲವೋ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+npst.neg+doubt
 SFX Vc 0 ಕೊಂಡಿರುವುದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn
 SFX Vc 0 ಕೊಂಡಿರುವುದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+also
+SFX Vc 0 ಕೊಂಡಿರುವುದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vc 0 ಕೊಂಡಿರುವುದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಂಡಿರುವುದೇ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+vn+emph
 SFX Vc 0 ಕೊಂಡಿರುವುವು [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.3pn
 SFX Vc 0 ಕೊಂಡಿರುವೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+fut.1s
@@ -55170,7 +55604,10 @@ SFX Vc 0 ಕೊಡಬಹುದಾ [ಿು] is:+cp|ಕೊಡು+v+perm+q
 SFX Vc 0 ಕೊಡಬಹುದಾಗಿ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp
 SFX Vc 0 ಕೊಡಬಹುದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬಹುದಾಗಿದೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಡಬಹುದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬಹುದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಡಬಹುದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬಹುದಾದ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಡಬಹುದಾದರೂ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+conc
 SFX Vc 0 ಕೊಡಬಹುದಾದರೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಆಗು+v+cond
@@ -55180,6 +55617,7 @@ SFX Vc 0 ಕೊಡಬಹುದಿದೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಇ�
 SFX Vc 0 ಕೊಡಬಹುದಿರುವ [ಿು] is:+cp|ಕೊಡು+v+perm|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಡಬಹುದು [ಿು] is:+cp|ಕೊಡು+v+perm
 SFX Vc 0 ಕೊಡಬಹುದೂ [ಿು] is:+cp|ಕೊಡು+v+perm+also
+SFX Vc 0 ಕೊಡಬಹುದೆಂದರೆ [ಿು] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಡಬಹುದೆಂದು [ಿು] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಡಬಹುದೆಂದೂ [ಿು] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಡಬಹುದೆಂಬ [ಿು] is:+cp|ಕೊಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -55192,7 +55630,10 @@ SFX Vc 0 ಕೊಡಬಾರದಾ [ಿು] is:+cp|ಕೊಡು+v+proh+q
 SFX Vc 0 ಕೊಡಬಾರದಾಗಿ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp
 SFX Vc 0 ಕೊಡಬಾರದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬಾರದಾಗಿದೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಡಬಾರದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬಾರದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಡಬಾರದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬಾರದಾದ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಡಬಾರದಾದರೂ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+conc
 SFX Vc 0 ಕೊಡಬಾರದಾದರೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಆಗು+v+cond
@@ -55202,6 +55643,7 @@ SFX Vc 0 ಕೊಡಬಾರದಿದೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಇ�
 SFX Vc 0 ಕೊಡಬಾರದಿರುವ [ಿು] is:+cp|ಕೊಡು+v+proh|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಡಬಾರದು [ಿು] is:+cp|ಕೊಡು+v+proh
 SFX Vc 0 ಕೊಡಬಾರದೂ [ಿು] is:+cp|ಕೊಡು+v+proh+also
+SFX Vc 0 ಕೊಡಬಾರದೆಂದರೆ [ಿು] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಡಬಾರದೆಂದು [ಿು] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಡಬಾರದೆಂದೂ [ಿು] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಡಬಾರದೆಂಬ [ಿು] is:+cp|ಕೊಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -55214,7 +55656,10 @@ SFX Vc 0 ಕೊಡಬೇಕಾ [ಿು] is:+cp|ಕೊಡು+v+deb+q
 SFX Vc 0 ಕೊಡಬೇಕಾಗಿ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp
 SFX Vc 0 ಕೊಡಬೇಕಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬೇಕಾಗಿದೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಡಬೇಕಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬೇಕಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಡಬೇಕಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಡಬೇಕಾದ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಡಬೇಕಾದರೂ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+conc
 SFX Vc 0 ಕೊಡಬೇಕಾದರೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಆಗು+v+cond
@@ -55224,6 +55669,7 @@ SFX Vc 0 ಕೊಡಬೇಕಿದೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಇರ�
 SFX Vc 0 ಕೊಡಬೇಕಿರುವ [ಿು] is:+cp|ಕೊಡು+v+deb|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಡಬೇಕು [ಿು] is:+cp|ಕೊಡು+v+deb
 SFX Vc 0 ಕೊಡಬೇಕೂ [ಿು] is:+cp|ಕೊಡು+v+deb+also
+SFX Vc 0 ಕೊಡಬೇಕೆಂದರೆ [ಿು] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಡಬೇಕೆಂದು [ಿು] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಡಬೇಕೆಂದೂ [ಿು] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಡಬೇಕೆಂಬ [ಿು] is:+cp|ಕೊಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -55564,6 +56010,8 @@ SFX Vc 0 ಕೊಡುವುದಿಲ್ಲವೇ [ಿು] is:+cp|ಕೊಡು+v+
 SFX Vc 0 ಕೊಡುವುದಿಲ್ಲವೋ [ಿು] is:+cp|ಕೊಡು+v+npst.neg+doubt
 SFX Vc 0 ಕೊಡುವುದು [ಿು] is:+cp|ಕೊಡು+v+vn
 SFX Vc 0 ಕೊಡುವುದೂ [ಿು] is:+cp|ಕೊಡು+v+vn+also
+SFX Vc 0 ಕೊಡುವುದೆಂದು [ಿು] is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vc 0 ಕೊಡುವುದೆಂದೂ [ಿು] is:+cp|ಕೊಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಡುವುದೇ [ಿು] is:+cp|ಕೊಡು+v+vn+emph
 SFX Vc 0 ಕೊಡುವುವು [ಿು] is:+cp|ಕೊಡು+v+fut.3pn
 SFX Vc 0 ಕೊಡುವೆ [ಿು] is:+cp|ಕೊಡು+v+fut.1s
@@ -55597,7 +56045,10 @@ SFX Vc 0 ಕೊಳ್ಳಬಹುದಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+per
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಹುದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+conc
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+cond
@@ -55607,6 +56058,7 @@ SFX Vc 0 ಕೊಳ್ಳಬಹುದಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು
 SFX Vc 0 ಕೊಳ್ಳಬಹುದಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಳ್ಳಬಹುದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm
 SFX Vc 0 ಕೊಳ್ಳಬಹುದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm+also
+SFX Vc 0 ಕೊಳ್ಳಬಹುದೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಳ್ಳಬಹುದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬಹುದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಳ್ಳಬಹುದೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+perm|ಎನ್ನು+v+rel.npst
@@ -55619,7 +56071,10 @@ SFX Vc 0 ಕೊಳ್ಳಬಾರದಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+pro
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬಾರದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+conc
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಆಗು+v+cond
@@ -55629,6 +56084,7 @@ SFX Vc 0 ಕೊಳ್ಳಬಾರದಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು
 SFX Vc 0 ಕೊಳ್ಳಬಾರದಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಳ್ಳಬಾರದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh
 SFX Vc 0 ಕೊಳ್ಳಬಾರದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh+also
+SFX Vc 0 ಕೊಳ್ಳಬಾರದೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಳ್ಳಬಾರದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬಾರದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಳ್ಳಬಾರದೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+proh|ಎನ್ನು+v+rel.npst
@@ -55641,7 +56097,10 @@ SFX Vc 0 ಕೊಳ್ಳಬೇಕಾ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb+q
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗಿ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗಿಲ್ಲ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc 0 ಕೊಳ್ಳಬೇಕಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾದ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾದರೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+conc
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಾದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cond
@@ -55651,6 +56110,7 @@ SFX Vc 0 ಕೊಳ್ಳಬೇಕಿದೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+
 SFX Vc 0 ಕೊಳ್ಳಬೇಕಿರುವ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಇರು+v+rel.npst
 SFX Vc 0 ಕೊಳ್ಳಬೇಕು [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb
 SFX Vc 0 ಕೊಳ್ಳಬೇಕೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb+also
+SFX Vc 0 ಕೊಳ್ಳಬೇಕೆಂದರೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cond
 SFX Vc 0 ಕೊಳ್ಳಬೇಕೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp
 SFX Vc 0 ಕೊಳ್ಳಬೇಕೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಳ್ಳಬೇಕೆಂಬ [ಿು] is:+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+rel.npst
@@ -56242,6 +56702,8 @@ SFX Vc 0 ಕೊಳ್ಳುವುದಿಲ್ಲವೇ [ಿು] is:+cp|ಕೊಳ
 SFX Vc 0 ಕೊಳ್ಳುವುದಿಲ್ಲವೋ [ಿು] is:+cp|ಕೊಳ್ಳು+v+npst.neg+doubt
 SFX Vc 0 ಕೊಳ್ಳುವುದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+vn
 SFX Vc 0 ಕೊಳ್ಳುವುದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+vn+also
+SFX Vc 0 ಕೊಳ್ಳುವುದೆಂದು [ಿು] is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp
+SFX Vc 0 ಕೊಳ್ಳುವುದೆಂದೂ [ಿು] is:+cp|ಕೊಳ್ಳು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಕೊಳ್ಳುವುದೇ [ಿು] is:+cp|ಕೊಳ್ಳು+v+vn+emph
 SFX Vc 0 ಕೊಳ್ಳುವುವು [ಿು] is:+cp|ಕೊಳ್ಳು+v+fut.3pn
 SFX Vc 0 ಕೊಳ್ಳುವೆ [ಿು] is:+cp|ಕೊಳ್ಳು+v+fut.1s
@@ -56863,7 +57325,10 @@ SFX Vc 0 ಬಿಡಬಹುದಾ [ಿು] is:+cp|ಬಿಡು+v+perm+q
 SFX Vc 0 ಬಿಡಬಹುದಾಗಿ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp
 SFX Vc 0 ಬಿಡಬಹುದಾಗಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬಹುದಾಗಿದೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಬಿಡಬಹುದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬಹುದಾಗಿಲ್ಲ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಬಿಡಬಹುದಾಗುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬಹುದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬಹುದಾದ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+rel.past
 SFX Vc 0 ಬಿಡಬಹುದಾದರೂ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+conc
 SFX Vc 0 ಬಿಡಬಹುದಾದರೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಆಗು+v+cond
@@ -56873,6 +57338,7 @@ SFX Vc 0 ಬಿಡಬಹುದಿದೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಇ�
 SFX Vc 0 ಬಿಡಬಹುದಿರುವ [ಿು] is:+cp|ಬಿಡು+v+perm|ಇರು+v+rel.npst
 SFX Vc 0 ಬಿಡಬಹುದು [ಿು] is:+cp|ಬಿಡು+v+perm
 SFX Vc 0 ಬಿಡಬಹುದೂ [ಿು] is:+cp|ಬಿಡು+v+perm+also
+SFX Vc 0 ಬಿಡಬಹುದೆಂದರೆ [ಿು] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cond
 SFX Vc 0 ಬಿಡಬಹುದೆಂದು [ಿು] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp
 SFX Vc 0 ಬಿಡಬಹುದೆಂದೂ [ಿು] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಬಿಡಬಹುದೆಂಬ [ಿು] is:+cp|ಬಿಡು+v+perm|ಎನ್ನು+v+rel.npst
@@ -56885,7 +57351,10 @@ SFX Vc 0 ಬಿಡಬಾರದಾ [ಿು] is:+cp|ಬಿಡು+v+proh+q
 SFX Vc 0 ಬಿಡಬಾರದಾಗಿ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp
 SFX Vc 0 ಬಿಡಬಾರದಾಗಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬಾರದಾಗಿದೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಬಿಡಬಾರದಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬಾರದಾಗಿಲ್ಲ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಬಿಡಬಾರದಾಗುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬಾರದಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬಾರದಾದ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+rel.past
 SFX Vc 0 ಬಿಡಬಾರದಾದರೂ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+conc
 SFX Vc 0 ಬಿಡಬಾರದಾದರೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಆಗು+v+cond
@@ -56895,6 +57364,7 @@ SFX Vc 0 ಬಿಡಬಾರದಿದೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಇ�
 SFX Vc 0 ಬಿಡಬಾರದಿರುವ [ಿು] is:+cp|ಬಿಡು+v+proh|ಇರು+v+rel.npst
 SFX Vc 0 ಬಿಡಬಾರದು [ಿು] is:+cp|ಬಿಡು+v+proh
 SFX Vc 0 ಬಿಡಬಾರದೂ [ಿು] is:+cp|ಬಿಡು+v+proh+also
+SFX Vc 0 ಬಿಡಬಾರದೆಂದರೆ [ಿು] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cond
 SFX Vc 0 ಬಿಡಬಾರದೆಂದು [ಿು] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp
 SFX Vc 0 ಬಿಡಬಾರದೆಂದೂ [ಿು] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಬಿಡಬಾರದೆಂಬ [ಿು] is:+cp|ಬಿಡು+v+proh|ಎನ್ನು+v+rel.npst
@@ -56907,7 +57377,10 @@ SFX Vc 0 ಬಿಡಬೇಕಾ [ಿು] is:+cp|ಬಿಡು+v+deb+q
 SFX Vc 0 ಬಿಡಬೇಕಾಗಿ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp
 SFX Vc 0 ಬಿಡಬೇಕಾಗಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬೇಕಾಗಿದೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ಬಿಡಬೇಕಾಗಿರುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬೇಕಾಗಿಲ್ಲ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ಬಿಡಬೇಕಾಗುತ್ತದೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc 0 ಬಿಡಬೇಕಾಗುತ್ತಿತ್ತು [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ಬಿಡಬೇಕಾದ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+rel.past
 SFX Vc 0 ಬಿಡಬೇಕಾದರೂ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+conc
 SFX Vc 0 ಬಿಡಬೇಕಾದರೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಆಗು+v+cond
@@ -56917,6 +57390,7 @@ SFX Vc 0 ಬಿಡಬೇಕಿದೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಇರ�
 SFX Vc 0 ಬಿಡಬೇಕಿರುವ [ಿು] is:+cp|ಬಿಡು+v+deb|ಇರು+v+rel.npst
 SFX Vc 0 ಬಿಡಬೇಕು [ಿು] is:+cp|ಬಿಡು+v+deb
 SFX Vc 0 ಬಿಡಬೇಕೂ [ಿು] is:+cp|ಬಿಡು+v+deb+also
+SFX Vc 0 ಬಿಡಬೇಕೆಂದರೆ [ಿು] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cond
 SFX Vc 0 ಬಿಡಬೇಕೆಂದು [ಿು] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp
 SFX Vc 0 ಬಿಡಬೇಕೆಂದೂ [ಿು] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಬಿಡಬೇಕೆಂಬ [ಿು] is:+cp|ಬಿಡು+v+deb|ಎನ್ನು+v+rel.npst
@@ -57257,6 +57731,8 @@ SFX Vc 0 ಬಿಡುವುದಿಲ್ಲವೇ [ಿು] is:+cp|ಬಿಡು+v+
 SFX Vc 0 ಬಿಡುವುದಿಲ್ಲವೋ [ಿು] is:+cp|ಬಿಡು+v+npst.neg+doubt
 SFX Vc 0 ಬಿಡುವುದು [ಿು] is:+cp|ಬಿಡು+v+vn
 SFX Vc 0 ಬಿಡುವುದೂ [ಿು] is:+cp|ಬಿಡು+v+vn+also
+SFX Vc 0 ಬಿಡುವುದೆಂದು [ಿು] is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp
+SFX Vc 0 ಬಿಡುವುದೆಂದೂ [ಿು] is:+cp|ಬಿಡು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc 0 ಬಿಡುವುದೇ [ಿು] is:+cp|ಬಿಡು+v+vn+emph
 SFX Vc 0 ಬಿಡುವುವು [ಿು] is:+cp|ಬಿಡು+v+fut.3pn
 SFX Vc 0 ಬಿಡುವೆ [ಿು] is:+cp|ಬಿಡು+v+fut.1s
@@ -57292,7 +57768,10 @@ SFX Vc 0 ರಬಹುದಾ ಿ is:+cp|ಇರು+v+perm+q
 SFX Vc 0 ರಬಹುದಾಗಿ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vc 0 ರಬಹುದಾಗಿತ್ತು ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ರಬಹುದಾಗಿದೆ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ರಬಹುದಾಗಿರುತ್ತದೆ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ರಬಹುದಾಗಿಲ್ಲ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ರಬಹುದಾಗುತ್ತದೆ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc 0 ರಬಹುದಾಗುತ್ತಿತ್ತು ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ರಬಹುದಾದ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vc 0 ರಬಹುದಾದರೂ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vc 0 ರಬಹುದಾದರೆ ಿ is:+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -57302,6 +57781,7 @@ SFX Vc 0 ರಬಹುದಿದೆ ಿ is:+cp|ಇರು+v+perm|ಇರು+v+pres.3
 SFX Vc 0 ರಬಹುದಿರುವ ಿ is:+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vc 0 ರಬಹುದು ಿ is:+cp|ಇರು+v+perm
 SFX Vc 0 ರಬಹುದೂ ಿ is:+cp|ಇರು+v+perm+also
+SFX Vc 0 ರಬಹುದೆಂದರೆ ಿ is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vc 0 ರಬಹುದೆಂದು ಿ is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vc 0 ರಬಹುದೆಂದೂ ಿ is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc 0 ರಬಹುದೆಂಬ ಿ is:+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -57314,7 +57794,10 @@ SFX Vc 0 ರಬಾರದಾ ಿ is:+cp|ಇರು+v+proh+q
 SFX Vc 0 ರಬಾರದಾಗಿ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vc 0 ರಬಾರದಾಗಿತ್ತು ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ರಬಾರದಾಗಿದೆ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ರಬಾರದಾಗಿರುತ್ತದೆ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ರಬಾರದಾಗಿಲ್ಲ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ರಬಾರದಾಗುತ್ತದೆ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc 0 ರಬಾರದಾಗುತ್ತಿತ್ತು ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ರಬಾರದಾದ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vc 0 ರಬಾರದಾದರೂ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vc 0 ರಬಾರದಾದರೆ ಿ is:+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -57324,6 +57807,7 @@ SFX Vc 0 ರಬಾರದಿದೆ ಿ is:+cp|ಇರು+v+proh|ಇರು+v+pres.3
 SFX Vc 0 ರಬಾರದಿರುವ ಿ is:+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vc 0 ರಬಾರದು ಿ is:+cp|ಇರು+v+proh
 SFX Vc 0 ರಬಾರದೂ ಿ is:+cp|ಇರು+v+proh+also
+SFX Vc 0 ರಬಾರದೆಂದರೆ ಿ is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vc 0 ರಬಾರದೆಂದು ಿ is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vc 0 ರಬಾರದೆಂದೂ ಿ is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc 0 ರಬಾರದೆಂಬ ಿ is:+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -57336,7 +57820,10 @@ SFX Vc 0 ರಬೇಕಾ ಿ is:+cp|ಇರು+v+deb+q
 SFX Vc 0 ರಬೇಕಾಗಿ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vc 0 ರಬೇಕಾಗಿತ್ತು ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc 0 ರಬೇಕಾಗಿದೆ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc 0 ರಬೇಕಾಗಿರುತ್ತದೆ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc 0 ರಬೇಕಾಗಿಲ್ಲ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc 0 ರಬೇಕಾಗುತ್ತದೆ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc 0 ರಬೇಕಾಗುತ್ತಿತ್ತು ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc 0 ರಬೇಕಾದ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vc 0 ರಬೇಕಾದರೂ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vc 0 ರಬೇಕಾದರೆ ಿ is:+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -57346,6 +57833,7 @@ SFX Vc 0 ರಬೇಕಿದೆ ಿ is:+cp|ಇರು+v+deb|ಇರು+v+pres.3sn
 SFX Vc 0 ರಬೇಕಿರುವ ಿ is:+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vc 0 ರಬೇಕು ಿ is:+cp|ಇರು+v+deb
 SFX Vc 0 ರಬೇಕೂ ಿ is:+cp|ಇರು+v+deb+also
+SFX Vc 0 ರಬೇಕೆಂದರೆ ಿ is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vc 0 ರಬೇಕೆಂದು ಿ is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vc 0 ರಬೇಕೆಂದೂ ಿ is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc 0 ರಬೇಕೆಂಬ ಿ is:+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -57686,6 +58174,8 @@ SFX Vc 0 ರುವುದಿಲ್ಲವೇ ಿ is:+cp|ಇರು+v+npst.neg+emph
 SFX Vc 0 ರುವುದಿಲ್ಲವೋ ಿ is:+cp|ಇರು+v+npst.neg+doubt
 SFX Vc 0 ರುವುದು ಿ is:+cp|ಇರು+v+vn
 SFX Vc 0 ರುವುದೂ ಿ is:+cp|ಇರು+v+vn+also
+SFX Vc 0 ರುವುದೆಂದು ಿ is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vc 0 ರುವುದೆಂದೂ ಿ is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc 0 ರುವುದೇ ಿ is:+cp|ಇರು+v+vn+emph
 SFX Vc 0 ರುವುವು ಿ is:+cp|ಇರು+v+fut.3pn
 SFX Vc 0 ರುವೆ ಿ is:+cp|ಇರು+v+fut.1s
@@ -58084,7 +58574,10 @@ SFX Vc ು ಿರಬಹುದಾ ು is:+cp|ಇರು+v+perm+q
 SFX Vc ು ಿರಬಹುದಾಗಿ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp
 SFX Vc ು ಿರಬಹುದಾಗಿತ್ತು ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬಹುದಾಗಿದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc ು ಿರಬಹುದಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc ು ಿರಬಹುದಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc ು ಿರಬಹುದಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+npst.3sn
+SFX Vc ು ಿರಬಹುದಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+perm|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬಹುದಾದ ು is:+cp|ಇರು+v+perm|ಆಗು+v+rel.past
 SFX Vc ು ಿರಬಹುದಾದರೂ ು is:+cp|ಇರು+v+perm|ಆಗು+v+conc
 SFX Vc ು ಿರಬಹುದಾದರೆ ು is:+cp|ಇರು+v+perm|ಆಗು+v+cond
@@ -58094,6 +58587,7 @@ SFX Vc ು ಿರಬಹುದಿದೆ ು is:+cp|ಇರು+v+perm|ಇರು+v+p
 SFX Vc ು ಿರಬಹುದಿರುವ ು is:+cp|ಇರು+v+perm|ಇರು+v+rel.npst
 SFX Vc ು ಿರಬಹುದು ು is:+cp|ಇರು+v+perm
 SFX Vc ು ಿರಬಹುದೂ ು is:+cp|ಇರು+v+perm+also
+SFX Vc ು ಿರಬಹುದೆಂದರೆ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cond
 SFX Vc ು ಿರಬಹುದೆಂದು ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp
 SFX Vc ು ಿರಬಹುದೆಂದೂ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+cp+also
 SFX Vc ು ಿರಬಹುದೆಂಬ ು is:+cp|ಇರು+v+perm|ಎನ್ನು+v+rel.npst
@@ -58106,7 +58600,10 @@ SFX Vc ು ಿರಬಾರದಾ ು is:+cp|ಇರು+v+proh+q
 SFX Vc ು ಿರಬಾರದಾಗಿ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp
 SFX Vc ು ಿರಬಾರದಾಗಿತ್ತು ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬಾರದಾಗಿದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc ು ಿರಬಾರದಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc ು ಿರಬಾರದಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc ು ಿರಬಾರದಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+npst.3sn
+SFX Vc ು ಿರಬಾರದಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+proh|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬಾರದಾದ ು is:+cp|ಇರು+v+proh|ಆಗು+v+rel.past
 SFX Vc ು ಿರಬಾರದಾದರೂ ು is:+cp|ಇರು+v+proh|ಆಗು+v+conc
 SFX Vc ು ಿರಬಾರದಾದರೆ ು is:+cp|ಇರು+v+proh|ಆಗು+v+cond
@@ -58116,6 +58613,7 @@ SFX Vc ು ಿರಬಾರದಿದೆ ು is:+cp|ಇರು+v+proh|ಇರು+v+p
 SFX Vc ು ಿರಬಾರದಿರುವ ು is:+cp|ಇರು+v+proh|ಇರು+v+rel.npst
 SFX Vc ು ಿರಬಾರದು ು is:+cp|ಇರು+v+proh
 SFX Vc ು ಿರಬಾರದೂ ು is:+cp|ಇರು+v+proh+also
+SFX Vc ು ಿರಬಾರದೆಂದರೆ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cond
 SFX Vc ು ಿರಬಾರದೆಂದು ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp
 SFX Vc ು ಿರಬಾರದೆಂದೂ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+cp+also
 SFX Vc ು ಿರಬಾರದೆಂಬ ು is:+cp|ಇರು+v+proh|ಎನ್ನು+v+rel.npst
@@ -58128,7 +58626,10 @@ SFX Vc ು ಿರಬೇಕಾ ು is:+cp|ಇರು+v+deb+q
 SFX Vc ು ಿರಬೇಕಾಗಿ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp
 SFX Vc ು ಿರಬೇಕಾಗಿತ್ತು ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬೇಕಾಗಿದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn
+SFX Vc ು ಿರಬೇಕಾಗಿರುತ್ತದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+npst.3sn
+SFX Vc ು ಿರಬೇಕಾಗಿಲ್ಲ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg
 SFX Vc ು ಿರಬೇಕಾಗುತ್ತದೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+npst.3sn
+SFX Vc ು ಿರಬೇಕಾಗುತ್ತಿತ್ತು ು is:+cp|ಇರು+v+deb|ಆಗು+v+simul|ಇರು+v+past.3sn
 SFX Vc ು ಿರಬೇಕಾದ ು is:+cp|ಇರು+v+deb|ಆಗು+v+rel.past
 SFX Vc ು ಿರಬೇಕಾದರೂ ು is:+cp|ಇರು+v+deb|ಆಗು+v+conc
 SFX Vc ು ಿರಬೇಕಾದರೆ ು is:+cp|ಇರು+v+deb|ಆಗು+v+cond
@@ -58138,6 +58639,7 @@ SFX Vc ು ಿರಬೇಕಿದೆ ು is:+cp|ಇರು+v+deb|ಇರು+v+pres.
 SFX Vc ು ಿರಬೇಕಿರುವ ು is:+cp|ಇರು+v+deb|ಇರು+v+rel.npst
 SFX Vc ು ಿರಬೇಕು ು is:+cp|ಇರು+v+deb
 SFX Vc ು ಿರಬೇಕೂ ು is:+cp|ಇರು+v+deb+also
+SFX Vc ು ಿರಬೇಕೆಂದರೆ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cond
 SFX Vc ು ಿರಬೇಕೆಂದು ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp
 SFX Vc ು ಿರಬೇಕೆಂದೂ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+cp+also
 SFX Vc ು ಿರಬೇಕೆಂಬ ು is:+cp|ಇರು+v+deb|ಎನ್ನು+v+rel.npst
@@ -58478,6 +58980,8 @@ SFX Vc ು ಿರುವುದಿಲ್ಲವೇ ು is:+cp|ಇರು+v+npst.neg+
 SFX Vc ು ಿರುವುದಿಲ್ಲವೋ ು is:+cp|ಇರು+v+npst.neg+doubt
 SFX Vc ು ಿರುವುದು ು is:+cp|ಇರು+v+vn
 SFX Vc ು ಿರುವುದೂ ು is:+cp|ಇರು+v+vn+also
+SFX Vc ು ಿರುವುದೆಂದು ು is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp
+SFX Vc ು ಿರುವುದೆಂದೂ ು is:+cp|ಇರು+v+vn|ಎನ್ನು+v+cp+also
 SFX Vc ು ಿರುವುದೇ ು is:+cp|ಇರು+v+vn+emph
 SFX Vc ು ಿರುವುವು ು is:+cp|ಇರು+v+fut.3pn
 SFX Vc ು ಿರುವೆ ು is:+cp|ಇರು+v+fut.1s

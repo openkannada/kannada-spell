@@ -236,9 +236,13 @@ const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
     ("ಆಗುತ್ತದೆ", "|ಆಗು+v+npst.3sn"),
     ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
     ("ಆಗಿತ್ತು", "|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಆಗಿಲ್ಲ", "|ಆಗು+v+cp|ಇರು+v+neg"),
+    ("ಆಗಿರುತ್ತದೆ", "|ಆಗು+v+cp|ಇರು+v+npst.3sn"),
+    ("ಆಗುತ್ತಿತ್ತು", "|ಆಗು+v+simul|ಇರು+v+past.3sn"),
     ("ಇದೆ", "|ಇರು+v+pres.3sn"),
     ("ಇತ್ತು", "|ಇರು+v+past.3sn"),
     ("ಇರುವ", "|ಇರು+v+rel.npst"),
+    ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
     ("ಎಂದು", "|ಎನ್ನು+v+cp"),
     ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
     ("ಎಂಬ", "|ಎನ್ನು+v+rel.npst"),
@@ -252,6 +256,8 @@ const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
     ("ಆಗಿಯೂ", "|ಆಗು+v+cp+also"),
     ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
     ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಎಂದು", "|ಎನ್ನು+v+cp"),
+    ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
 ];
 
 /// A verb whose past stem or participle does not follow the regular pattern.
@@ -1080,6 +1086,8 @@ mod tests {
             ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾದ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+rel.past"),
             ("ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು", "+cp|ಕೊಳ್ಳು+v+deb|ಎನ್ನು+v+cp"),
             ("ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ", "+cp|ಕೊಳ್ಳು+v+perm|ಆಗು+v+rel.past"),
+            ("ಮಾಡಿರಬೇಕಾಗಿಲ್ಲ", "+cp|ಇರು+v+deb|ಆಗು+v+cp|ಇರು+v+neg"),
+            ("ಮಾಡಿರುವುದೆಂದು", "+cp|ಇರು+v+vn|ಎನ್ನು+v+cp"),
         ] {
             assert!(has(&forms, text, tags), "{text} {tags}");
         }
