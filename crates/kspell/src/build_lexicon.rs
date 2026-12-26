@@ -415,6 +415,15 @@ mod tests {
     }
 
     #[test]
+    fn to_speak_is_closed_class_with_its_verb_forms() {
+        let analyzer = closed_class();
+        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು"]
+        {
+            assert!(analyzer.accepts(form), "{form}");
+        }
+    }
+
+    #[test]
     fn number_words_to_99_and_their_ordinals_are_closed_class() {
         const TENS: &[&str] = &[
             "ಇಪ್ಪತ್ತ",

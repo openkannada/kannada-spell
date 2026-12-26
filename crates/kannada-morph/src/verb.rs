@@ -8,6 +8,7 @@ use std::sync::OnceLock;
 use crate::form::{Form, extend};
 use crate::noun::{CLITICS, Declension, cases, fused_existential, predicates};
 use crate::sandhi::{Junction, join};
+use crate::script::{akshara_count, vowel_sign};
 
 /// Endings on the root, as in ಮಾಡು + ಉತ್ತಾನೆ = ಮಾಡುತ್ತಾನೆ and ಬರೆ + ಅಲು = ಬರೆಯಲು.
 const ROOT_ENDINGS: &[(&str, &str)] = &[
@@ -351,6 +352,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಹೊರು", &["ಹೊತ್ತ"], &["ಹೊತ್ತು"], &["ಹೊತ್ತಿತು"]),
     irregular("ಕೊಯ್ಯು", &["ಕೊಯ್ದ"], &["ಕೊಯ್ದು"], &["ಕೊಯ್ದಿತು"]),
     irregular("ಒಯ್ಯು", &["ಒಯ್ದ"], &["ಒಯ್ದು"], &["ಒಯ್ದಿತು"]),
+    irregular("ಹೊಯ್ಯು", &["ಹೊಯ್ದ"], &["ಹೊಯ್ದು"], &["ಹೊಯ್ದಿತು"]),
+    irregular("ತೊಯ್ಯು", &["ತೊಯ್ದ"], &["ತೊಯ್ದು"], &["ತೊಯ್ದಿತು"]),
     irregular("ಕಾಯು", &["ಕಾದ"], &["ಕಾದು"], &["ಕಾಯಿತು"]),
     irregular("ಸಲ್ಲು", &["ಸಂದ"], &["ಸಂದು"], &["ಸಂದಿತು"]),
     irregular("ಮೀಯು", &["ಮಿಂದ"], &["ಮಿಂದು"], &["ಮಿಂದಿತು"]),
@@ -361,20 +364,45 @@ pub fn irregular_verb(root: &str) -> Option<&'static IrregularVerb> {
     IRREGULAR_VERBS.iter().find(|v| v.root == root)
 }
 
-/// Endings of compound verbs that conjugate like an irregular verb, and whether
-/// the compound voices its first consonant: ಒಳಗೊಳ್ಳು is ಒಳ + ಕೊಳ್ಳು, ಹೊರಬರು is ಹೊರ + ಬರು.
-const COMPOUND_HEADS: &[(&str, &str, bool)] = &[
-    ("ಕೊಳ್ಳು", "ಕೊಳ್ಳು", false),
-    ("ಗೊಳ್ಳು", "ಕೊಳ್ಳು", true),
-    ("ಕೊಡು", "ಕೊಡು", false),
-    ("ಗೊಡು", "ಕೊಡು", true),
-    ("ಬಿಡು", "ಬಿಡು", false),
-    ("ಹೋಗು", "ಹೋಗು", false),
-    ("ಬರು", "ಬರು", false),
-    ("ತರು", "ತರು", false),
-    ("ಪಡು", "ಪಡು", false),
-    ("ನಿಲ್ಲು", "ನಿಲ್ಲು", false),
+/// Endings of compound verbs that conjugate like an irregular verb, and that verb. A compound
+/// may voice its first consonant: ಒಳಗೊಳ್ಳು is ಒಳ + ಕೊಳ್ಳು, ಹದಗೆಡು is ಹದ + ಕೆಡು.
+const COMPOUND_HEADS: &[(&str, &str)] = &[
+    ("ಕೊಳ್ಳು", "ಕೊಳ್ಳು"),
+    ("ಗೊಳ್ಳು", "ಕೊಳ್ಳು"),
+    ("ಕೊಡು", "ಕೊಡು"),
+    ("ಗೊಡು", "ಕೊಡು"),
+    ("ಬಿಡು", "ಬಿಡು"),
+    ("ಹೋಗು", "ಹೋಗು"),
+    ("ಬರು", "ಬರು"),
+    ("ತರು", "ತರು"),
+    ("ಪಡು", "ಪಡು"),
+    ("ನಿಲ್ಲು", "ನಿಲ್ಲು"),
+    ("ಬೀಳು", "ಬೀಳು"),
+    ("ಕಾಣು", "ಕಾಣು"),
+    ("ಗಾಣು", "ಕಾಣು"),
+    ("ಕೆಡು", "ಕೆಡು"),
+    ("ಗೆಡು", "ಕೆಡು"),
+    ("ತೊಡು", "ತೊಡು"),
+    ("ತಿನ್ನು", "ತಿನ್ನು"),
+    ("ಸೋಲು", "ಸೋಲು"),
+    ("ಹೊರು", "ಹೊರು"),
+    ("ಕಾಯು", "ಕಾಯು"),
+    ("ಗಾಯು", "ಕಾಯು"),
+    ("ಮರೆ", "ಮರೆ"),
+    ("ಕಲಿ", "ಕಲಿ"),
 ];
+
+/// Compounds of the irregular verbs that begin with a vowel, which joins the word before it:
+/// ಹೆಸರಿಡು is ಹೆಸರು + ಇಡು, ಮೇಲೇಳು is ಮೇಲೆ + ಏಳು.
+const COMPOUND_VOWEL_HEADS: &[(&str, &str)] = &[
+    ("ಿಡು", "ಇಡು"),
+    ("ೇಳು", "ಏಳು"),
+    ("ೆನ್ನು", "ಎನ್ನು"),
+    ("ೊಯ್ಯು", "ಒಯ್ಯು"),
+];
+
+/// "Say" and "hear", and their older and voiced spellings, are regular and also end in ೇಳು.
+const NOT_COMPOUNDS_OF_RISE: &[&str] = &["ಹೇಳು", "ಕೇಳು", "ಗೇಳು", "ವೇಳು", "ಪೇಳು"];
 
 /// The stems of an irregular verb, or of a compound ending in one, spelled out.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -390,22 +418,34 @@ pub struct Stems {
 /// The irregular stems of `root`: its own, or those of the irregular verb it ends in.
 pub fn irregular_stems(root: &str) -> Option<Stems> {
     if let Some(verb) = irregular_verb(root) {
-        return Some(spell(verb, "", false));
+        return Some(spell(verb, "", None));
     }
-    COMPOUND_HEADS.iter().find_map(|&(ending, head, voiced)| {
+    let compound = COMPOUND_HEADS.iter().find_map(|&(ending, head)| {
         let prefix = root.strip_suffix(ending).filter(|p| !p.is_empty())?;
-        Some(spell(irregular_verb(head)?, prefix, voiced))
+        Some(spell(irregular_verb(head)?, prefix, ending.chars().next()))
+    });
+    compound.or_else(|| {
+        if NOT_COMPOUNDS_OF_RISE.iter().any(|v| root.ends_with(v)) {
+            return None;
+        }
+        COMPOUND_VOWEL_HEADS.iter().find_map(|&(ending, head)| {
+            let prefix = root
+                .strip_suffix(ending)
+                .filter(|p| akshara_count(p) >= 2)?;
+            Some(spell(irregular_verb(head)?, prefix, None))
+        })
     })
 }
 
-fn spell(verb: &IrregularVerb, prefix: &str, voiced: bool) -> Stems {
+/// The stems of `verb` after `prefix`: an initial vowel becomes a sign, and an initial
+/// consonant becomes `initial`, the one the compound is spelled with.
+fn spell(verb: &IrregularVerb, prefix: &str, initial: Option<char>) -> Stems {
     let stem = |s: &str| {
-        let s = if voiced {
-            s.replacen('ಕ', "ಗ", 1)
-        } else {
-            s.to_string()
+        let Some(first) = s.chars().next().filter(|_| !prefix.is_empty()) else {
+            return s.to_string();
         };
-        format!("{prefix}{s}")
+        let joined = vowel_sign(first).or(initial).unwrap_or(first);
+        format!("{prefix}{joined}{}", &s[first.len_utf8()..])
     };
     let all = |list: &[&str]| list.iter().map(|s| stem(s)).collect();
     Stems {
@@ -427,7 +467,7 @@ fn spell(verb: &IrregularVerb, prefix: &str, voiced: bool) -> Stems {
 enum Depth {
     /// As [`Depth::Base`], and no quotative either: the forms of ಎನ್ನು itself.
     Quoted,
-    /// No auxiliaries. The forms of ಇರು, ಎನ್ನು, ಕೊಳ್ಳು and ಬಿಡು when they are fused to another word.
+    /// No auxiliaries. The forms of ಇರು, ಎನ್ನು, ಕೊಳ್ಳು, ಬಿಡು and ಕೊಡು when they are fused to another word.
     Base,
     /// Only ಇರು. Used for the copula ಆಗು, whose fused forms include ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
     Copula,
@@ -593,6 +633,7 @@ fn participle_forms(participle: &str, depth: Depth) -> Vec<Form> {
     if depth == Depth::Full {
         forms.extend(host.compose("ಕೊಳ್ಳು", auxiliary_forms("ಕೊಳ್ಳು")));
         forms.extend(host.compose("ಬಿಡು", auxiliary_forms("ಬಿಡು")));
+        forms.extend(host.compose("ಕೊಡು", auxiliary_forms("ಕೊಡು")));
     }
     forms
 }
@@ -605,14 +646,14 @@ fn past_3sn_form(text: &str) -> Form {
     }
 }
 
-fn listed_forms(verb: &Stems, depth: Depth) -> Vec<Form> {
+fn listed_forms(verb: &Stems) -> Vec<Form> {
     let listed = verb.extra.iter().map(|(text, tags)| Form {
         text: text.to_string(),
         tags: tags.to_string(),
         next: crate::sandhi::junction_after(text),
     });
     let finite = verb.past_3sn.iter().map(|t| past_3sn_form(t));
-    with_clause_ends(finite.chain(listed).collect(), depth)
+    finite.chain(listed).collect()
 }
 
 /// Every form of an irregular verb, built from its spelled-out stems.
@@ -624,7 +665,11 @@ fn irregular_forms(verb: &Stems, depth: Depth) -> Vec<Form> {
             .iter()
             .flat_map(|p| participle_forms(p, depth)),
     );
-    forms.extend(listed_forms(verb, depth));
+    forms.extend(if depth == Depth::Full {
+        irregular_listed_forms(verb)
+    } else {
+        with_clause_ends(listed_forms(verb), depth)
+    });
     for (text, tags, declension) in &verb.nouns {
         forms.extend(cases(
             &Form::stem(text, Junction::Elide).tagged(tags),
@@ -653,8 +698,13 @@ pub fn irregular_verb_forms(verb: &Stems) -> Vec<Form> {
 }
 
 /// The forms of an irregular verb that no stem gives, such as ಬಂತು, and their endings: ಬಂತೇ.
+/// A compound gets the forms alone, since there are over 1,000 compounds and ಹೆಸರಿಟ್ಟಿತೇ is rare.
 pub fn irregular_listed_forms(verb: &Stems) -> Vec<Form> {
-    listed_forms(verb, Depth::Full)
+    if irregular_verb(&verb.root).is_some() {
+        with_clause_ends(listed_forms(verb), Depth::Full)
+    } else {
+        listed_forms(verb)
+    }
 }
 
 /// The forms of an irregular root that are built on the root itself.
@@ -678,6 +728,7 @@ pub fn participle_stem_forms(participle: &str) -> Vec<Form> {
 const AUXILIARIES: &[(&str, Depth, bool)] = &[
     ("ಕೊಳ್ಳು", Depth::Copula, false),
     ("ಬಿಡು", Depth::Base, false),
+    ("ಕೊಡು", Depth::Base, false),
     ("ಪಡು", Depth::Copula, true),
 ];
 
@@ -884,6 +935,8 @@ mod tests {
             ("ಮಾಡದಂತೆ", "+rel.neg+sim"),
             ("ಮಾಡದಿರುವುದು", "+neg.cp|ಇರು+v+vn"),
             ("ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ", "+cp|ಕೊಳ್ಳು+v+cp|ಇರು+v+pres.3sm"),
+            ("ಮಾಡಿಕೊಡಿ", "+cp|ಕೊಡು+v+imp.2p"),
+            ("ಮಾಡಿಕೊಟ್ಟರು", "+cp|ಕೊಡು+v+past.3p"),
             ("ಮಾಡಲ್ಪಟ್ಟಿತು", "+pass|ಪಡು+v+past.3sn"),
             ("ಮಾಡಲ್ಪಟ್ಟಿದೆ", "+pass|ಪಡು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
@@ -1041,13 +1094,42 @@ mod tests {
         assert_eq!(stems.participle, ["ಒಳಗೊಂಡು"]);
         let stems = irregular_stems("ಹೊರಬರು").unwrap();
         assert_eq!(stems.past_3sn, ["ಹೊರಬಂತು", "ಹೊರಬಂದಿತು"]);
-        assert!(irregular_stems("ಮಾಡು").is_none());
+        for (root, past) in [
+            ("ಹೊರಬೀಳು", "ಹೊರಬಿದ್ದ"),
+            ("ಸರಿಕಾಣು", "ಸರಿಕಂಡ"),
+            ("ಮನಗಾಣು", "ಮನಗಂಡ"),
+            ("ತಲೆಕೆಡು", "ತಲೆಕೆಟ್ಟ"),
+            ("ಹದಗೆಡು", "ಹದಗೆಟ್ಟ"),
+            ("ಪಣತೊಡು", "ಪಣತೊಟ್ಟ"),
+            ("ತಲೆತಿನ್ನು", "ತಲೆತಿಂದ"),
+            ("ಮನಸೋಲು", "ಮನಸೋತ"),
+            ("ಹೊಣೆಹೊರು", "ಹೊಣೆಹೊತ್ತ"),
+            ("ದಾರಿಕಾಯು", "ದಾರಿಕಾದ"),
+            ("ಕಡೆಗಾಯು", "ಕಡೆಗಾದ"),
+            ("ಮೈಮರೆ", "ಮೈಮರೆತ"),
+            ("ಪಾಠಕಲಿ", "ಪಾಠಕಲಿತ"),
+            ("ಹೆಸರಿಡು", "ಹೆಸರಿಟ್ಟ"),
+            ("ಮೇಲೇಳು", "ಮೇಲೆದ್ದ"),
+            ("ಜುಮ್ಮೆನ್ನು", "ಜುಮ್ಮೆಂದ"),
+            ("ಕರೆದೊಯ್ಯು", "ಕರೆದೊಯ್ದ"),
+            ("ಹೊಯ್ಯು", "ಹೊಯ್ದ"),
+            ("ತೊಯ್ಯು", "ತೊಯ್ದ"),
+        ] {
+            assert_eq!(irregular_stems(root).unwrap().past, [past], "{root}");
+        }
+        for root in ["ಮಾಡು", "ತಿಳಿಹೇಳು", "ಕಿವಿಗೇಳು", "ಕಿಡು"]
+        {
+            assert!(irregular_stems(root).is_none(), "{root}");
+        }
         assert!(irregular_stems("ಬರು").is_some_and(|s| s.root == "ಬರು"));
+        let listed = |root| irregular_listed_forms(&irregular_stems(root).unwrap());
+        assert!(has(&listed("ಬರು"), "ಬಂತೇ", "+past.3sn+emph"));
+        assert_eq!(listed("ಹೆಸರಿಡು"), [past_3sn_form("ಹೆಸರಿಟ್ಟಿತು")]);
     }
 
     #[test]
     fn irregular_verb_count_matches_the_readme() {
-        assert_eq!(IRREGULAR_VERBS.len(), 42);
+        assert_eq!(IRREGULAR_VERBS.len(), 44);
     }
 
     #[test]

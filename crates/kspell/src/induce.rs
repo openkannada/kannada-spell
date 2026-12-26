@@ -6,16 +6,18 @@
 //! A stem is induced when at least [`MIN_FORMS`] distinct words in the training
 //! counts are its inflected forms in 1 noun class, as ಬೆಂಗಳೂರು, ಬೆಂಗಳೂರಿನ and
 //! ಬೆಂಗಳೂರಿನಲ್ಲಿ are for ಬೆಂಗಳೂರು. Candidates are taken greedily, the best
-//! supported first, and each word supports only 1 stem. Verbs that end in ಿಸು,
-//! ಗೊಳ್ಳು or ಪಡು are taken before nouns: ಚಿತ್ರೀಕರಿಸು, ಪ್ರದರ್ಶನಗೊಳ್ಳು. Frequent words that
-//! are still unexplained are added whole. A word 1 confusion away from a much
-//! more frequent accepted word is treated as a misspelling and left out: ಹಾಗು
-//! for ಹಾಗೂ. So is a word that is not clean Kannada script, and, when the
-//! corpus is a set of documents, a word seen in fewer than [`MIN_DOCUMENTS`] of
-//! them, which keeps out the damage of 1 badly converted document.
+//! supported first, and each word supports only 1 stem. Verbs that end in ಿಸು
+//! or in a verb that makes compounds are taken before nouns: ಚಿತ್ರೀಕರಿಸು,
+//! ಪ್ರದರ್ಶನಗೊಳ್ಳು, ಮರೆತುಹೋಗು. Frequent words that are still unexplained are added
+//! whole. A word 1 confusion away from a much more frequent accepted word is
+//! treated as a misspelling and left out: ಹಾಗು for ಹಾಗೂ. So is a word that is not
+//! clean Kannada script, and, when the corpus is a set of documents, a word seen
+//! in fewer than [`MIN_DOCUMENTS`] of them, which keeps out the damage of 1 badly
+//! converted document.
 
 use std::collections::{HashMap, HashSet};
 use std::hash::Hash;
+use std::sync::OnceLock;
 
 use kannada_morph::Analyzer;
 use kannada_morph::class::Class;
@@ -244,44 +246,67 @@ fn shows_a_noun(rule: &Rule) -> bool {
     }
 }
 
-/// Endings that make a verb of a noun or adjective: ಸಕ್ರಿಯಗೊಳಿಸು, ಸ್ಪಷ್ಟಪಡಿಸು, ಪ್ರದರ್ಶನಗೊಳ್ಳು, ಭಯಪಡು.
-const VERB_MAKERS: &[&str] = &["ಗೊಳಿಸು", "ಪಡಿಸು", "ಗೊಳ್ಳು", "ಪಡು"];
+/// Verbs that Kannada joins to a word to make a new verb: ಸಕ್ರಿಯಗೊಳಿಸು, ಸ್ಪಷ್ಟಪಡಿಸು, ರದ್ದುಮಾಡು,
+/// ಪ್ರದರ್ಶನಗೊಳ್ಳು, ಮರೆತುಹೋಗು, ಮುಚ್ಚಿಡು, ಕರೆದೊಯ್ಯು.
+const REGULAR_MAKERS: &[&str] = &["ಗೊಳಿಸು", "ಪಡಿಸು", "ಮಾಡು", "ಹಾಕು", "ಹಿಡಿ", "ನೀಡು"];
+const IRREGULAR_MAKERS: &[&str] = &["ಗೊಳ್ಳು", "ಪಡು", "ಹೋಗು", "ಕೊಡು", "ಬರು", "ಬೀಳು", "ಿಡು", "ೊಯ್ಯು"];
 
-/// The stems of the irregular verb makers, each with the ending of its root.
-const IRREGULAR_MAKERS: &[(Class, &str, &str)] = &[
-    (Class::VerbRoot, "ಗೊಳ್ಳು", "ಗೊಳ್ಳು"),
-    (Class::VerbPast, "ಗೊಂಡ", "ಗೊಳ್ಳು"),
-    (Class::VerbParticiple, "ಗೊಂಡು", "ಗೊಳ್ಳು"),
-    (Class::VerbRoot, "ಪಡು", "ಪಡು"),
-    (Class::VerbPast, "ಪಟ್ಟ", "ಪಡು"),
-    (Class::VerbParticiple, "ಪಟ್ಟು", "ಪಡು"),
-];
+/// The stems of each irregular maker, as they end a compound, with the maker.
+fn irregular_maker_stems() -> &'static [(Class, String, &'static str)] {
+    static STEMS: OnceLock<Vec<(Class, String, &'static str)>> = OnceLock::new();
+    STEMS.get_or_init(|| {
+        const WORD: &str = "ಪದ";
+        IRREGULAR_MAKERS
+            .iter()
+            .flat_map(|&maker| {
+                let stems = irregular_stems(&format!("{WORD}{maker}")).expect("irregular");
+                let ending = move |class| {
+                    move |stem: String| (class, stem.trim_start_matches(WORD).to_string(), maker)
+                };
+                let root = std::iter::once(stems.root).map(ending(Class::VerbRoot));
+                let past = stems.past.into_iter().map(ending(Class::VerbPast));
+                let participle = stems.participle.into_iter();
+                root.chain(past)
+                    .chain(participle.map(ending(Class::VerbParticiple)))
+            })
+            .collect()
+    })
+}
 
-/// The root of the verb `stem` belongs to, for the 3 endings that new verbs take: ಿಸು, ಗೊಳ್ಳು
-/// and ಪಡು.
+/// The root of the verb `stem` belongs to, for the endings that new verbs take: ಿಸು and the
+/// makers.
 fn verb_root(stem: &str, class: Class) -> Option<String> {
     if class == Class::Verb {
-        return stem.ends_with("ಿಸು").then(|| stem.to_string());
+        let new = stem.ends_with("ಿಸು") || REGULAR_MAKERS.iter().any(|m| stem.ends_with(m));
+        return new.then(|| stem.to_string());
     }
-    IRREGULAR_MAKERS
+    irregular_maker_stems()
         .iter()
-        .filter(|&&(c, _, _)| c == class)
-        .find_map(|(_, ending, root)| Some(format!("{}{root}", stem.strip_suffix(ending)?)))
+        .filter(|(c, _, _)| *c == class)
+        .find_map(|(_, ending, maker)| {
+            Some(format!("{}{maker}", stem.strip_suffix(ending.as_str())?))
+        })
 }
 
-fn word_before_maker(root: &str) -> Option<&str> {
-    VERB_MAKERS
-        .iter()
-        .find_map(|maker| root.strip_suffix(maker))
+/// The part of `root` before the maker it ends in, with that maker.
+fn split_maker(root: &str) -> Option<(&str, &'static str)> {
+    let mut makers = REGULAR_MAKERS.iter().chain(IRREGULAR_MAKERS);
+    makers.find_map(|&maker| Some((root.strip_suffix(maker)?, maker)))
 }
 
-/// A verb made with 1 of [`VERB_MAKERS`] needs a known word before it, so that a misspelled
-/// noun (ಅಭಿವೃದ್ದಿಗೊಳಿಸು) does not become a verb. Alar has the short verbs, so a short new one is
-/// a piece of a word, such as ವೆನಿಸು.
+/// A verb made with a maker needs a known word before it, so that a misspelled noun
+/// (ಅಭಿವೃದ್ದಿಗೊಳಿಸು) does not become a verb. Alar has the short verbs in ಿಸು, so a short new
+/// one is a piece of a word, such as ವೆನಿಸು.
 fn plausible_verb(root: &str, analyzer: &Analyzer) -> bool {
-    akshara_count(root) >= 4
-        && word_before_maker(root)
-            .is_none_or(|word| akshara_count(word) >= 2 && analyzer.accepts(word))
+    let known = |word: &str| akshara_count(word) >= 2 && analyzer.accepts(word);
+    match split_maker(root) {
+        // ಗಮನದಲ್ಲಿಡು is ಗಮನದಲ್ಲಿ + ಇಡು, ತೆರೆದಿಡು is ತೆರೆದು + ಇಡು, ದೂರವಿಡು is ದೂರವು + ಇಡು.
+        Some((word, maker)) if maker.starts_with(is_vowel_sign) => {
+            known(&format!("{word}ಿ")) || known(&format!("{word}ು"))
+        }
+        Some((word, _)) => known(word),
+        None => akshara_count(root) >= 4,
+    }
 }
 
 /// Every spelling of `word` with 1 vowel sign left out or put after a bare consonant.
@@ -389,7 +414,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         }
         let near = is_near(&root, 2, &|w| known(w, &verbs))
             // ಮಿತಗೊಳಿಸು and ಮಿತಿಗೊಳಿಸು are 2 verbs, made of ಮಿತ and ಮಿತಿ.
-            || (word_before_maker(&root).is_none()
+            || (split_maker(&root).is_none()
                 && vowel_sign_slips(&root).iter().any(|w| known(w, &verbs)));
         if near {
             induced.likely_misspellings += 1;
@@ -655,6 +680,53 @@ mod tests {
         for form in ["ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ", "ಪ್ರದರ್ಶನಗೊಳ್ಳುತ್ತಿದೆ", "ಪ್ರದರ್ಶನಗೊಂಡಿತ್ತು", "ಚಿತ್ರೀಕರಿಸಿದರು"]
         {
             assert!(learned.accepts(form), "{form}");
+        }
+    }
+
+    #[test]
+    fn learns_verbs_that_end_in_a_known_verb() {
+        let known = [
+            ("ರದ್ದು", Class::Noun(Declension::Forest)),
+            ("ದೂರ", Class::Noun(Declension::Tree)),
+            ("ಮುಚ್ಚು", Class::Verb),
+            ("ಅಳಿಸು", Class::Verb),
+            ("ಕಂಡು", Class::VerbParticiple),
+            ("ಮರೆತು", Class::VerbParticiple),
+            ("ತೆರೆದು", Class::VerbParticiple),
+        ];
+        let analyzer = Analyzer::new(Lexicon::from_entries(
+            known
+                .into_iter()
+                .map(|(word, class)| Entry::new(word, class)),
+        ));
+        let learned = |forms: [&str; 3]| -> Vec<String> {
+            let train = counts(&forms.map(|form| (form, 9)));
+            let stems = induce(&analyzer, &Evidence::of(&train)).stems;
+            let verb = |e: &Entry| matches!(e.class, Class::Verb | Class::VerbRoot);
+            stems.into_iter().filter(verb).map(|e| e.stem).collect()
+        };
+        for (root, forms) in [
+            ("ರದ್ದುಮಾಡು", ["ರದ್ದುಮಾಡಿ", "ರದ್ದುಮಾಡಿದ", "ರದ್ದುಮಾಡಲು"]),
+            ("ಅಳಿಸಿಹಾಕು", ["ಅಳಿಸಿಹಾಕಿ", "ಅಳಿಸಿಹಾಕಿದ", "ಅಳಿಸಿಹಾಕಲು"]),
+            ("ಕಂಡುಹಿಡಿ", ["ಕಂಡುಹಿಡಿದು", "ಕಂಡುಹಿಡಿದ", "ಕಂಡುಹಿಡಿಯಲು"]),
+            ("ಮರೆತುಹೋಗು", ["ಮರೆತುಹೋಗಿದೆ", "ಮರೆತುಹೋದ", "ಮರೆತುಹೋಗುವ"]),
+            ("ರದ್ದುಕೊಡು", ["ರದ್ದುಕೊಟ್ಟು", "ರದ್ದುಕೊಟ್ಟ", "ರದ್ದುಕೊಡುವ"]),
+            ("ಮರೆತುಬರು", ["ಮರೆತುಬಂದು", "ಮರೆತುಬಂದ", "ಮರೆತುಬರುವ"]),
+            ("ಮರೆತುಬೀಳು", ["ಮರೆತುಬಿದ್ದು", "ಮರೆತುಬಿದ್ದ", "ಮರೆತುಬೀಳುವ"]),
+            ("ಮುಚ್ಚಿಡು", ["ಮುಚ್ಚಿಟ್ಟು", "ಮುಚ್ಚಿಟ್ಟ", "ಮುಚ್ಚಿಡುವ"]),
+            ("ತೆರೆದಿಡು", ["ತೆರೆದಿಟ್ಟು", "ತೆರೆದಿಟ್ಟ", "ತೆರೆದಿಡುವ"]),
+            ("ದೂರವಿಡು", ["ದೂರವಿಟ್ಟು", "ದೂರವಿಟ್ಟ", "ದೂರವಿಡುವ"]),
+            ("ದೂರದಲ್ಲಿಡು", ["ದೂರದಲ್ಲಿಟ್ಟು", "ದೂರದಲ್ಲಿಟ್ಟ", "ದೂರದಲ್ಲಿಡುವ"]),
+            ("ಮರೆತೊಯ್ಯು", ["ಮರೆತೊಯ್ದು", "ಮರೆತೊಯ್ದ", "ಮರೆತೊಯ್ಯುವ"]),
+            ("ದೂರನೀಡು", ["ದೂರನೀಡಿ", "ದೂರನೀಡಿದ", "ದೂರನೀಡಲು"]),
+        ] {
+            assert_eq!(learned(forms), [root]);
+        }
+        for forms in [
+            ["ಕಂಪಮಾಡಿ", "ಕಂಪಮಾಡಿದ", "ಕಂಪಮಾಡಲು"],
+            ["ಕಂಪವಿಟ್ಟು", "ಕಂಪವಿಟ್ಟ", "ಕಂಪವಿಡುವ"],
+        ] {
+            assert!(learned(forms).is_empty(), "{forms:?}");
         }
     }
 

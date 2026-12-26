@@ -1,7 +1,8 @@
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
 # SPDX-FileCopyrightText: 2004-2026 Unicode, Inc.
 # SPDX-License-Identifier: CC-BY-4.0 AND Unicode-3.0
-# Pronouns, numerals, determiners and function words, written for this project.
+# Pronouns, numerals, determiners, function words and common verbs that Alar has no entry for,
+# written for this project.
 # Columns: form, class flag, lemma, part of speech, tags. See docs/tags.md.
 # Np and Nd stems decline (ಅವನು: ಅವನನ್ನು, ಅವನಿಗೆ, ಅವನ). Aj forms take the copula and clitics (ನಾನಾಗಿ),
 # Px forms take ಊ and ಏ, Pq forms also ಇರು and the copula (ಹೇಗಿದ್ದೀರಿ, ಏನಾಗಿದೆ), and Fx forms take nothing. A stem listed here replaces Alar's entries for it.
@@ -521,3 +522,4 @@
 ಕೆಲವರು	Np	ಕೆಲವರು	pron	
 ಹಲವರು	Np	ಹಲವರು	pron	
 ಎಲ್ಲ	Px	ಎಲ್ಲ	det	
+ಮಾತನಾಡು	Vb	ಮಾತನಾಡು	v

@@ -6,6 +6,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- `kspell induce` learns verbs that end in a known verb: ಕಂಡುಹಿಡಿ, ರದ್ದುಮಾಡು, ಮರೆತುಹೋಗು, ದೂರವಿಡು, ಕರೆದೊಯ್ಯು. ಮಾತನಾಡು is in the closed-class list, and any verb takes ಕೊಡು, "for someone" (ಮಾಡಿಕೊಡಿ, ಹುಡುಕಿಕೊಟ್ಟರು).
 - Words written joined to a noun: ಇರು in more forms (ಮರವಿರುವ, ಮರವಿದ್ದರೆ, ಮರವಿಲ್ಲದೆ), ಒಂದು and ಒಬ್ಬ (ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ), ಉಳ್ಳ, ಎಲ್ಲ, ಉಂಟು and ಏನು, the accusative with ಆಗಿ (ಮರವನ್ನಾಗಿ), and the endings of ನಗರದತ್ತ, ದೇಶದಾದ್ಯಂತ, ಮರದೊಡನೆ, ಮನೆಯೊಳಗಿನ and ಮರದವರೆಗಿನ.
 - More written verb forms: the older future (ಮಾಡುವರು, ಮಾಡುವುವು), ಮಾಡಿದುವು, the noun ಮಾಡುವಿಕೆ with its cases, ಮಾಡಿದ್ದರಿಂದ, ಮಾಡುವಂಥ, ಮಾಡಿದಂತೆಯೇ, ಮಾಡುವಲ್ಲಿನ, ಇಲ್ಲದಿದ್ದರೆ, and the commands ತನ್ನಿ and ಬನ್ನಿ in compounds.
 - Number words from 21 to 99 and the hundreds, with their case forms and ordinals (ಅರವತ್ತನಾಲ್ಕು, ಇಪ್ಪತ್ತೈದರಂದು, ಐವತ್ತೊಂದನೇ), as Unicode CLDR spells them. 59 of the 72 compound numbers were marked as mistakes.
@@ -28,6 +29,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- 1,112 verbs in Alar that end in an irregular verb now conjugate like it. The checker marked ಹೊರಬಿದ್ದಿದೆ, ಹದಗೆಟ್ಟಿದೆ and ಮೀಸಲಿಟ್ಟಿದೆ, and accepted ಹೆಸರಿಡಿದ for ಹೆಸರಿಟ್ಟ.
 - `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.
 - `kspell phonetic` reads a Kannada word with a stray Latin letter, such as "ಕನ್ನಡa", as Kannada. Before, it gave only the key of the Latin letter.
 - `kspell phonetic` gives the medium and broad keys of a Latin word (`kspell phonetic neeru`) without a flag. Before, it printed 3 empty keys unless `--latin` was given; the flag is gone.
