@@ -19,12 +19,12 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 88.9% | 70.8% |
-| Held-out word types seen 5 or more times, accepted | 91.2% | 61.7% |
-| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.7% | 3.6% |
-| Typing slips accepted, of 5,000 | 3.6% | 3.4% |
-| Confusions: intended word suggested first, in top 5, of 2,000 | 81.7%, 97.5% | 83.4%, 97.7% |
-| Typing slips: intended word suggested first, in top 5, of 2,000 | 70.2%, 95.8% | 72.4%, 96.3% |
+| Held-out tokens accepted | 89.3% | 71.4% |
+| Held-out word types seen 5 or more times, accepted | 91.4% | 62.3% |
+| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.7% | 3.5% |
+| Typing slips accepted, of 5,000 | 3.8% | 3.7% |
+| Confusions: intended word suggested first, in top 5, of 2,000 | 82.5%, 97.8% | 84.2%, 98.2% |
+| Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 95.7% | 72.0%, 96.3% |
 
 The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.
 
@@ -40,8 +40,8 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 88.9% | 91.2% | 3.7% | 3.6% |
-| `kn_IN` alone (this project) | 70.8% | 61.7% | 3.6% | 3.4% |
+| Packaged, `kn_IN` with both add-ons (this project) | 89.3% | 91.4% | 3.7% | 3.8% |
+| `kn_IN` alone (this project) | 71.4% | 62.3% | 3.5% | 3.7% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
 
@@ -87,12 +87,12 @@ The sets sample 300 and 200 words. The annotation marks 8 and 4 of them as not w
 | Development, 292 words (`data/gold/analyses.tsv`) | packaged | 74.9% | 74.9% | 75.1% / 75.3% | 92.1% |
 | Development | `kn_IN` alone | 86.8% | 67.8% | 87.3% / 68.1% | 92.1% |
 | Test, 196 words (`data/gold/analyses-test.tsv`), first scoring | packaged | 64.7% | 71.7% | 67.3% / 71.5% | 88.3% |
-| Test, current | packaged | 67.5% | 72.6% | 68.2% / 72.5% | 90.3% |
-| Test, current | `kn_IN` alone | 76.0% | 64.2% | 76.7% / 63.8% | 89.3% |
+| Test, current | packaged | 67.5% | 72.6% | 68.2% / 72.5% | 90.8% |
+| Test, current | `kn_IN` alone | 75.6% | 64.2% | 76.3% / 63.8% | 89.8% |
 
 The development set was used to find and fix gaps. The test set was not looked at until its first scoring, which is the held-out measure. That first scoring used an earlier version of the scorer, which did not count accepted non-words and cut lemma and part of speech in the wrong place. After it, 3 changes came from the test set: 2 bugs it exposed (Old Kannada words given a loanword declension, adjectives taking every form of the copula) and the ಪಡು passive (ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿತು), which appears only in the test set. The current rows reflect those changes, so they are not a clean held-out number.
 
-The stem column uses the guesser for words the dictionary does not know; the other columns do not. `kn_IN` alone gives more precise readings but analyzes fewer words: 138 of the 196 test words, against 184 with both lists. With both lists the analyzer accepts 2 of the 4 test-set non-words (the stray suffix ನಷ್ಟು and ಕಿ from ಕಿ.ಮೀ.), because both occur often enough in Wikipedia to be induced.
+The stem column uses the guesser for words the dictionary does not know; the other columns do not. `kn_IN` alone gives more precise readings but analyzes fewer words: 139 of the 196 test words, against 184 with both lists. With both lists the analyzer accepts 2 of the 4 test-set non-words (the stray suffix ನಷ್ಟು and ಕಿ from ಕಿ.ಮೀ.), because both occur often enough in Wikipedia to be induced.
 
 Most remaining differences are parts of speech: Alar lists many adjectives as nouns too, and names induced from Wikipedia have no part of speech (`x`) where the gold says noun. The rest are missing names and compounds, and a few constructions the paradigms lack, such as the postposition ಅಡಿ ("under").
 
@@ -102,9 +102,9 @@ Measured with `kspell phonetic-eval`:
 
 | Measure | Narrow | Medium | Broad |
 | --- | --- | --- | --- |
-| Confusion misspellings that keep the intended word's key, of 5,000 | 57.0% | 94.9% | 95.8% |
-| Typing slips that keep the key, of 5,000 | 5.5% | 5.8% | 85.0% |
-| Other dictionary stems sharing a stem's key, mean (130,485 stems) | 0.22 | 0.41 | 9.5 |
+| Confusion misspellings that keep the intended word's key, of 5,000 | 57.4% | 94.6% | 95.7% |
+| Typing slips that keep the key, of 5,000 | 5.4% | 5.7% | 84.3% |
+| Other dictionary stems sharing a stem's key, mean (139,658 stems) | 0.23 | 0.40 | 9.2 |
 | Informal Latin spellings with the Kannada word's key, of 60 (`informal.tsv`) | | 96.7% | 98.3% |
 
 - The confusion row is high by design: the confusions are the substitutions the medium key folds. The typing slips are random edits and the fairer test of the broad key.

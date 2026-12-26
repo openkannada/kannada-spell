@@ -14,6 +14,8 @@ if [ "${2:-}" = "government" ]; then
   good="$good ಗ್ರಾಮಪಂಚಾಯಿತಿಯಲ್ಲಿ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು"
 fi
 bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು ಅಭಿವೃದ್ದಿ ನಿಗಧಿಪಡಿಸಿರುವ ಅಪೌಷ್ಠಿಕ ವೈದ್ಯಪದ್ದತಿ ಪ್ರೊಕ್ಯೂರಮೆಂಟ"
+# Pieces of ಸಿನಿಮಾದ, ರಷ್ಯಾದ and ಚೀನಾದ read as a noun joined to ಆದ.
+bad="$bad ಸಿನಿಮು ರಷ್ಯು ಚೀನು"
 rejected=$(printf '%s\n' $good $bad | hunspell -d "$dict" -l)
 status=0
 for w in $good; do

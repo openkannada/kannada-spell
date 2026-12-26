@@ -218,6 +218,17 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
 }
 
+/// The noun in ಆ whose forms were read as `stem` joined to ಆದ or ಆಗಿ: ಸಿನಿಮಾ for ಸಿನಿಮು
+/// (ಸಿನಿಮಾದ), ಇಂಡಿಯಾ for ಇಂಡಿ (ಇಂಡಿಯಾದ).
+fn hidden_noun_in_long_a(stem: &str, train: &Counts) -> Option<String> {
+    let noun = match stem.strip_suffix(['ು', VIRAMA]) {
+        Some(bare) => format!("{bare}ಾ"),
+        None if stem.ends_with('ಿ') => format!("{stem}ಯಾ"),
+        None => return None,
+    };
+    (train.get(&noun) >= train.get(stem).max(1) * MISSPELLING_RATIO).then_some(noun)
+}
+
 pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
     let train = evidence.train;
     let mut likely_misspellings = 0;
@@ -258,6 +269,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
     });
 
     let mut explained = vec![false; unknown.len()];
+    let mut inflected = vec![false; unknown.len()];
     let mut induced = Induced {
         stems: Vec::new(),
         whole_words: Vec::new(),
@@ -268,11 +280,20 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
             .into_iter()
             .filter(|&i| !explained[i as usize])
             .collect();
-        // A stem that is already a word, such as the verb form ಮಾಡಬಹುದು, is not a new noun.
-        if fresh.len() < MIN_FORMS
-            || analyzer.accepts(&stem)
-            || !plausible_loan(&stem, class, analyzer, train)
-        {
+        if fresh.len() < MIN_FORMS || !plausible_loan(&stem, class, analyzer, train) {
+            continue;
+        }
+        // A stem that is already a word, such as the verb form ಮುಖ್ಯವಾದುದು, is not a new noun,
+        // but the noun forms it is written in are words: ಮುಖ್ಯವಾದುದೆಂದರೆ.
+        let known = if analyzer.accepts(&stem) {
+            Some(String::new())
+        } else {
+            hidden_noun_in_long_a(&stem, train)
+        };
+        if let Some(known) = known {
+            for i in fresh {
+                inflected[i as usize] |= unknown[i as usize].0.starts_with(&known);
+            }
             continue;
         }
         if evidence.looks_misspelled(&stem, analyzer) {
@@ -285,7 +306,7 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         induced.stems.push(Entry::new(&stem, class));
     }
     for (i, &(word, n)) in unknown.iter().enumerate() {
-        if explained[i] || n < MIN_WHOLE_WORD {
+        if explained[i] || (n < MIN_WHOLE_WORD && !inflected[i]) {
             continue;
         }
         induced.whole_words.push(Entry {
@@ -338,6 +359,49 @@ mod tests {
             !stems.contains(&"ಗಿಗ್".to_string()),
             "never written alone: {stems:?}"
         );
+    }
+
+    #[test]
+    fn does_not_induce_a_stem_from_the_forms_of_a_noun_in_long_a() {
+        let analyzer = Analyzer::new(Lexicon::from_entries(std::iter::empty()));
+        let stems = |noun: &str, uses: u64, stem: &str| {
+            let base = stem.trim_end_matches(['ು', VIRAMA]);
+            let glide = if base.ends_with('ಿ') { "ಯ" } else { "" };
+            let mut train = counts(&[(noun, uses), (stem, 3)]);
+            for end in ["ಾದ", "ಾಗಿ", "ಾಗಿದೆ", "ಾದರೆ"] {
+                train.add(format!("{base}{glide}{end}"), 9);
+            }
+            induce(&analyzer, &Evidence::of(&train))
+                .stems
+                .into_iter()
+                .any(|e| e.stem == stem)
+        };
+        for (noun, stem) in [("ಸಿನಿಮಾ", "ಸಿನಿಮು"), ("ಇಂಡಿಯಾ", "ಇಂಡಿ")]
+        {
+            assert!(!stems(noun, 9, stem), "{stem} hides {noun}");
+            assert!(stems(noun, 8, stem), "{stem} beside a rare {noun}");
+        }
+    }
+
+    #[test]
+    fn keeps_the_noun_forms_of_a_word_that_is_not_a_new_noun() {
+        let words = |lexicon: &[(&str, Class)], train: &[(&str, u64)]| {
+            let mut kept = whole_words(&Evidence::of(&counts(train)), lexicon);
+            kept.sort();
+            kept
+        };
+        let known = [("ಅನೇಕ", Class::Fixed), ("ಅನೇಕರು", Class::Fixed)];
+        let forms = [("ಅನೇಕರಿಗೆ", 9), ("ಅನೇಕರನ್ನು", 9), ("ಅನೇಕರಲ್ಲಿ", 9), ("ಅಪರೂಪ", 9)];
+        assert_eq!(words(&known, &forms), ["ಅನೇಕರನ್ನು", "ಅನೇಕರಲ್ಲಿ", "ಅನೇಕರಿಗೆ"]);
+        assert!(words(&known, &forms[..2]).is_empty(), "too few forms");
+        let film = [
+            ("ಸಿನಿಮಾ", 90),
+            ("ಸಿನಿಮು", 3),
+            ("ಸಿನಿಮಾದ", 9),
+            ("ಸಿನಿಮಾಗಿದೆ", 9),
+            ("ಸಿನಿಮಾದರೆ", 9),
+        ];
+        assert_eq!(words(&[], &film), ["ಸಿನಿಮಾ", "ಸಿನಿಮಾಗಿದೆ", "ಸಿನಿಮಾದ", "ಸಿನಿಮಾದರೆ"]);
     }
 
     #[test]

@@ -4,7 +4,7 @@
 //! Inflection classes: which paradigm a dictionary stem takes.
 
 use crate::form::{Form, extend};
-use crate::noun::{CLITICS, Declension, copular_predicates, noun_forms};
+use crate::noun::{CLITICS, Declension, copular_predicates, fused_existential, noun_forms};
 use crate::sandhi::Junction;
 use crate::script::{ANUSVARA, VIRAMA, is_consonant};
 use crate::verb::{irregular_root_forms, participle_stem_forms, past_stem_forms, regular_forms};
@@ -17,6 +17,9 @@ pub enum Class {
     Adjective,
     /// Adverbs, conjunctions and interjections: clitics only.
     Particle,
+    /// Words that ask or point to a place, a manner or a thing, which ಇರು joins in every person:
+    /// ಹೇಗಿದ್ದೀರಿ, ಎಲ್ಲಿದ್ದೀರಿ. Those not ending in ಿ also take the copula: ಏನಾಗಿದೆ.
+    Question,
     /// A form listed with its own tags, such as ಬಂತು "+past.3sn" of ಬರು. Takes no affixes.
     Fixed,
     /// A regular verb root such as ಮಾಡು or ಬರೆ.
@@ -82,6 +85,7 @@ pub const ALL_CLASSES: &[Class] = &[
     Class::Noun(Declension::LoanDoubled),
     Class::Adjective,
     Class::Particle,
+    Class::Question,
     Class::Fixed,
     Class::Verb,
     Class::VerbRoot,
@@ -103,6 +107,7 @@ const LONG_BACK: &[Final] = &[
     Final::Char('ೋ'),
     Final::Char('ೌ'),
 ];
+const SHORT_FINALS: &[Final] = &[Final::Char('ು'), Final::Char('ಿ'), Final::Char('ೆ')];
 const U: &[Final] = &[Final::Char('ು')];
 const DOUBLED: &[Final] = &[
     Final::Doubled('ಕ'),
@@ -169,6 +174,7 @@ impl Class {
             Class::Noun(Declension::LoanDoubled) => "Nk",
             Class::Adjective => "Aj",
             Class::Particle => "Px",
+            Class::Question => "Pq",
             Class::Fixed => "Fx",
             Class::Verb => "Vb",
             Class::VerbRoot => "Vr",
@@ -186,7 +192,7 @@ impl Class {
         match self {
             Class::Noun(_) => "n",
             Class::Adjective => "adj",
-            Class::Particle | Class::Fixed => "x",
+            Class::Particle | Class::Question | Class::Fixed => "x",
             Class::Verb | Class::VerbRoot | Class::VerbPast | Class::VerbParticiple => "v",
         }
     }
@@ -202,9 +208,10 @@ impl Class {
             Class::Noun(Declension::Forest | Declension::This | Declension::Plural) => U,
             Class::Noun(Declension::Loan) => &[Final::Char(VIRAMA)],
             Class::Noun(Declension::LoanDoubled) => DOUBLED,
-            Class::Verb | Class::VerbRoot => &[Final::Char('ು'), Final::Char('ಿ'), Final::Char('ೆ')],
+            Class::Verb | Class::VerbRoot => SHORT_FINALS,
             Class::VerbParticiple => &[Final::Char('ು'), Final::Char('ಿ')],
             Class::Adjective | Class::Particle => OPEN,
+            Class::Question => SHORT_FINALS,
             Class::Fixed => &[],
         }
     }
@@ -220,12 +227,8 @@ impl Class {
         match self {
             Class::Noun(declension) => noun_forms(stem, declension),
             Class::Adjective => adjective_forms(stem),
-            Class::Particle => {
-                let host = Form::stem(stem, open_junction(stem));
-                let mut forms = extend(std::slice::from_ref(&host), CLITICS);
-                forms.push(host);
-                forms
-            }
+            Class::Particle => particle_forms(stem),
+            Class::Question => question_forms(stem),
             Class::Fixed => vec![Form::stem(stem, Junction::Elide)],
             Class::Verb => regular_forms(stem),
             Class::VerbRoot => irregular_root_forms(stem),
@@ -250,6 +253,23 @@ fn open_junction(stem: &str) -> Junction {
         Some(VIRAMA | ANUSVARA) => Junction::Elide,
         _ => Junction::Glide,
     }
+}
+
+fn particle_forms(stem: &str) -> Vec<Form> {
+    let host = Form::stem(stem, open_junction(stem));
+    let mut forms = extend(std::slice::from_ref(&host), CLITICS);
+    forms.push(host);
+    forms
+}
+
+fn question_forms(stem: &str) -> Vec<Form> {
+    let host = Form::stem(stem, Junction::Elide);
+    let mut forms = particle_forms(stem);
+    forms.extend(host.compose("ಇರು", fused_existential()));
+    if !stem.ends_with('ಿ') {
+        forms.extend(copular_predicates(&host));
+    }
+    forms
 }
 
 fn adjective_forms(stem: &str) -> Vec<Form> {
@@ -290,6 +310,33 @@ mod tests {
         assert!(!Final::Doubled('ಸ').matches("ಬ್ಯಾಂಕ್"));
         assert!(!Final::Doubled('ಸ').matches("ಬಸ"));
         assert!(Class::Noun(Declension::LoanDoubled).accepts("ಬಸ್"));
+    }
+
+    #[test]
+    fn question_words_take_iru_in_every_person() {
+        let has =
+            |stem: &str, word: &str| Class::Question.forms(stem).iter().any(|f| f.text == word);
+        for (stem, word) in [
+            ("ಹೇಗೆ", "ಹೇಗಿದ್ದೀರಿ"),
+            ("ಹೇಗೆ", "ಹೇಗಿದ್ದೀರಾ"),
+            ("ಹೇಗೆ", "ಹೇಗಿರುತ್ತದೆ"),
+            ("ಹೇಗೆ", "ಹೇಗೆಯೇ"),
+            ("ಎಲ್ಲಿ", "ಎಲ್ಲಿದ್ದಾರೆ"),
+            ("ಎಲ್ಲಿ", "ಎಲ್ಲಿದೆ"),
+            ("ಏನು", "ಏನಿದೆ"),
+            ("ಏನು", "ಏನಾಗುತ್ತಿದೆ"),
+            ("ಏನು", "ಏನೆಂದರೆ"),
+            ("ಏನು", "ಏನೂ"),
+        ] {
+            assert!(has(stem, word), "{word}");
+        }
+        assert!(!has("ಎಲ್ಲಿ", "ಎಲ್ಲಾಗಿದೆ"), "the copula follows no word of place");
+        assert!(
+            !Class::Particle
+                .forms("ಬೇಗೆ")
+                .iter()
+                .any(|f| f.text == "ಬೇಗಿದ್ದೀರಿ")
+        );
     }
 
     #[test]

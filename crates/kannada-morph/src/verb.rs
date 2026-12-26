@@ -42,6 +42,21 @@ const ROOT_ENDINGS: &[(&str, &str)] = &[
     ("ಅಬೇಡ", "+proh.2s"),
     ("ಅಬೇಡಿ", "+proh.2p"),
     ("ಅಬಲ್ಲ", "+abil"),
+    ("ಅಬಲ್ಲನು", "+abil.3sm"),
+    ("ಅಬಲ್ಲಳು", "+abil.3sf"),
+    ("ಅಬಲ್ಲರು", "+abil.3p"),
+    ("ಅಬಲ್ಲವು", "+abil.3pn"),
+    ("ಅಬಲ್ಲೆ", "+abil.1s"),
+    ("ಅಬಲ್ಲೆವು", "+abil.1p"),
+    ("ಅಬಲ್ಲಿರಿ", "+abil.2p"),
+    ("ಅಲಾರ", "+inabil"),
+    ("ಅಲಾರನು", "+inabil.3sm"),
+    ("ಅಲಾರಳು", "+inabil.3sf"),
+    ("ಅಲಾರದು", "+inabil.3sn"),
+    ("ಅಲಾರರು", "+inabil.3p"),
+    ("ಅಲಾರವು", "+inabil.3pn"),
+    ("ಅಲಾರೆ", "+inabil.1s"),
+    ("ಅಲಾರೆವು", "+inabil.1p"),
     ("ಅದ", "+rel.neg"),
     ("ಅದಂತೆ", "+rel.neg+sim"),
     ("ಓಣ", "+hort.1p"),
@@ -53,6 +68,108 @@ const MODALS: &[(&str, &str)] = &[
     ("ಅಬಹುದು", "+perm"),
     ("ಅಬಾರದು", "+proh"),
     ("ಅಬಲ್ಲದು", "+abil"),
+];
+
+/// How a clitic, ಎಂದು or ಅಂತೆ joins the end of a clause.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Joins {
+    No,
+    /// ಮಾಡುತ್ತಾರೆ + ಆ = ಮಾಡುತ್ತಾರಾ.
+    Elided,
+    /// ಮಾಡುತ್ತಾರೆ + ಏ = ಮಾಡುತ್ತಾರೆಯೇ.
+    Glided,
+    Either,
+}
+
+/// What the finite forms with these tags take at the end of a clause: the question ಆ and ಏ,
+/// the doubt ಓ, the quotative ಎಂದು, and the hearsay ಅಂತೆ.
+struct ClauseEnd {
+    tags: &'static [&'static str],
+    question: Joins,
+    emphasis: Joins,
+    doubt: Joins,
+    quote: Joins,
+    hearsay: Joins,
+}
+
+/// Each spelling here occurs in Kannada Wikipedia and Wikisource; a spelling that is rare in
+/// both, or that is more often a misspelling of another form (ಮಾಡುತ್ತದೇ, ಮಾಡಿದರೇ), is left out.
+const CLAUSE_ENDS: &[ClauseEnd] = &[
+    ClauseEnd {
+        tags: &[
+            "npst.3sm", "npst.3sf", "npst.3p", "pres.3sm", "pres.3sf", "pres.3p",
+        ],
+        question: Joins::Elided,
+        emphasis: Joins::Glided,
+        doubt: Joins::Either,
+        quote: Joins::Elided,
+        hearsay: Joins::Elided,
+    },
+    ClauseEnd {
+        tags: &["npst.1s", "npst.1p", "pres.1s", "pres.1p"],
+        question: Joins::No,
+        emphasis: Joins::Glided,
+        doubt: Joins::Elided,
+        quote: Joins::Elided,
+        hearsay: Joins::No,
+    },
+    ClauseEnd {
+        tags: &["npst.3sn", "npst.3pn"],
+        question: Joins::Either,
+        emphasis: Joins::Glided,
+        doubt: Joins::Either,
+        quote: Joins::Either,
+        hearsay: Joins::Either,
+    },
+    ClauseEnd {
+        tags: &["pres.3sn", "pres.3pn", "neg", "npst.neg", "past.neg"],
+        question: Joins::Glided,
+        emphasis: Joins::Glided,
+        doubt: Joins::Glided,
+        quote: Joins::Glided,
+        hearsay: Joins::Glided,
+    },
+    ClauseEnd {
+        tags: &["npst.2p", "pres.2p", "past.2p", "abil.2p"],
+        question: Joins::Elided,
+        emphasis: Joins::No,
+        doubt: Joins::Elided,
+        quote: Joins::Elided,
+        hearsay: Joins::No,
+    },
+    // ಏ after a modal is one of its clitics, and ಎಂದು one of its predicates.
+    ClauseEnd {
+        tags: &["deb", "perm", "proh"],
+        question: Joins::Elided,
+        emphasis: Joins::No,
+        doubt: Joins::Elided,
+        quote: Joins::No,
+        hearsay: Joins::Elided,
+    },
+    ClauseEnd {
+        tags: &["past.3p", "past.3pn"],
+        question: Joins::Elided,
+        emphasis: Joins::No,
+        doubt: Joins::Elided,
+        quote: Joins::Elided,
+        hearsay: Joins::Elided,
+    },
+    ClauseEnd {
+        tags: &["past.3sm", "past.3sf"],
+        question: Joins::Elided,
+        emphasis: Joins::Elided,
+        doubt: Joins::Elided,
+        quote: Joins::Elided,
+        hearsay: Joins::Elided,
+    },
+    ClauseEnd {
+        tags: &["past.3sn"],
+        question: Joins::No,
+        emphasis: Joins::Elided,
+        doubt: Joins::Elided,
+        quote: Joins::Elided,
+        hearsay: Joins::Elided,
+    },
 ];
 
 /// Endings on the past stem, as in ಮಾಡಿದ + ಅನು = ಮಾಡಿದನು and ಬಂದ + ಆಗ = ಬಂದಾಗ.
@@ -125,7 +242,14 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
     irregular("ಬರು", &["ಬಂದ"], &["ಬಂದು"], &["ಬಂತು", "ಬಂದಿತು"]),
     irregular("ತರು", &["ತಂದ"], &["ತಂದು"], &["ತಂತು", "ತಂದಿತು"]),
     irregular("ಹೋಗು", &["ಹೋದ"], &["ಹೋಗಿ"], &["ಹೋಯಿತು"]),
-    irregular("ಆಗು", &["ಆದ"], &["ಆಗಿ"], &["ಆಯಿತು"]),
+    IrregularVerb {
+        root: "ಆಗು",
+        past: &["ಆದ"],
+        participle: &["ಆಗಿ"],
+        past_3sn: &["ಆಯಿತು"],
+        extra: &[("ಆಗದು", "+neg.3sn")],
+        nouns: &[],
+    },
     IrregularVerb {
         root: "ಇರು",
         past: &["ಇದ್ದ"],
@@ -265,9 +389,11 @@ fn spell(verb: &IrregularVerb, prefix: &str, voiced: bool) -> Stems {
 /// Which auxiliaries a verb's forms take. Auxiliaries are built at a lower depth, so fusion stops.
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Depth {
+    /// As [`Depth::Base`], and no quotative either: the forms of ಎನ್ನು itself.
+    Quoted,
     /// No auxiliaries. The forms of ಇರು, ಎನ್ನು, ಕೊಳ್ಳು and ಬಿಡು when they are fused to another word.
     Base,
-    /// Only the participle takes ಇರು. Used for the copula ಆಗು, whose fused forms include ಆಗಿದೆ.
+    /// Only ಇರು. Used for the copula ಆಗು, whose fused forms include ಆಗಿದೆ and ಆಗುತ್ತಿದೆ.
     Copula,
     /// Every auxiliary: perfect, progressive, reflexive, completive, passive. The forms of ordinary verbs.
     Full,
@@ -300,6 +426,43 @@ fn participle_junction(participle: &str) -> Junction {
     }
 }
 
+/// `forms`, and after each finite one the endings [`CLAUSE_ENDS`] gives it.
+fn with_clause_ends(forms: Vec<Form>, depth: Depth) -> Vec<Form> {
+    let mut ends = Vec::new();
+    for form in &forms {
+        let tag = form.tags.rsplit('+').next().unwrap_or_default();
+        let Some(end) = CLAUSE_ENDS.iter().find(|e| e.tags.contains(&tag)) else {
+            continue;
+        };
+        let hosts = |joins| {
+            let junctions: &[Junction] = match joins {
+                Joins::No => &[],
+                Joins::Elided => &[Junction::Elide],
+                Joins::Glided => &[Junction::Glide],
+                Joins::Either => &[Junction::Elide, Junction::Glide],
+            };
+            junctions.iter().map(|&next| Form {
+                next,
+                ..form.clone()
+            })
+        };
+        for (joins, suffix, tags) in [
+            (end.question, "ಆ", "+q"),
+            (end.emphasis, "ಏ", "+emph"),
+            (end.doubt, "ಓ", "+doubt"),
+            (end.hearsay, "ಅಂತೆ", "+hearsay"),
+        ] {
+            ends.extend(hosts(joins).flat_map(|h| h.then(suffix, tags)));
+        }
+        if depth != Depth::Quoted {
+            ends.extend(hosts(end.quote).flat_map(|h| h.compose("ಎನ್ನು", quoting())));
+        }
+    }
+    let mut forms = forms;
+    forms.extend(ends);
+    forms
+}
+
 /// Participle nouns built on `host`, with their cases and, at full depth, the fused predicates.
 fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<Form> {
     let mut forms = Vec::new();
@@ -317,7 +480,10 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
 fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(root, root_junction(root));
     let mut forms = vec![host.clone().tagged("+imp.2s")];
-    forms.extend(extend(std::slice::from_ref(&host), ROOT_ENDINGS));
+    forms.extend(with_clause_ends(
+        extend(std::slice::from_ref(&host), ROOT_ENDINGS),
+        depth,
+    ));
     // The short plural imperative is standard only for roots in "ು": ಮಾಡಿ, but ಬರೆಯಿರಿ.
     if root.ends_with('ು') {
         forms.extend(host.then("ಇ", "+imp.2p"));
@@ -338,11 +504,23 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
             forms.extend(predicates(&modal));
         }
         forms.extend(extend(std::slice::from_ref(&modal), CLITICS));
-        forms.push(modal);
+        forms.extend(with_clause_ends(vec![modal], depth));
+    }
+    if matches!(depth, Depth::Copula | Depth::Full) {
+        for infinitive in host.then("ಅಲು", "+inf") {
+            forms.extend(infinitive.compose("ಇರು", prospective()));
+        }
+        let progressive_forms = match depth {
+            Depth::Full => existential(),
+            _ => fused_existential(),
+        };
+        for progressive in host.then("ಉತ್ತ್", "+simul") {
+            forms.extend(progressive.compose("ಇರು", progressive_forms));
+        }
     }
     if depth == Depth::Full {
-        for progressive in host.then("ಉತ್ತ್", "+simul") {
-            forms.extend(progressive.compose("ಇರು", existential()));
+        for infinitive in host.then("ಅಲು", "+inf") {
+            forms.extend(infinitive.compose("ಎನ್ನು", quoted_purpose()));
         }
         for infinitive in host.then("ಅಲು", "+pass") {
             forms.extend(infinitive.compose("ಆಗು", copula()));
@@ -356,7 +534,7 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
 
 fn past_forms(past: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(past, Junction::Elide);
-    let mut forms = extend(std::slice::from_ref(&host), PAST_ENDINGS);
+    let mut forms = with_clause_ends(extend(std::slice::from_ref(&host), PAST_ENDINGS), depth);
     // The bare stem also ends a sentence as "he did" (ಅವನು ಮಾಡಿದ), but not in a fused auxiliary.
     if depth == Depth::Full {
         forms.push(host.clone().tagged("+past.3sm"));
@@ -369,7 +547,7 @@ fn participle_forms(participle: &str, depth: Depth) -> Vec<Form> {
     let host = Form::stem(participle, participle_junction(participle)).tagged("+cp");
     let mut forms = vec![host.clone()];
     forms.extend(extend(std::slice::from_ref(&host), CLITICS));
-    if depth != Depth::Base {
+    if matches!(depth, Depth::Copula | Depth::Full) {
         forms.extend(host.compose("ಇರು", existential()));
     }
     if depth == Depth::Full {
@@ -387,6 +565,16 @@ fn past_3sn_form(text: &str) -> Form {
     }
 }
 
+fn listed_forms(verb: &Stems, depth: Depth) -> Vec<Form> {
+    let listed = verb.extra.iter().map(|(text, tags)| Form {
+        text: text.to_string(),
+        tags: tags.to_string(),
+        next: crate::sandhi::junction_after(text),
+    });
+    let finite = verb.past_3sn.iter().map(|t| past_3sn_form(t));
+    with_clause_ends(finite.chain(listed).collect(), depth)
+}
+
 /// Every form of an irregular verb, built from its spelled-out stems.
 fn irregular_forms(verb: &Stems, depth: Depth) -> Vec<Form> {
     let mut forms = root_forms(&verb.root, depth);
@@ -396,12 +584,7 @@ fn irregular_forms(verb: &Stems, depth: Depth) -> Vec<Form> {
             .iter()
             .flat_map(|p| participle_forms(p, depth)),
     );
-    forms.extend(verb.past_3sn.iter().map(|t| past_3sn_form(t)));
-    forms.extend(verb.extra.iter().map(|(text, tags)| Form {
-        text: text.to_string(),
-        tags: tags.to_string(),
-        next: crate::sandhi::junction_after(text),
-    }));
+    forms.extend(listed_forms(verb, depth));
     for (text, tags, declension) in &verb.nouns {
         forms.extend(cases(
             &Form::stem(text, Junction::Elide).tagged(tags),
@@ -417,13 +600,21 @@ pub fn regular_forms(root: &str) -> Vec<Form> {
     let mut forms = root_forms(root, Depth::Full);
     forms.extend(past_forms(&past, Depth::Full));
     forms.extend(participle_forms(&participle, Depth::Full));
-    forms.extend(Form::stem(root, root_junction(root)).then("ಇತು", "+past.3sn"));
+    forms.extend(with_clause_ends(
+        Form::stem(root, root_junction(root)).then("ಇತು", "+past.3sn"),
+        Depth::Full,
+    ));
     forms
 }
 
 /// Every form of an irregular verb, with all auxiliaries.
 pub fn irregular_verb_forms(verb: &Stems) -> Vec<Form> {
     irregular_forms(verb, Depth::Full)
+}
+
+/// The forms of an irregular verb that no stem gives, such as ಬಂತು, and their endings: ಬಂತೇ.
+pub fn irregular_listed_forms(verb: &Stems) -> Vec<Form> {
+    listed_forms(verb, Depth::Full)
 }
 
 /// The forms of an irregular root that are built on the root itself.
@@ -496,7 +687,39 @@ pub fn existential() -> &'static [Form] {
 /// The forms of ಎನ್ನು that fuse to a quoted word: ಎಂದು, ಎಂಬ, ಎಂದರೆ.
 pub fn quotative() -> &'static [Form] {
     static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
-    FORMS.get_or_init(|| irregular_forms(&irregular_stems("ಎನ್ನು").expect("ಎನ್ನು"), Depth::Base))
+    FORMS.get_or_init(|| irregular_forms(&irregular_stems("ಎನ್ನು").expect("ಎನ್ನು"), Depth::Quoted))
+}
+
+fn selected(all: &[Form], keep: impl Fn(&str) -> bool) -> Vec<Form> {
+    all.iter().filter(|f| keep(&f.tags)).cloned().collect()
+}
+
+/// The forms of ಎನ್ನು that quote a whole clause: ಮಾಡುತ್ತಾರೆಂದು, ಮಾಡುತ್ತಾರೆಂಬ, ಮಾಡುತ್ತಾರೆಂಬುದನ್ನು.
+fn quoting() -> &'static [Form] {
+    static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
+    FORMS.get_or_init(|| {
+        selected(quotative(), |tags| {
+            matches!(tags, "+cp" | "+cp+also" | "+rel.npst" | "+vn+acc")
+        })
+    })
+}
+
+/// ಎಂದು after an infinitive: ನೋಡಲೆಂದು, "in order to see".
+fn quoted_purpose() -> &'static [Form] {
+    static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
+    FORMS.get_or_init(|| selected(quotative(), |tags| tags == "+cp"))
+}
+
+/// The forms of ಇರು that say what is about to happen: ಮಾಡಲಿದ್ದಾರೆ, ಮಾಡಲಿದೆಯೇ, ಮಾಡಲಿರುವ.
+fn prospective() -> &'static [Form] {
+    static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
+    FORMS.get_or_init(|| {
+        selected(existential(), |tags| {
+            tags.starts_with("+pres.")
+                || tags.starts_with("+past.3")
+                || matches!(tags, "+rel.npst" | "+rel.past" | "+cp" | "+vn")
+        })
+    })
 }
 
 #[cfg(test)]
@@ -534,6 +757,8 @@ mod tests {
             ("ಮಾಡುತ್ತಿದ್ದಾರೆ", "+simul|ಇರು+v+pres.3p"),
             ("ಮಾಡಲಾಗಿದೆ", "+pass|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡಲಾಯಿತು", "+pass|ಆಗು+v+past.3sn"),
+            ("ಮಾಡಲಾಗುತ್ತಿದೆ", "+pass|ಆಗು+v+simul|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಿಕೊಳ್ಳುತ್ತಿರುವ", "+cp|ಕೊಳ್ಳು+v+simul|ಇರು+v+rel.npst"),
             ("ಮಾಡಬೇಕಾಗಿದೆ", "+deb|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
             ("ಮಾಡಬೇಕಿದೆ", "+deb|ಇರು+v+pres.3sn"),
             ("ಮಾಡಬಹುದೆಂದು", "+perm|ಎನ್ನು+v+cp"),
@@ -634,6 +859,74 @@ mod tests {
                 .any(|f| f.tags == "+past.3sm" && f.text == "ಆದ"),
             "no bare 3sm in fused forms"
         );
+    }
+
+    #[test]
+    fn finite_forms_take_clause_endings() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುತ್ತಾರಾ", "+npst.3p+q"),
+            ("ಮಾಡುತ್ತಾರೆಯೇ", "+npst.3p+emph"),
+            ("ಮಾಡುತ್ತಾರೋ", "+npst.3p+doubt"),
+            ("ಮಾಡುತ್ತಾರೆಂದು", "+npst.3p|ಎನ್ನು+v+cp"),
+            ("ಮಾಡುತ್ತಾರೆಂಬ", "+npst.3p|ಎನ್ನು+v+rel.npst"),
+            ("ಮಾಡುತ್ತಾರೆಂಬುದನ್ನು", "+npst.3p|ಎನ್ನು+v+vn+acc"),
+            ("ಮಾಡುತ್ತಾರಂತೆ", "+npst.3p+hearsay"),
+            ("ಮಾಡುತ್ತೀರಾ", "+npst.2p+q"),
+            ("ಮಾಡುತ್ತೇನೆಂದು", "+npst.1s|ಎನ್ನು+v+cp"),
+            ("ಮಾಡುತ್ತದೆಯೇ", "+npst.3sn+emph"),
+            ("ಮಾಡುವುದಿಲ್ಲವೆಂದು", "+npst.neg|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಿದರೆಂದು", "+past.3p|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಿದನಂತೆ", "+past.3sm+hearsay"),
+            ("ಮಾಡಿತೆಂದು", "+past.3sn|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಿದೆಯೇ", "+cp|ಇರು+v+pres.3sn+emph"),
+            ("ಮಾಡಿದ್ದೀರಾ", "+cp|ಇರು+v+pres.2p+q"),
+            ("ಮಾಡಬೇಕಾ", "+deb+q"),
+            ("ಮಾಡಬೇಕೋ", "+deb+doubt"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        // Each is more often a misspelling, of ಮಾಡುತ್ತದೆ, ಮಾಡಿದರೆ and ಮಾಡಿತು.
+        for wrong in ["ಮಾಡುತ್ತದೇ", "ಮಾಡಿದರೇ", "ಮಾಡಿತಾ"]
+        {
+            assert!(!forms.iter().any(|f| f.text == wrong), "{wrong}");
+        }
+        assert!(
+            !quotative().iter().any(|f| f.tags.contains("ಎನ್ನು")),
+            "a quotative does not quote itself"
+        );
+    }
+
+    #[test]
+    fn infinitives_take_the_prospective_and_the_purpose_quotative() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಲಿದೆ", "+inf|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಲಿದ್ದಾರೆ", "+inf|ಇರು+v+pres.3p"),
+            ("ಮಾಡಲಿವೆ", "+inf|ಇರು+v+pres.3pn"),
+            ("ಮಾಡಲಿರುವ", "+inf|ಇರು+v+rel.npst"),
+            ("ಮಾಡಲೆಂದು", "+inf|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಲಾಗದು", "+pass|ಆಗು+v+neg.3sn"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(has(copula(), "ಆಗಲಿದೆ", "+inf|ಇರು+v+pres.3sn"));
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡಲಿರಲಿ"));
+    }
+
+    #[test]
+    fn able_and_unable_take_persons() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಬಲ್ಲವು", "+abil.3pn"),
+            ("ಮಾಡಬಲ್ಲರು", "+abil.3p"),
+            ("ಮಾಡಬಲ್ಲೆ", "+abil.1s"),
+            ("ಮಾಡಲಾರದು", "+inabil.3sn"),
+            ("ಮಾಡಲಾರರು", "+inabil.3p"),
+            ("ಮಾಡಲಾರೆ", "+inabil.1s"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
     }
 
     #[test]

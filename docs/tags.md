@@ -75,7 +75,9 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `deb` | "must" | ಮಾಡಬೇಕು |
 | `perm` | "may" | ಮಾಡಬಹುದು |
 | `proh`, `proh.2s`, `proh.2p` | "must not", "do not" | ಮಾಡಬಾರದು, ಮಾಡಬೇಡ |
-| `abil` | "can" | ಮಾಡಬಲ್ಲ |
+| `abil`, `abil.*` | "can" | ಮಾಡಬಲ್ಲ, ಮಾಡಬಲ್ಲರು |
+| `inabil`, `inabil.*` | "cannot" | ಮಾಡಲಾರ, ಮಾಡಲಾರದು |
+| `neg.3sn` | "will not", "cannot" of ಆಗು | ಆಗದು, ಮಾಡಲಾಗದು |
 | `cond` | "if" | ಮಾಡಿದರೆ |
 | `cond.loc` | "if", "in case" | ಮಾಡಿದಲ್ಲಿ |
 | `conc` | "even if" | ಮಾಡಿದರೂ |
@@ -87,6 +89,15 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `ag.*`, `ag.past.*` | participle noun, "the one who does", "the one who did" | ಮಾಡುವವನು, ಮಾಡಿದವರು |
 | `pass` | infinitive before the passive ಆಗು or ಪಡು | ಮಾಡಲಾಯಿತು, ಮಾಡಲ್ಪಟ್ಟಿತು |
 
+A verb that ends a clause can take 1 more ending:
+
+| Tag | Meaning | Example |
+| --- | --- | --- |
+| `q` | question ಆ | ಮಾಡುತ್ತೀರಾ, ಮಾಡಬೇಕಾ |
+| `emph` | question or emphasis ಏ | ಮಾಡುತ್ತಾರೆಯೇ, ಮಾಡಿದೆಯೇ |
+| `doubt` | "whether", "perhaps" ಓ | ಮಾಡುತ್ತಾರೋ, ಮಾಡಬೇಕೋ |
+| `hearsay` | "it is said" ಅಂತೆ | ಮಾಡಿದರಂತೆ |
+
 Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+acc` is ಮಾಡುವುದನ್ನು.
 
 ## Joined verbs
@@ -95,12 +106,15 @@ Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+ac
 | --- | --- | --- |
 | `|ಇರು+v+…` after `cp` | perfect | ಮಾಡಿದ್ದಾನೆ, ಮಾಡಿದೆ |
 | `|ಇರು+v+…` after `simul` | progressive | ಮಾಡುತ್ತಿದ್ದಾರೆ |
+| `|ಇರು+v+…` after `inf` | "is about to", "will" | ಮಾಡಲಿದೆ, ಮಾಡಲಿದ್ದಾರೆ |
 | `|ಇರು+v+…` after a locative | "is in", "was in" | ಮನೆಯಲ್ಲಿದೆ, ಮನೆಯಲ್ಲಿದ್ದ |
+| `|ಇರು+v+…` after a question or pointing word | "is how", "is where" | ಹೇಗಿದ್ದೀರಿ, ಎಲ್ಲಿದ್ದಾರೆ |
 | `|ಇರು+v+…` after a bare noun | "there is", "there was", "there is no": `pres.3sn`, `pres.3pn`, `past.3sn` and `neg` only | ಮರವಿದೆ, ಮರವಿಲ್ಲ |
-| `|ಆಗು+v+…` | copula "become", "be", and the passive | ಮುಖ್ಯವಾದ, ಮಾಡಲಾಗಿದೆ |
+| `|ಆಗು+v+…` | copula "become", "be", and the passive; it takes the perfect and the progressive itself | ಮುಖ್ಯವಾದ, ಮಾಡಲಾಗಿದೆ, ಮಾಡಲಾಗುತ್ತಿದೆ |
 | `|ಎನ್ನು+v+…` | quotative "called", "that" | ಮರವೆಂದು, ಮರವೆಂಬ |
+| `|ಎನ್ನು+v+…` after a finite verb or `inf` | quotative "that", "in order to" | ಮಾಡುತ್ತಾರೆಂದು, ಮಾಡಲೆಂದು |
 | `|ಅಲ್ಲ+v+…` | "is not" | ಮರವಲ್ಲ |
-| `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ |
+| `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect and the progressive itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ |
 | `|ಪಡು+v+…` after `pass` | formal passive | ಮಾಡಲ್ಪಟ್ಟಿದೆ |
 | `|ಬಿಡು+v+…` | completive | ಮಾಡಿಬಿಟ್ಟ |
 

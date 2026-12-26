@@ -231,9 +231,146 @@ pub fn case_forms(stem: &str, declension: Declension) -> Vec<Form> {
     forms
 }
 
-/// The forms of a fused predicate that writers join to a nominal. Rarer ones,
-/// such as 2nd person forms (ಮರವಾಗುತ್ತೀರಿ), are written apart and left out.
-const FUSED_PREDICATE_TAGS: &[&str] = &[
+/// The forms of a fused predicate that writers join to a nominal: those that Kannada Wikipedia
+/// writes with at least 20 different nouns, and their other persons. The rest are written apart.
+const FUSED_TAGS: &[&str] = &[
+    "+cp",
+    "+cp+also",
+    "+cp+emph",
+    "+rel.past",
+    "+rel.npst",
+    "+rel.neg",
+    "+rel.neg+sim",
+    "+past.3sn",
+    "+past.3p",
+    "+past.3pn",
+    "+past.3sm",
+    "+past.3sf",
+    "+past.neg",
+    "+npst.3sn",
+    "+npst.3p",
+    "+npst.3pn",
+    "+npst.3sm",
+    "+npst.3sf",
+    "+npst.neg",
+    "+pres.3sn",
+    "+pres.3p",
+    "+pres.3pn",
+    "+pres.3sm",
+    "+pres.3sf",
+    "+pres.1s",
+    "+pres.1p",
+    "+pres.2p",
+    "+cond",
+    "+cond.loc",
+    "+conc",
+    "+when",
+    "+after",
+    "+sim",
+    "+like",
+    "+term",
+    "+simul",
+    "+inf",
+    "+neg",
+    "+neg.3sn",
+    "+neg.cp",
+    "+perm",
+    "+deb",
+    "+hort",
+    "+abil",
+    "+vn",
+    "+vn+acc",
+    "+vn+dat",
+    "+vn+ins",
+    "+vn.past",
+    "+vn.past+acc",
+    "+vn.past+ins",
+    "+ag.3p",
+    "+ag.past.3p",
+    "+ag.past.3sm",
+    "+pres.3sn+q",
+    "+pres.3p+q",
+    "+pres.3sm+q",
+    "+pres.3sf+q",
+    "+pres.2p+q",
+    "+pres.3sn+emph",
+    "+pres.3pn+emph",
+    "+pres.3p+emph",
+    "+npst.3sn+q",
+    "+npst.3sn+emph",
+    "+past.3sn|ಎನ್ನು+v+cp",
+    "+npst.3sn|ಎನ್ನು+v+cp",
+    "+pres.3sn|ಎನ್ನು+v+cp",
+    "+inf|ಇರು+v+pres.3sn",
+    "+inf|ಇರು+v+pres.3p",
+    "+inf|ಇರು+v+pres.3pn",
+    "+inf|ಇರು+v+rel.npst",
+    "+inf|ಇರು+v+cp",
+    "+vn+gen",
+    "+vn+loc",
+    "+vn+soc",
+    "+ag.past.3p+acc",
+    "+ag.past.3p+dat",
+    "+ag.past.3p+gen",
+    "+ag.past.3p+loc",
+];
+
+/// The forms of ಇರು that writers join to a nominal and a participle: ಮುಖ್ಯವಾಗಿದೆ, ಮುಖ್ಯವಾಗಿರಬಹುದು,
+/// ಮುಖ್ಯವಾಗುತ್ತಿದೆ.
+const FUSED_EXISTENTIAL_TAGS: &[&str] = &[
+    "+cp",
+    "+rel.past",
+    "+rel.npst",
+    "+rel.neg",
+    "+past.3sn",
+    "+past.3p",
+    "+past.3pn",
+    "+past.3sm",
+    "+past.3sf",
+    "+past.neg",
+    "+npst.3sn",
+    "+npst.3p",
+    "+npst.3pn",
+    "+npst.3sm",
+    "+npst.neg",
+    "+pres.3sn",
+    "+pres.3p",
+    "+pres.3pn",
+    "+pres.3sm",
+    "+pres.3sf",
+    "+pres.1s",
+    "+pres.1p",
+    "+pres.2p",
+    "+cond",
+    "+cond.loc",
+    "+conc",
+    "+when",
+    "+sim",
+    "+inf",
+    "+neg",
+    "+neg.cp",
+    "+perm",
+    "+deb",
+    "+hort",
+    "+vn",
+    "+vn+acc",
+    "+vn+ins",
+    "+vn+gen",
+    "+vn+emph",
+    "+ag.past.3p",
+    "+pres.3sn+q",
+    "+pres.3p+q",
+    "+pres.3sm+q",
+    "+pres.3sf+q",
+    "+pres.2p+q",
+    "+pres.3sn+emph",
+    "+pres.3pn+emph",
+    "+past.3sn|ಎನ್ನು+v+cp",
+    "+pres.3sn|ಎನ್ನು+v+cp",
+];
+
+/// The forms of ಎನ್ನು that writers join to a nominal: ಮರವೆಂದು, ಮರವೆಂಬ, ಮರವೆನ್ನಬಹುದು.
+const FUSED_QUOTATIVE_TAGS: &[&str] = &[
     "+cp",
     "+cp+also",
     "+cp+emph",
@@ -254,41 +391,32 @@ const FUSED_PREDICATE_TAGS: &[&str] = &[
     "+neg",
     "+neg.cp",
     "+vn",
-    "+pres.3sn",
-    "+pres.3p",
-    "+pres.3pn",
-    "+pres.3sm",
-    "+pres.3sf",
-    "+cp|ಇರು+v+pres.3sn",
-    "+cp|ಇರು+v+pres.3p",
-    "+cp|ಇರು+v+pres.3pn",
-    "+cp|ಇರು+v+pres.3sm",
-    "+cp|ಇರು+v+pres.3sf",
-    "+cp|ಇರು+v+past.3sn",
-    "+cp|ಇರು+v+past.3p",
-    "+cp|ಇರು+v+past.3sm",
-    "+cp|ಇರು+v+past.3sf",
-    "+cp|ಇರು+v+rel.npst",
-    "+cp|ಇರು+v+rel.past",
-    "+cp|ಇರು+v+cp",
-    "+cp|ಇರು+v+cond",
-    "+cp|ಇರು+v+neg",
+    "+vn+acc",
+    "+perm",
 ];
 
-/// The forms of `all` whose tags are in [`FUSED_PREDICATE_TAGS`], computed once per auxiliary.
-fn fused(cell: &'static OnceLock<Vec<Form>>, all: fn() -> &'static [Form]) -> &'static [Form] {
-    cell.get_or_init(|| {
-        all()
-            .iter()
-            .filter(|f| FUSED_PREDICATE_TAGS.contains(&f.tags.as_str()))
-            .cloned()
-            .collect()
-    })
+fn fuses(tags: &str) -> bool {
+    let auxiliary = ["+cp|ಇರು+v", "+simul|ಇರು+v"]
+        .iter()
+        .find_map(|participle| tags.strip_prefix(participle));
+    match auxiliary {
+        Some(existential) => FUSED_EXISTENTIAL_TAGS.contains(&existential),
+        None => FUSED_TAGS.contains(&tags),
+    }
+}
+
+/// The forms of `all` that fuse to a nominal, computed once per auxiliary.
+fn fused(
+    cell: &'static OnceLock<Vec<Form>>,
+    all: fn() -> &'static [Form],
+    keep: fn(&str) -> bool,
+) -> &'static [Form] {
+    cell.get_or_init(|| all().iter().filter(|f| keep(&f.tags)).cloned().collect())
 }
 
 pub(crate) fn fused_existential() -> &'static [Form] {
     static EXISTENTIAL: OnceLock<Vec<Form>> = OnceLock::new();
-    fused(&EXISTENTIAL, existential)
+    fused(&EXISTENTIAL, existential, fuses)
 }
 
 /// "There is" and "there was" after a bare noun: ಮರವಿದೆ, ಮರವಿತ್ತು, ಮರವಿಲ್ಲ.
@@ -318,8 +446,13 @@ pub fn predicates(host: &Form) -> Vec<Form> {
 pub fn copular_predicates(host: &Form) -> Vec<Form> {
     static COPULA: OnceLock<Vec<Form>> = OnceLock::new();
     static QUOTATIVE: OnceLock<Vec<Form>> = OnceLock::new();
-    let mut forms = host.compose("ಆಗು", fused(&COPULA, copula));
-    forms.extend(host.compose("ಎನ್ನು", fused(&QUOTATIVE, quotative)));
+    let mut forms = host.compose("ಆಗು", fused(&COPULA, copula, fuses));
+    forms.extend(host.compose(
+        "ಎನ್ನು",
+        fused(&QUOTATIVE, quotative, |tags| {
+            FUSED_QUOTATIVE_TAGS.contains(&tags)
+        }),
+    ));
     forms.extend(extend(std::slice::from_ref(host), NEGATIVE_COPULA));
     forms
 }
@@ -327,16 +460,21 @@ pub fn copular_predicates(host: &Form) -> Vec<Form> {
 /// Every form of a noun stem: cases in the singular and plural, and the predicates
 /// that fuse to a noun in writing (ಮರವಾಗಿದೆ, ಮರವೆಂದು, ಮನೆಯಲ್ಲಿದೆ, ಮರವಲ್ಲ).
 pub fn noun_forms(stem: &str, declension: Declension) -> Vec<Form> {
-    if matches!(declension, Declension::Loan | Declension::LoanDoubled) {
-        return case_forms(stem, declension);
-    }
     let mut forms = Vec::new();
+    if let Some(extended) = declension.u_extension(stem) {
+        // Predicates on ಬಸ್ಸು would need their own rules for each doubled consonant.
+        forms.extend(match declension {
+            Declension::Loan => noun_forms(&extended, Declension::Forest),
+            _ => case_forms(&extended, Declension::Forest),
+        });
+    }
     for (host, host_declension) in number_hosts(stem, declension) {
         let host_cases = cases(&host, host_declension);
-        let predicate_hosts: Vec<Form> = if host_declension == Declension::Boy {
-            host.then("ನು", "")
-        } else {
-            vec![host.clone()]
+        let predicate_hosts: Vec<Form> = match host_declension {
+            Declension::Boy => host.then("ನು", ""),
+            // ಬ್ಯಾಂಕ್ takes them through ಬ್ಯಾಂಕು: ಬ್ಯಾಂಕಾಗಿದೆ.
+            Declension::Loan | Declension::LoanDoubled => Vec::new(),
+            _ => vec![host.clone()],
         };
         for predicate_host in &predicate_hosts {
             forms.extend(if declension == Declension::She {
@@ -389,6 +527,61 @@ mod tests {
                 .iter()
                 .any(|f| f.text == "ಮರನನ್ನು" || f.text == "ಮರಗಳಿನ")
         );
+    }
+
+    #[test]
+    fn more_forms_of_the_copula_fuse_to_a_noun() {
+        let forms = noun_forms("ಮರ", Declension::Tree);
+        for (text, tags) in [
+            ("ಮರವಾಗಿರುತ್ತದೆ", "|ಆಗು+v+cp|ಇರು+v+npst.3sn"),
+            ("ಮರವಾಗಿರಬಹುದು", "|ಆಗು+v+cp|ಇರು+v+perm"),
+            ("ಮರವಾಗಿದ್ದರೂ", "|ಆಗು+v+cp|ಇರು+v+conc"),
+            ("ಮರವಾಗಿದ್ದೇನೆ", "|ಆಗು+v+cp|ಇರು+v+pres.1s"),
+            ("ಮರವಾಗಿದೆಯೇ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn+emph"),
+            ("ಮರವಾಗಿದೆಯೆಂದು", "|ಆಗು+v+cp|ಇರು+v+pres.3sn|ಎನ್ನು+v+cp"),
+            ("ಮರವಾಗಲಿದೆ", "|ಆಗು+v+inf|ಇರು+v+pres.3sn"),
+            ("ಮರವಾಗುವುದಿಲ್ಲ", "|ಆಗು+v+npst.neg"),
+            ("ಮರವಾದವು", "|ಆಗು+v+past.3pn"),
+            ("ಮರವೆನ್ನಬಹುದು", "|ಎನ್ನು+v+perm"),
+            ("ಮರದಲ್ಲಿರಬೇಕು", "+loc|ಇರು+v+deb"),
+            ("ಮರದಲ್ಲಿದ್ದವು", "+loc|ಇರು+v+past.3pn"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!has(&forms, "ಮರವಾಗುತ್ತೀರಿ", "|ಆಗು+v+npst.2p"));
+    }
+
+    #[test]
+    fn participle_nouns_and_modals_fuse_to_a_noun() {
+        let forms = noun_forms("ಮರ", Declension::Tree);
+        for (text, tags) in [
+            ("ಮರವಾಗುವುದರ", "|ಆಗು+v+vn+gen"),
+            ("ಮರವಾಗುವುದರಲ್ಲಿ", "|ಆಗು+v+vn+loc"),
+            ("ಮರವಾಗುವುದರೊಂದಿಗೆ", "|ಆಗು+v+vn+soc"),
+            ("ಮರವಾದವರನ್ನು", "|ಆಗು+v+ag.past.3p+acc"),
+            ("ಮರವಾದವರಿಗೆ", "|ಆಗು+v+ag.past.3p+dat"),
+            ("ಮರವಾದವರ", "|ಆಗು+v+ag.past.3p+gen"),
+            ("ಮರವಾದವರಲ್ಲಿ", "|ಆಗು+v+ag.past.3p+loc"),
+            ("ಮರವಾಗಿರುವುದರ", "|ಆಗು+v+cp|ಇರು+v+vn+gen"),
+            ("ಮರವಾಗಿರುವುದೇ", "|ಆಗು+v+cp|ಇರು+v+vn+emph"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn loanwords_take_predicates() {
+        let forms = noun_forms("ಇಮೇಲ್", Declension::Loan);
+        for (text, tags) in [
+            ("ಇಮೇಲ್ನಲ್ಲಿರುವ", "+loc|ಇರು+v+rel.npst"),
+            ("ಇಮೇಲ್ಗಳಿವೆ", "+pl|ಇರು+v+pres.3pn"),
+            ("ಇಮೇಲಾಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        let doubled = noun_forms("ಬಸ್", Declension::LoanDoubled);
+        assert!(has(&doubled, "ಬಸ್ನಲ್ಲಿದೆ", "+loc|ಇರು+v+pres.3sn"));
+        assert!(has(&doubled, "ಬಸ್ಸಿನಲ್ಲಿ", "+loc"));
     }
 
     #[test]
@@ -506,10 +699,11 @@ mod tests {
     fn rare_predicate_forms_are_not_fused() {
         let forms = noun_forms("ಮರ", Declension::Tree);
         assert!(forms.iter().any(|f| f.text == "ಮರವಾಗುತ್ತದೆ"));
+        assert!(forms.iter().any(|f| f.text == "ಮರವಾಗುತ್ತಿದೆ"));
         assert!(
             !forms
                 .iter()
-                .any(|f| f.text == "ಮರವಾಗುತ್ತೀರಿ" || f.text == "ಮರವಾಗಿದ್ದೇನೆ")
+                .any(|f| f.text == "ಮರವಾಗುತ್ತೀರಿ" || f.text == "ಮರವಾಗಿದ್ದೀಯೆ")
         );
     }
 }
