@@ -1,4 +1,4 @@
-144039
+144059
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -1668,6 +1668,7 @@
 ಅಕೋನಕ/Aj po:adj
 ಅಕೌಶಲ/Na po:n
 ಅಕ್ಕ/Nm po:n
+ಅಕ್ಕಂದಿರು/Np st:ಅಕ್ಕ po:n is:+pl
 ಅಕ್ಕಕ್ಕ/Px po:intj
 ಅಕ್ಕಕ್ಕನೆ/Px po:adv
 ಅಕ್ಕಚ್ಚಲು/Nu po:n
@@ -3090,6 +3091,7 @@
 ಅಜೈವಿಕ/Aj po:adj
 ಅಜೈವಿಕ/Na po:n
 ಅಜ್ಜ/Nm po:n
+ಅಜ್ಜಂದಿರು/Np st:ಅಜ್ಜ po:n is:+pl
 ಅಜ್ಜಂಪಟ್ಟೆ/Ne po:n
 ಅಜ್ಜಗಳ್ಳ/Na po:n
 ಅಜ್ಜಗಾಪು/Nu po:n
@@ -4358,7 +4360,9 @@
 ಅಣ್ಕು/Vb po:v
 ಅಣ್ಕೆ/Ne po:n
 ಅಣ್ಣ/Nm po:n
+ಅಣ್ಣಂದಿರು/Np st:ಅಣ್ಣ po:n is:+pl
 ಅಣ್ಣಗಾರ/Na po:n
+ಅಣ್ಣತಮ್ಮಂದಿರು/Np po:n is:+pl
 ಅಣ್ಣನೆ/Px po:adv
 ಅಣ್ಣಪ್ಪ/Nm po:n
 ಅಣ್ಣಯ್ಯ/Nm po:n
@@ -7892,6 +7896,7 @@
 ಅಪ್ಪಂತತನ/Na po:n
 ಅಪ್ಪಂತೆ/Px po:adv
 ಅಪ್ಪಂತೆ/Ne po:n
+ಅಪ್ಪಂದಿರು/Np st:ಅಪ್ಪ po:n is:+pl
 ಅಪ್ಪಕಣಿಸು/Vb po:v
 ಅಪ್ಪಟ/Aj po:adj
 ಅಪ್ಪಟೆ/Aj po:adj
@@ -9436,6 +9441,7 @@
 ಅಮ್ಮ/Nm po:n
 ಅಮ್ಮಂಗೊಡಲಿ/Ne po:n
 ಅಮ್ಮಂಡಲ/Na po:n
+ಅಮ್ಮಂದಿರು/Np st:ಅಮ್ಮ po:n is:+pl
 ಅಮ್ಮಟೆ/Ne po:n
 ಅಮ್ಮಣ/Nm po:n
 ಅಮ್ಮಣಿ/Ne po:n
@@ -11570,6 +11576,7 @@
 ಅಳಿಮನ/Na po:n
 ಅಳಿಮಾಳು/Nu po:n
 ಅಳಿಯ/Nm po:n
+ಅಳಿಯಂದಿರು/Np st:ಅಳಿಯ po:n is:+pl
 ಅಳಿಯಕಟ್ಟು/Nu po:n
 ಅಳಿಯಕ್ಕರ/Na po:n
 ಅಳಿಯಡಕೆ/Ne po:n
@@ -26720,6 +26727,7 @@
 ಒಂದೆಲೆವೊನ್ನೆ/Ne po:n
 ಒಂದೆಲೆಹೊನ್ನೆ/Ne po:n
 ಒಂದೆಸೆ/Ne po:n
+ಒಂದೊಂದು/Nd po:num
 ಒಂಬತು/Aj po:adj
 ಒಂಬತು/Nu po:n
 ಒಂಬತ್ತನೆಯ st:ಒಂಬತ್ತು po:num is:+ord
@@ -48358,6 +48366,7 @@
 ಗಂಟೆಹೂ/Nv po:n
 ಗಂಟೊಡೆ/Vb po:v
 ಗಂಡ/Nm po:n
+ಗಂಡಂದಿರು/Np st:ಗಂಡ po:n is:+pl
 ಗಂಡಕ/Na po:n
 ಗಂಡಕಾಭರಣ/Na po:n
 ಗಂಡಕಾರಿ/Ne po:n
@@ -56901,6 +56910,7 @@
 ಚಿಕ್ಕನೇರಳೆ/Ne po:n
 ಚಿಕ್ಕನೇರಿಲು/Nu po:n
 ಚಿಕ್ಕಪ್ಪ/Nm po:n
+ಚಿಕ್ಕಪ್ಪಂದಿರು/Np st:ಚಿಕ್ಕಪ್ಪ po:n is:+pl
 ಚಿಕ್ಕಪ್ರಾಯ/Na po:n
 ಚಿಕ್ಕಬಳ್ಳೆ/Ne po:n
 ಚಿಕ್ಕಬೇವು/Nu po:n
@@ -64336,6 +64346,7 @@
 ತಂದು/Vc st:ತರು po:v
 ತಂದುರಿ/Ne po:n
 ತಂದೆ/NeNf po:n
+ತಂದೆತಾಯಂದಿರು/Np po:n is:+pl
 ತಂದ್ರ/Aj po:adj
 ತಂದ್ರ/Na po:n
 ತಂದ್ರತೆ/Ne po:n
@@ -65597,7 +65608,9 @@
 ತಮೋಮಯ/Aj po:adj
 ತಮೋರಿ/Ne po:n
 ತಮೋಲೋಕ/Na po:n
+ತಮ್ಮ/Nm po:n
 ತಮ್ಮ st:ತಾವು po:pron is:+gen
+ತಮ್ಮಂದಿರು/Np st:ತಮ್ಮ po:n is:+pl
 ತಮ್ಮಟ/Na po:n
 ತಮ್ಮಟೆ/Ne po:n
 ತಮ್ಮಟ್ಟೆ/Ne po:n
@@ -66836,6 +66849,7 @@
 ತಾಣು/Nd po:n
 ತಾಣ್ಯ/Na po:n
 ತಾತ/Nm po:n
+ತಾತಂದಿರು/Np st:ತಾತ po:n is:+pl
 ತಾತಪಾದ/Na po:n
 ತಾತಿ/Ne po:n
 ತಾತಿವರ/Na po:n
@@ -66981,6 +66995,7 @@
 ತಾಮ್ರಶಿಖಿ/Ne po:n
 ತಾಮ್ರಶಿರ/Na po:n
 ತಾಮ್ರಾಕ್ಷ/Na po:n
+ತಾಯಂದಿರು/Np st:ತಾಯಿ po:n is:+pl
 ತಾಯಚ್ಚು/Nu po:n
 ತಾಯತ/Na po:n
 ತಾಯತಿ/Ne po:n
@@ -94134,6 +94149,7 @@
 ಪ್ರತಾರಣ/Na po:n
 ಪ್ರತಾರಿಸು/Vb po:v
 ಪ್ರತಿ/Px po:det
+ಪ್ರತಿ/Ne po:n
 ಪ್ರತಿಕಕ್ಷಿ/Ne po:n
 ಪ್ರತಿಕರ್ಮ/Na po:n
 ಪ್ರತಿಕಾಯ/Na po:n
@@ -94336,6 +94352,7 @@
 ಪ್ರತಿಯಿಟ್ಟು/Vc st:ಪ್ರತಿಯಿಡು po:v
 ಪ್ರತಿಯಿಡು/Vr po:v
 ಪ್ರತಿಯಿನ/Na po:n
+ಪ್ರತಿಯೊಂದು/Nd po:pron
 ಪ್ರತಿಯೋಗ/Na po:n
 ಪ್ರತಿಯೋಗಿ/Aj po:adj
 ಪ್ರತಿಯೋಗಿ/Ne po:n
@@ -108913,6 +108930,7 @@
 ಮಾವ/Nm po:n
 ಮಾವಂತ/Na po:n
 ಮಾವಂತಿಗ/Na po:n
+ಮಾವಂದಿರು/Np st:ಮಾವ po:n is:+pl
 ಮಾವಟಿ/Ne po:n
 ಮಾವಟಿಗ/Na po:n
 ಮಾವಡು/Nu po:n
@@ -136606,6 +136624,7 @@
 ಸೊಸನಕಬ್ಬೆ/Ne po:n
 ಸೊಸೆ/Nf po:n
 ಸೊಸೆತನ/Na po:n
+ಸೊಸೆಯಂದಿರು/Np st:ಸೊಸೆ po:n is:+pl
 ಸೊಸ್ತ/Na po:n
 ಸೊಸ್ತಿ/Ne po:n
 ಸೊಸ್ಥಿರ/Na po:n
@@ -136747,6 +136766,7 @@
 ಸೋದರಭಾವ/Na po:n
 ಸೋದರಮಯ್ದುನ/Na po:n
 ಸೋದರಮಾವ/Nm po:n
+ಸೋದರಮಾವಂದಿರು/Np st:ಸೋದರಮಾವ po:n is:+pl
 ಸೋದರಳಿಯ/Nm po:n
 ಸೋದರಸೊಸೆ/Nf po:n
 ಸೋದರಸ್ನೇಹ/Na po:n

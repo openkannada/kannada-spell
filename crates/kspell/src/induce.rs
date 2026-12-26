@@ -232,7 +232,7 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
 
 /// Pieces of words that 3 or more forms happen to support: ನಿಂದ್ of ನಿಂದ, ವಡೋದ of ವಡೋದರಾ. No
 /// ratio tells them from names such as ಗೋವಿಂದ್ beside ಗೋವಿಂದ. Listed without a final ್ or ು.
-const PIECES: &[&str] = &["ತಮ್ಮನ", "ನಂತ", "ನಿಂದ", "ಯರ", "ರಿಂದ", "ವಡೋದ", "ವುಂಟ"];
+const PIECES: &[&str] = &["ನಂತ", "ನಿಂದ", "ಯರ", "ರಿಂದ", "ವಡೋದ", "ವುಂಟ"];
 
 fn is_piece(stem: &str) -> bool {
     PIECES.contains(&stem.trim_end_matches([VIRAMA, 'ು']))

@@ -31,6 +31,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- ತಮ್ಮ, "younger brother", and ಪ್ರತಿ, "copy", take noun endings (ತಮ್ಮನಿಗೂ, ಪ್ರತಿಯ). Only their readings as "their" and "each" were known. ಪ್ರತಿಯೊಂದು and ಒಂದೊಂದು take the endings of ಒಂದು.
+- Plurals of family words take the endings of people: ಅಣ್ಣಂದಿರ, ತಮ್ಮಂದಿರ and ಅಕ್ಕಂದಿರ were marked as mistakes, and ಅಣ್ಣಂದಿರಿನ was accepted.
 - 7 pieces of words are no longer accepted: ತಮ್ಮನ್, ನಂತ್, ನಿಂದ್, ಯರ್, ರಿಂದ್, ವಡೋದ and ವುಂಟ್.
 - 1,112 verbs in Alar that end in an irregular verb now conjugate like it. The checker marked ಹೊರಬಿದ್ದಿದೆ, ಹದಗೆಟ್ಟಿದೆ and ಮೀಸಲಿಟ್ಟಿದೆ, and accepted ಹೆಸರಿಡಿದ for ಹೆಸರಿಟ್ಟ.
 - `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.

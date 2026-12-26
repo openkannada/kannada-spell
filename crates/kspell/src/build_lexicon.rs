@@ -417,10 +417,20 @@ mod tests {
     #[test]
     fn listed_verbs_and_names_take_their_endings() {
         let analyzer = closed_class();
-        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು", "ಚೆಲ್ಸಿಯಲ್ಲಿ"]
-        {
+        for form in [
+            "ಮಾತನಾಡುತ್ತಾರೆ",
+            "ಮಾತನಾಡಿದರು",
+            "ಮಾತನಾಡಲು",
+            "ಚೆಲ್ಸಿಯಲ್ಲಿ",
+            "ತಮ್ಮನಿಗೂ",
+            "ಅಣ್ಣಂದಿರ",
+            "ಪ್ರತಿಯ",
+            "ಪ್ರತಿಯೊಂದೂ",
+            "ಒಂದೊಂದೂ",
+        ] {
             assert!(analyzer.accepts(form), "{form}");
         }
+        assert!(!analyzer.accepts("ಅಣ್ಣಂದಿರಿನ"));
     }
 
     #[test]
