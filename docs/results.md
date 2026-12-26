@@ -102,9 +102,9 @@ Measured with `kspell phonetic-eval`:
 
 | Measure | Narrow | Medium | Broad |
 | --- | --- | --- | --- |
-| Confusion misspellings that keep the intended word's key, of 5,000 | 57.4% | 94.6% | 95.7% |
-| Typing slips that keep the key, of 5,000 | 5.4% | 5.7% | 84.3% |
-| Other dictionary stems sharing a stem's key, mean (139,658 stems) | 0.23 | 0.40 | 9.2 |
+| Confusion misspellings that keep the intended word's key, of 5,000 | 56.8% | 94.9% | 95.8% |
+| Typing slips that keep the key, of 5,000 | 5.5% | 5.7% | 84.3% |
+| Other dictionary stems sharing a stem's key, mean (139,522 stems) | 0.23 | 0.40 | 9.2 |
 | Informal Latin spellings with the Kannada word's key, of 60 (`informal.tsv`) | | 96.7% | 98.3% |
 
 - The confusion row is high by design: the confusions are the substitutions the medium key folds. The typing slips are random edits and the fairer test of the broad key.
