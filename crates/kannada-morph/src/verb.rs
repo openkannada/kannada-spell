@@ -25,14 +25,26 @@ const ROOT_ENDINGS: &[(&str, &str)] = &[
     ("ಉತ್ತಾ", "+simul"),
     ("ಉತ್ತ", "+simul"),
     ("ಉತ್ತಲೇ", "+simul+emph"),
+    // The older future, still common in prose: ಮಾಡುವರು, ಮಾಡುವುವು.
+    ("ಉವನು", "+fut.3sm"),
+    ("ಉವಳು", "+fut.3sf"),
+    ("ಉವರು", "+fut.3p"),
+    ("ಉವುವು", "+fut.3pn"),
+    ("ಉವೆನು", "+fut.1s"),
+    ("ಉವೆ", "+fut.1s"),
+    ("ಉವೆವು", "+fut.1p"),
+    ("ಉವಿರಿ", "+fut.2p"),
     ("ಉವ", "+rel.npst"),
     ("ಉವಾಗ", "+when"),
     ("ಉವಂತೆ", "+sim"),
+    ("ಉವಂತೆಯೇ", "+sim+emph"),
     ("ಉವಂತಹ", "+like"),
+    ("ಉವಂಥ", "+like"),
     ("ಉವಷ್ಟು", "+extent"),
     ("ಉವವರೆಗೆ", "+term"),
     ("ಉವುದಿಲ್ಲ", "+npst.neg"),
     ("ಉವಲ್ಲಿ", "+vn+loc"),
+    ("ಉವಲ್ಲಿನ", "+vn+loc+attr"),
     ("ಅಲು", "+inf"),
     ("ಅಲೂ", "+inf+also"),
     ("ಅಲೇ", "+inf+emph"),
@@ -184,11 +196,14 @@ const PAST_ENDINGS: &[(&str, &str)] = &[
     ("ಎವು", "+past.1p"),
     ("ಇರಿ", "+past.2p"),
     ("ಅವು", "+past.3pn"),
+    ("ಉವು", "+past.3pn"),
     ("ಅರೆ", "+cond"),
     ("ಅರೂ", "+conc"),
     ("ಆಗ", "+when"),
     ("ಅಂತೆ", "+sim"),
+    ("ಅಂತೆಯೇ", "+sim+emph"),
     ("ಅಂತಹ", "+like"),
+    ("ಅಂಥ", "+like"),
     ("ಅನಂತರ", "+after"),
     ("ಅಲ್ಲಿ", "+cond.loc"),
     ("ಅಷ್ಟು", "+extent"),
@@ -197,6 +212,7 @@ const PAST_ENDINGS: &[(&str, &str)] = &[
 /// Participle nouns: "the one who did", "what was done". Each takes case endings.
 const ROOT_NOUNS: &[(&str, &str, Declension)] = &[
     ("ಉವುದು", "+vn", Declension::This),
+    ("ಉವಿಕೆ", "+vn.act", Declension::House),
     ("ಉವವನು", "+ag.3sm", Declension::Plural),
     ("ಉವವಳು", "+ag.3sf", Declension::Plural),
     ("ಉವವರು", "+ag.3p", Declension::Plural),
@@ -239,15 +255,21 @@ const fn irregular(
 
 /// Common verbs with irregular past stems. Every other root follows [`regular_stems`].
 pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
-    irregular("ಬರು", &["ಬಂದ"], &["ಬಂದು"], &["ಬಂತು", "ಬಂದಿತು"]),
-    irregular("ತರು", &["ತಂದ"], &["ತಂದು"], &["ತಂತು", "ತಂದಿತು"]),
+    IrregularVerb {
+        extra: &[("ಬನ್ನಿ", "+imp.2p")],
+        ..irregular("ಬರು", &["ಬಂದ"], &["ಬಂದು"], &["ಬಂತು", "ಬಂದಿತು"])
+    },
+    IrregularVerb {
+        extra: &[("ತನ್ನಿ", "+imp.2p")],
+        ..irregular("ತರು", &["ತಂದ"], &["ತಂದು"], &["ತಂತು", "ತಂದಿತು"])
+    },
     irregular("ಹೋಗು", &["ಹೋದ"], &["ಹೋಗಿ"], &["ಹೋಯಿತು"]),
     IrregularVerb {
         root: "ಆಗು",
         past: &["ಆದ"],
         participle: &["ಆಗಿ"],
         past_3sn: &["ಆಯಿತು"],
-        extra: &[("ಆಗದು", "+neg.3sn")],
+        extra: &[("ಆಗದು", "+neg.3sn"), ("ಆದ್ದರಿಂದ", "+vn.past+ins")],
         nouns: &[],
     },
     IrregularVerb {
@@ -266,6 +288,20 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
             ("ಇದ್ದೀಯೆ", "+pres.2s"),
             ("ಇದ್ದೀರಿ", "+pres.2p"),
             ("ಇಲ್ಲ", "+neg"),
+            ("ಇಲ್ಲದ", "+rel.neg"),
+            ("ಇಲ್ಲದಂತೆ", "+rel.neg+sim"),
+            ("ಇಲ್ಲದೆ", "+neg.cp"),
+            ("ಇಲ್ಲದೇ", "+neg.cp"),
+            ("ಇಲ್ಲದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
+            ("ಇಲ್ಲದಿದ್ದರೂ", "+neg.cp|ಇರು+v+conc"),
+            ("ಇಲ್ಲದಿದ್ದಾಗ", "+neg.cp|ಇರು+v+when"),
+            ("ಇಲ್ಲದಿರುವ", "+neg.cp|ಇರು+v+rel.npst"),
+            ("ಇಲ್ಲದಿರುವುದು", "+neg.cp|ಇರು+v+vn"),
+            // The cases of ಇದ್ದು: ಮಾಡಿದ್ದು is "what they did", ಮಾಡಿದ್ದರಿಂದ "because they did".
+            ("ಇದ್ದನ್ನು", "+vn.past+acc"),
+            ("ಇದ್ದಕ್ಕೆ", "+vn.past+dat"),
+            ("ಇದ್ದಕ್ಕಾಗಿ", "+vn.past+purp"),
+            ("ಇದ್ದರಿಂದ", "+vn.past+ins"),
         ],
         nouns: &[],
     },
@@ -468,6 +504,10 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
     let mut forms = Vec::new();
     for (suffix, tags, declension) in nouns {
         for noun in host.then(suffix, tags) {
+            let noun = Form {
+                next: declension.junction(),
+                ..noun
+            };
             if depth == Depth::Full {
                 forms.extend(predicates(&noun));
             }
@@ -859,6 +899,71 @@ mod tests {
                 .any(|f| f.tags == "+past.3sm" && f.text == "ಆದ"),
             "no bare 3sm in fused forms"
         );
+    }
+
+    #[test]
+    fn older_written_forms() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವನು", "+fut.3sm"),
+            ("ಮಾಡುವಳು", "+fut.3sf"),
+            ("ಮಾಡುವರು", "+fut.3p"),
+            ("ಮಾಡುವುವು", "+fut.3pn"),
+            ("ಮಾಡುವೆ", "+fut.1s"),
+            ("ಮಾಡುವೆನು", "+fut.1s"),
+            ("ಮಾಡುವೆವು", "+fut.1p"),
+            ("ಮಾಡುವಿರಿ", "+fut.2p"),
+            ("ಮಾಡಿದುವು", "+past.3pn"),
+            ("ಮಾಡುವಂಥ", "+like"),
+            ("ಮಾಡಿದಂಥ", "+like"),
+            ("ಮಾಡುವಂತೆಯೇ", "+sim+emph"),
+            ("ಮಾಡಿದಂತೆಯೇ", "+sim+emph"),
+            ("ಮಾಡುವಲ್ಲಿನ", "+vn+loc+attr"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn verbal_nouns_in_ike_and_iddu() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವಿಕೆ", "+vn.act"),
+            ("ಮಾಡುವಿಕೆಯನ್ನು", "+vn.act+acc"),
+            ("ಮಾಡಿದ್ದರಿಂದ", "+cp|ಇರು+v+vn.past+ins"),
+            ("ಮಾಡುತ್ತಿದ್ದರಿಂದ", "+simul|ಇರು+v+vn.past+ins"),
+            ("ಮಾಡಿದ್ದನ್ನು", "+cp|ಇರು+v+vn.past+acc"),
+            ("ಮಾಡಿದ್ದಕ್ಕೆ", "+cp|ಇರು+v+vn.past+dat"),
+            ("ಮಾಡಿದ್ದಕ್ಕಾಗಿ", "+cp|ಇರು+v+vn.past+purp"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(has(copula(), "ಆದ್ದರಿಂದ", "+vn.past+ins"));
+        assert!(has(copula(), "ಆಗಿದ್ದರಿಂದ", "+cp|ಇರು+v+vn.past+ins"));
+    }
+
+    #[test]
+    fn without() {
+        for (text, tags) in [
+            ("ಇಲ್ಲದ", "+rel.neg"),
+            ("ಇಲ್ಲದಂತೆ", "+rel.neg+sim"),
+            ("ಇಲ್ಲದೆ", "+neg.cp"),
+            ("ಇಲ್ಲದೇ", "+neg.cp"),
+            ("ಇಲ್ಲದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
+            ("ಇಲ್ಲದಿದ್ದರೂ", "+neg.cp|ಇರು+v+conc"),
+            ("ಇಲ್ಲದಿದ್ದಾಗ", "+neg.cp|ಇರು+v+when"),
+            ("ಇಲ್ಲದಿರುವ", "+neg.cp|ಇರು+v+rel.npst"),
+            ("ಇಲ್ಲದಿರುವುದು", "+neg.cp|ಇರು+v+vn"),
+        ] {
+            assert!(has(existential(), text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn come_and_bring_have_their_own_plural_command() {
+        let forms = |root| irregular_verb_forms(&irregular_stems(root).unwrap());
+        assert!(has(&forms("ತರು"), "ತನ್ನಿ", "+imp.2p"));
+        assert!(has(&forms("ಹೊರಬರು"), "ಹೊರಬನ್ನಿ", "+imp.2p"));
     }
 
     #[test]

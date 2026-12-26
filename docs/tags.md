@@ -50,6 +50,8 @@ The lemma is the dictionary form: the nominative singular for nouns, the root (t
 | `like` | "such as" | ಮರದಂತಹ |
 | `extent` | "as much as" | ಮರದಷ್ಟು |
 | `term` | "up to" | ಮರದವರೆಗೆ |
+| `toward` | "toward" | ಮರದತ್ತ |
+| `through` | "throughout" | ದೇಶದಾದ್ಯಂತ |
 | `also` | clitic ಊ, "also", "even" | ಮರವೂ |
 | `emph` | clitic ಏ, "itself", "only" | ಮರವೇ |
 
@@ -62,6 +64,7 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `imp.2s`, `imp.2p` | imperative | ಮಾಡು, ಮಾಡಿ |
 | `npst.*` | non-past (present and future) | ಮಾಡುತ್ತಾನೆ |
 | `npst.neg` | non-past negative | ಮಾಡುವುದಿಲ್ಲ |
+| `fut.*` | older future | ಮಾಡುವರು |
 | `past.*` | past | ಮಾಡಿದನು, ಮಾಡಿತು |
 | `past.neg` | past negative | ಮಾಡಲಿಲ್ಲ |
 | `pres.*` | present of ಇರು, "is" | ಇದ್ದಾನೆ, ಇದೆ |
@@ -85,6 +88,7 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `after` | "after" | ಮಾಡಿದನಂತರ |
 | `vn`, `vn.past` | verbal noun, "doing", "having done" | ಮಾಡುವುದು, ಮಾಡಿದ್ದು |
 | `vn+loc` | "in doing" | ಮಾಡುವಲ್ಲಿ |
+| `vn.act` | the act of doing, a noun with cases | ಮಾಡುವಿಕೆ |
 | `rel.neg+sim` | "so as not to" | ಮಾಡದಂತೆ |
 | `ag.*`, `ag.past.*` | participle noun, "the one who does", "the one who did" | ಮಾಡುವವನು, ಮಾಡಿದವರು |
 | `pass` | infinitive before the passive ಆಗು or ಪಡು | ಮಾಡಲಾಯಿತು, ಮಾಡಲ್ಪಟ್ಟಿತು |
@@ -109,11 +113,16 @@ Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+ac
 | `|ಇರು+v+…` after `inf` | "is about to", "will" | ಮಾಡಲಿದೆ, ಮಾಡಲಿದ್ದಾರೆ |
 | `|ಇರು+v+…` after a locative | "is in", "was in" | ಮನೆಯಲ್ಲಿದೆ, ಮನೆಯಲ್ಲಿದ್ದ |
 | `|ಇರು+v+…` after a question or pointing word | "is how", "is where" | ಹೇಗಿದ್ದೀರಿ, ಎಲ್ಲಿದ್ದಾರೆ |
-| `|ಇರು+v+…` after a bare noun | "there is", "there was", "there is no": `pres.3sn`, `pres.3pn`, `past.3sn` and `neg` only | ಮರವಿದೆ, ಮರವಿಲ್ಲ |
+| `|ಇರು+v+…` after a bare noun | "there is", "there was", "that has", "without" | ಮರವಿದೆ, ಮರವಿರುವ, ಮರವಿಲ್ಲದೆ |
 | `|ಆಗು+v+…` | copula "become", "be", and the passive; it takes the perfect and the progressive itself | ಮುಖ್ಯವಾದ, ಮಾಡಲಾಗಿದೆ, ಮಾಡಲಾಗುತ್ತಿದೆ |
 | `|ಎನ್ನು+v+…` | quotative "called", "that" | ಮರವೆಂದು, ಮರವೆಂಬ |
 | `|ಎನ್ನು+v+…` after a finite verb or `inf` | quotative "that", "in order to" | ಮಾಡುತ್ತಾರೆಂದು, ಮಾಡಲೆಂದು |
 | `|ಅಲ್ಲ+v+…` | "is not" | ಮರವಲ್ಲ |
+| `|ಒಂದು+num…`, `|ಒಬ್ಬ+pron`, `|ಒಬ್ಬರು+pron` after a noun | "a", "one of" | ಮರವೊಂದು, ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ |
+| `|ಉಳ್ಳ+adj` after a noun | "having" | ಮರಗಳುಳ್ಳ |
+| `|ಎಲ್ಲ+pron` after a noun | "all" | ಮರಗಳೆಲ್ಲ, ಮರಗಳನ್ನೆಲ್ಲ |
+| `|ಏನು+pron` after a noun | "what is" | ಉದ್ದೇಶವೇನು |
+| `|ಉಂಟು+v` after a noun | "there is" | ಮರಗಳುಂಟು |
 | `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect and the progressive itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ |
 | `|ಪಡು+v+…` after `pass` | formal passive | ಮಾಡಲ್ಪಟ್ಟಿದೆ |
 | `|ಬಿಡು+v+…` | completive | ಮಾಡಿಬಿಟ್ಟ |

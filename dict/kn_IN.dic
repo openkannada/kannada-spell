@@ -1,4 +1,4 @@
-148902
+148970
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -2914,6 +2914,7 @@
 ಅಚ್ಚಿಬಂದಿತೇ st:ಅಚ್ಚಿಬರು po:v is:+past.3sn+emph
 ಅಚ್ಚಿಬಂದಿತೋ st:ಅಚ್ಚಿಬರು po:v is:+past.3sn+doubt
 ಅಚ್ಚಿಬಂದು/Vc st:ಅಚ್ಚಿಬರು po:v
+ಅಚ್ಚಿಬನ್ನಿ st:ಅಚ್ಚಿಬರು po:v is:+imp.2p
 ಅಚ್ಚಿಬರು/Vr po:v
 ಅಚ್ಚಿಮುಗುಳ್ಚು/Vb po:v
 ಅಚ್ಚಿರಿ/Vb po:v
@@ -4117,6 +4118,7 @@
 ಅಡ್ಡಬಂದು/Vc st:ಅಡ್ಡಬರು po:v
 ಅಡ್ಡಬಟ್ಟೆ/Ne po:n
 ಅಡ್ಡಬಡ್ಡಿ/Ne po:n
+ಅಡ್ಡಬನ್ನಿ st:ಅಡ್ಡಬರು po:v is:+imp.2p
 ಅಡ್ಡಬರು/Vr po:v
 ಅಡ್ಡಬಲಿಪ/Na po:n
 ಅಡ್ಡಬಲಿಪ್ಪ/Na po:n
@@ -4254,6 +4256,7 @@
 ಅಡ್ಡಿತಂದಿತೇ st:ಅಡ್ಡಿತರು po:v is:+past.3sn+emph
 ಅಡ್ಡಿತಂದಿತೋ st:ಅಡ್ಡಿತರು po:v is:+past.3sn+doubt
 ಅಡ್ಡಿತಂದು/Vc st:ಅಡ್ಡಿತರು po:v
+ಅಡ್ಡಿತನ್ನಿ st:ಅಡ್ಡಿತರು po:v is:+imp.2p
 ಅಡ್ಡಿತರು/Vr po:v
 ಅಡ್ಡಿಪಡಿಸು/Vb po:v
 ಅಡ್ಡಿಮಾಡು/Vb po:v
@@ -7055,6 +7058,7 @@
 ಅನುಸರಬಂದಿತೇ st:ಅನುಸರಬರು po:v is:+past.3sn+emph
 ಅನುಸರಬಂದಿತೋ st:ಅನುಸರಬರು po:v is:+past.3sn+doubt
 ಅನುಸರಬಂದು/Vc st:ಅನುಸರಬರು po:v
+ಅನುಸರಬನ್ನಿ st:ಅನುಸರಬರು po:v is:+imp.2p
 ಅನುಸರಬರು/Vr po:v
 ಅನುಸರಿ/Ne po:n
 ಅನುಸರಿಸು/Vb po:v
@@ -11929,6 +11933,7 @@
 ಅಳ್ಳಬಂದಿತೇ st:ಅಳ್ಳಬರು po:v is:+past.3sn+emph
 ಅಳ್ಳಬಂದಿತೋ st:ಅಳ್ಳಬರು po:v is:+past.3sn+doubt
 ಅಳ್ಳಬಂದು/Vc st:ಅಳ್ಳಬರು po:v
+ಅಳ್ಳಬನ್ನಿ st:ಅಳ್ಳಬರು po:v is:+imp.2p
 ಅಳ್ಳಬರು/Vr po:v
 ಅಳ್ಳಾಗು/Vb po:v
 ಅಳ್ಳಾಟ/Na po:n
@@ -15607,6 +15612,7 @@
 ಆದೊರೆಯ/Aj po:adj
 ಆದೊರೆಯ/Na po:n
 ಆದೋಹಳ/Na po:n
+ಆದ್ದರಿಂದ st:ಆಗು po:v is:+vn.past+ins
 ಆದ್ದರಿಂದ po:conj
 ಆದ್ಮಿ/Ne po:n
 ಆದ್ಯ/Aj po:adj
@@ -18932,7 +18938,11 @@
 ಇದೊ po:intj
 ಇದೋ/Px po:intj
 ಇದ್ದ/Vp st:ಇರು po:v
+ಇದ್ದಕ್ಕಾಗಿ st:ಇರು po:v is:+vn.past+purp
+ಇದ್ದಕ್ಕೆ st:ಇರು po:v is:+vn.past+dat
 ಇದ್ದಡ/Na po:n
+ಇದ್ದನ್ನು st:ಇರು po:v is:+vn.past+acc
+ಇದ್ದರಿಂದ st:ಇರು po:v is:+vn.past+ins
 ಇದ್ದಲಿ/Ne po:n
 ಇದ್ದಲಿಗ/Na po:n
 ಇದ್ದಲಿಯೊಲೆ/Ne po:n
@@ -19280,6 +19290,7 @@
 ಇಮ್ಮಡಿಸಿಬಂದಿತೇ st:ಇಮ್ಮಡಿಸಿಬರು po:v is:+past.3sn+emph
 ಇಮ್ಮಡಿಸಿಬಂದಿತೋ st:ಇಮ್ಮಡಿಸಿಬರು po:v is:+past.3sn+doubt
 ಇಮ್ಮಡಿಸಿಬಂದು/Vc st:ಇಮ್ಮಡಿಸಿಬರು po:v
+ಇಮ್ಮಡಿಸಿಬನ್ನಿ st:ಇಮ್ಮಡಿಸಿಬರು po:v is:+imp.2p
 ಇಮ್ಮಡಿಸಿಬರು/Vr po:v
 ಇಮ್ಮಡಿಸು/Vb po:v
 ಇಮ್ಮಣ್ಣಿ/Ne po:n
@@ -19612,6 +19623,15 @@
 ಇಲ್ಲ st:ಇರು po:v is:+neg
 ಇಲ್ಲಣ/Na po:n
 ಇಲ್ಲತೆ/Ne po:n
+ಇಲ್ಲದ st:ಇರು po:v is:+rel.neg
+ಇಲ್ಲದಂತೆ st:ಇರು po:v is:+rel.neg+sim
+ಇಲ್ಲದಿದ್ದರೂ st:ಇರು po:v is:+neg.cp|ಇರು+v+conc
+ಇಲ್ಲದಿದ್ದರೆ st:ಇರು po:v is:+neg.cp|ಇರು+v+cond
+ಇಲ್ಲದಿದ್ದಾಗ st:ಇರು po:v is:+neg.cp|ಇರು+v+when
+ಇಲ್ಲದಿರುವ st:ಇರು po:v is:+neg.cp|ಇರು+v+rel.npst
+ಇಲ್ಲದಿರುವುದು st:ಇರು po:v is:+neg.cp|ಇರು+v+vn
+ಇಲ್ಲದೆ st:ಇರು po:v is:+neg.cp
+ಇಲ್ಲದೇ st:ಇರು po:v is:+neg.cp
 ಇಲ್ಲಮೆ/Ne po:n
 ಇಲ್ಲವಂತೆ st:ಇರು po:v is:+neg+hearsay
 ಇಲ್ಲವಾ st:ಇರು po:v is:+neg+q
@@ -25388,6 +25408,7 @@
 ಎದುರುಬದುರು/Aj po:adj
 ಎದುರುಬದುರು/Px po:adv
 ಎದುರುಬದುರು/Nu po:n
+ಎದುರುಬನ್ನಿ st:ಎದುರುಬರು po:v is:+imp.2p
 ಎದುರುಬರು/Vr po:v
 ಎದುರುಬೀಳು/Vb po:v
 ಎದುರುಮಾತು/Nu po:n
@@ -25551,6 +25572,7 @@
 ಎದೆತುಂಬಿಬಂದಿತೇ st:ಎದೆತುಂಬಿಬರು po:v is:+past.3sn+emph
 ಎದೆತುಂಬಿಬಂದಿತೋ st:ಎದೆತುಂಬಿಬರು po:v is:+past.3sn+doubt
 ಎದೆತುಂಬಿಬಂದು/Vc st:ಎದೆತುಂಬಿಬರು po:v
+ಎದೆತುಂಬಿಬನ್ನಿ st:ಎದೆತುಂಬಿಬರು po:v is:+imp.2p
 ಎದೆತುಂಬಿಬರು/Vr po:v
 ಎದೆತುಂಬು/Vb po:v
 ಎದೆತೊಟ್ಟು/Nu po:n
@@ -25746,6 +25768,7 @@
 ಎಯಿತಂದಿತೇ st:ಎಯಿತರು po:v is:+past.3sn+emph
 ಎಯಿತಂದಿತೋ st:ಎಯಿತರು po:v is:+past.3sn+doubt
 ಎಯಿತಂದು/Vc st:ಎಯಿತರು po:v
+ಎಯಿತನ್ನಿ st:ಎಯಿತರು po:v is:+imp.2p
 ಎಯಿತರು/Vr po:v
 ಎಯಿದು/Nu po:n
 ಎಯ್ತರವು/Nu po:n
@@ -26385,6 +26408,7 @@
 ಎಳ್ತಂದಿತೇ st:ಎಳ್ತರು po:v is:+past.3sn+emph
 ಎಳ್ತಂದಿತೋ st:ಎಳ್ತರು po:v is:+past.3sn+doubt
 ಎಳ್ತಂದು/Vc st:ಎಳ್ತರು po:v
+ಎಳ್ತನ್ನಿ st:ಎಳ್ತರು po:v is:+imp.2p
 ಎಳ್ತರು/Vr po:v
 ಎಳ್ತು/Nu po:n
 ಎಳ್ಬಟ್ಟು/Vb po:v
@@ -27209,6 +27233,7 @@
 ಐತಂದಿತೇ st:ಐತರು po:v is:+past.3sn+emph
 ಐತಂದಿತೋ st:ಐತರು po:v is:+past.3sn+doubt
 ಐತಂದು/Vc st:ಐತರು po:v
+ಐತನ್ನಿ st:ಐತರು po:v is:+imp.2p
 ಐತರವು/Nu po:n
 ಐತರು/Vr po:v
 ಐತಾಳ/Nm po:n
@@ -27856,6 +27881,7 @@
 ಒಡತಂದಿತೋ st:ಒಡತರು po:v is:+past.3sn+doubt
 ಒಡತಂದು/Vc st:ಒಡತರು po:v
 ಒಡತಣ/Na po:n
+ಒಡತನ್ನಿ st:ಒಡತರು po:v is:+imp.2p
 ಒಡತರು/Vr po:v
 ಒಡತರೆ/Ne po:n
 ಒಡತಿ/Nf po:n
@@ -28546,6 +28572,7 @@
 ಒಯ್ತಂದಿತೇ st:ಒಯ್ತರು po:v is:+past.3sn+emph
 ಒಯ್ತಂದಿತೋ st:ಒಯ್ತರು po:v is:+past.3sn+doubt
 ಒಯ್ತಂದು/Vc st:ಒಯ್ತರು po:v
+ಒಯ್ತನ್ನಿ st:ಒಯ್ತರು po:v is:+imp.2p
 ಒಯ್ತರು/Vr po:v
 ಒಯ್ದ/Vp st:ಒಯ್ಯು po:v
 ಒಯ್ದಿತಂತೆ st:ಒಯ್ಯು po:v is:+past.3sn+hearsay
@@ -29663,6 +29690,7 @@
 ಓಲಿತಂದಿತೇ st:ಓಲಿತರು po:v is:+past.3sn+emph
 ಓಲಿತಂದಿತೋ st:ಓಲಿತರು po:v is:+past.3sn+doubt
 ಓಲಿತಂದು/Vc st:ಓಲಿತರು po:v
+ಓಲಿತನ್ನಿ st:ಓಲಿತರು po:v is:+imp.2p
 ಓಲಿತರು/Vr po:v
 ಓಲಿಸು/Vb po:v
 ಓಲು/Nu po:n
@@ -33394,6 +33422,7 @@
 ಕಬಟ/Na po:n
 ಕಬಡಿ/Ne po:n
 ಕಬಡ್ಡಿ/Ne po:n
+ಕಬನ್ನಿ st:ಕಬರು po:v is:+imp.2p
 ಕಬರಸ್ತಾನ/Na po:n
 ಕಬರಸ್ಥಾನ/Na po:n
 ಕಬರಿ/Ne po:n
@@ -36140,6 +36169,7 @@
 ಕವಿತಂದಿತೇ st:ಕವಿತರು po:v is:+past.3sn+emph
 ಕವಿತಂದಿತೋ st:ಕವಿತರು po:v is:+past.3sn+doubt
 ಕವಿತಂದು/Vc st:ಕವಿತರು po:v
+ಕವಿತನ್ನಿ st:ಕವಿತರು po:v is:+imp.2p
 ಕವಿತರು/Vr po:v
 ಕವಿತಾಗುಣ/Na po:n
 ಕವಿತಾಗೋಷ್ಠಿ/Ne po:n
@@ -45305,6 +45335,7 @@
 ಕೈಬಣ್ಣ/Na po:n
 ಕೈಬತ್ತಿ/Ne po:n
 ಕೈಬದಲು/Nu po:n
+ಕೈಬನ್ನಿ st:ಕೈಬರು po:v is:+imp.2p
 ಕೈಬರಹ/Na po:n
 ಕೈಬರು/Vr po:v
 ಕೈಬರೆಹ/Na po:n
@@ -50709,6 +50740,7 @@
 ಗಣಬಂದಿತೇ st:ಗಣಬರು po:v is:+past.3sn+emph
 ಗಣಬಂದಿತೋ st:ಗಣಬರು po:v is:+past.3sn+doubt
 ಗಣಬಂದು/Vc st:ಗಣಬರು po:v
+ಗಣಬನ್ನಿ st:ಗಣಬರು po:v is:+imp.2p
 ಗಣಬರು/Vr po:v
 ಗಣಮಗ/Na po:n
 ಗಣಮುಖ/Na po:n
@@ -51231,6 +51263,7 @@
 ಗರಟಿಗೆಬಂದಿತೇ st:ಗರಟಿಗೆಬರು po:v is:+past.3sn+emph
 ಗರಟಿಗೆಬಂದಿತೋ st:ಗರಟಿಗೆಬರು po:v is:+past.3sn+doubt
 ಗರಟಿಗೆಬಂದು/Vc st:ಗರಟಿಗೆಬರು po:v
+ಗರಟಿಗೆಬನ್ನಿ st:ಗರಟಿಗೆಬರು po:v is:+imp.2p
 ಗರಟಿಗೆಬರು/Vr po:v
 ಗರಟೆ/Ne po:n
 ಗರಟ್ಟ/Na po:n
@@ -51320,6 +51353,7 @@
 ಗರವಟಿಗೆಬಂದಿತೇ st:ಗರವಟಿಗೆಬರು po:v is:+past.3sn+emph
 ಗರವಟಿಗೆಬಂದಿತೋ st:ಗರವಟಿಗೆಬರು po:v is:+past.3sn+doubt
 ಗರವಟಿಗೆಬಂದು/Vc st:ಗರವಟಿಗೆಬರು po:v
+ಗರವಟಿಗೆಬನ್ನಿ st:ಗರವಟಿಗೆಬರು po:v is:+imp.2p
 ಗರವಟಿಗೆಬರು/Vr po:v
 ಗರವಟಿಸು/Vb po:v
 ಗರವಟ್ಟ/Na po:n
@@ -52728,6 +52762,7 @@
 ಗಿಬಂದಿತೇ st:ಗಿಬರು po:v is:+past.3sn+emph
 ಗಿಬಂದಿತೋ st:ಗಿಬರು po:v is:+past.3sn+doubt
 ಗಿಬಂದು/Vc st:ಗಿಬರು po:v
+ಗಿಬನ್ನಿ st:ಗಿಬರು po:v is:+imp.2p
 ಗಿಬರು/Nu po:n
 ಗಿಬರು/Vr po:v
 ಗಿಬ್ಬು/Vb po:v
@@ -53876,6 +53911,7 @@
 ಗುಬಂದು/Vc st:ಗುಬರು po:v
 ಗುಬಚಿ/Ne po:n
 ಗುಬಟು/Nu po:n
+ಗುಬನ್ನಿ st:ಗುಬರು po:v is:+imp.2p
 ಗುಬರಿಸು/Vb po:v
 ಗುಬರು/Nu po:n
 ಗುಬರು/Vr po:v
@@ -54717,6 +54753,7 @@
 ಗೆಬಂದಿತೇ st:ಗೆಬರು po:v is:+past.3sn+emph
 ಗೆಬಂದಿತೋ st:ಗೆಬರು po:v is:+past.3sn+doubt
 ಗೆಬಂದು/Vc st:ಗೆಬರು po:v
+ಗೆಬನ್ನಿ st:ಗೆಬರು po:v is:+imp.2p
 ಗೆಬರು/Vr po:v
 ಗೆಬ್ಬು/Vb po:v
 ಗೆಬ್ಬುಗೆ/Ne po:n
@@ -56268,6 +56305,7 @@
 ಘರವಟಿಗೆಬಂದಿತೇ st:ಘರವಟಿಗೆಬರು po:v is:+past.3sn+emph
 ಘರವಟಿಗೆಬಂದಿತೋ st:ಘರವಟಿಗೆಬರು po:v is:+past.3sn+doubt
 ಘರವಟಿಗೆಬಂದು/Vc st:ಘರವಟಿಗೆಬರು po:v
+ಘರವಟಿಗೆಬನ್ನಿ st:ಘರವಟಿಗೆಬರು po:v is:+imp.2p
 ಘರವಟಿಗೆಬರು/Vr po:v
 ಘರವಟ್ಟ/Na po:n
 ಘರವಟ್ಟಿಗೆ/Ne po:n
@@ -64452,6 +64490,7 @@
 ಜ್ಞಾನಬಂದಿತೇ st:ಜ್ಞಾನಬರು po:v is:+past.3sn+emph
 ಜ್ಞಾನಬಂದಿತೋ st:ಜ್ಞಾನಬರು po:v is:+past.3sn+doubt
 ಜ್ಞಾನಬಂದು/Vc st:ಜ್ಞಾನಬರು po:v
+ಜ್ಞಾನಬನ್ನಿ st:ಜ್ಞಾನಬರು po:v is:+imp.2p
 ಜ್ಞಾನಬರು/Vr po:v
 ಜ್ಞಾನಭಿಕ್ಷು/Nu po:n
 ಜ್ಞಾನಮದ/Na po:n
@@ -67243,6 +67282,7 @@
 ತನ್ನಲ್ಲಿ/Px st:ತಾನು po:pron is:+loc
 ತನ್ನವಿಕೆ/Ne po:n
 ತನ್ನಾಕಾರ/Na po:n
+ತನ್ನಿ st:ತರು po:v is:+imp.2p
 ತನ್ನಿಂದ st:ತಾನು po:pron is:+ins
 ತನ್ನೆಲೆ/Ne po:n
 ತನ್ನೆಲೆವುಳುಕ/Na po:n
@@ -69694,6 +69734,7 @@
 ತಿರಿತಂದಿತೇ st:ತಿರಿತರು po:v is:+past.3sn+emph
 ತಿರಿತಂದಿತೋ st:ತಿರಿತರು po:v is:+past.3sn+doubt
 ತಿರಿತಂದು/Vc st:ತಿರಿತರು po:v
+ತಿರಿತನ್ನಿ st:ತಿರಿತರು po:v is:+imp.2p
 ತಿರಿತರು/Vr po:v
 ತಿರಿದಾನ/Na po:n
 ತಿರಿಪ/Na po:n
@@ -71011,6 +71052,7 @@
 ತೂಳ್ತಂದಿತೇ st:ತೂಳ್ತರು po:v is:+past.3sn+emph
 ತೂಳ್ತಂದಿತೋ st:ತೂಳ್ತರು po:v is:+past.3sn+doubt
 ತೂಳ್ತಂದು/Vc st:ತೂಳ್ತರು po:v
+ತೂಳ್ತನ್ನಿ st:ತೂಳ್ತರು po:v is:+imp.2p
 ತೂಳ್ತರು/Vr po:v
 ತೂಳ್ದು/Vb po:v
 ತೂವರ/Na po:n
@@ -79940,6 +79982,7 @@
 ನಡೆತಂದಿತೇ st:ನಡೆತರು po:v is:+past.3sn+emph
 ನಡೆತಂದಿತೋ st:ನಡೆತರು po:v is:+past.3sn+doubt
 ನಡೆತಂದು/Vc st:ನಡೆತರು po:v
+ನಡೆತನ್ನಿ st:ನಡೆತರು po:v is:+imp.2p
 ನಡೆತರು/Vr po:v
 ನಡೆತೋರಣ/Na po:n
 ನಡೆದಾಣ/Na po:n
@@ -82497,6 +82540,7 @@
 ನಿದ್ದೆಬಂದಿತೇ st:ನಿದ್ದೆಬರು po:v is:+past.3sn+emph
 ನಿದ್ದೆಬಂದಿತೋ st:ನಿದ್ದೆಬರು po:v is:+past.3sn+doubt
 ನಿದ್ದೆಬಂದು/Vc st:ನಿದ್ದೆಬರು po:v
+ನಿದ್ದೆಬನ್ನಿ st:ನಿದ್ದೆಬರು po:v is:+imp.2p
 ನಿದ್ದೆಬರು/Vr po:v
 ನಿದ್ದೆಮಾಡು/Vb po:v
 ನಿದ್ದೆಮೊಬ್ಬು/Nu po:n
@@ -86137,6 +86181,7 @@
 ನೆರವುಬಂದಿತೇ st:ನೆರವುಬರು po:v is:+past.3sn+emph
 ನೆರವುಬಂದಿತೋ st:ನೆರವುಬರು po:v is:+past.3sn+doubt
 ನೆರವುಬಂದು/Vc st:ನೆರವುಬರು po:v
+ನೆರವುಬನ್ನಿ st:ನೆರವುಬರು po:v is:+imp.2p
 ನೆರವುಬರು/Vr po:v
 ನೆರವುಸಂಬಳ/Na po:n
 ನೆರವುಹಾಕು/Vb po:v
@@ -88644,6 +88689,7 @@
 ಪತನಕಾಲ/Na po:n
 ಪತನಗತಿ/Ne po:n
 ಪತನಮಾರ್ಗ/Na po:n
+ಪತನ್ನಿ st:ಪತರು po:v is:+imp.2p
 ಪತಮ/Na po:n
 ಪತಯಾಲು/Nu po:n
 ಪತಯಾಳು/Nu po:n
@@ -90097,6 +90143,7 @@
 ಪರಿತಂದಿತೇ st:ಪರಿತರು po:v is:+past.3sn+emph
 ಪರಿತಂದಿತೋ st:ಪರಿತರು po:v is:+past.3sn+doubt
 ಪರಿತಂದು/Vc st:ಪರಿತರು po:v
+ಪರಿತನ್ನಿ st:ಪರಿತರು po:v is:+imp.2p
 ಪರಿತಪನ/Na po:n
 ಪರಿತಪಿಸು/Vb po:v
 ಪರಿತಪ್ತ/Aj po:adj
@@ -100345,6 +100392,7 @@
 ಬನ್ನವಡಿಸು/Vb po:v
 ಬನ್ನವಡು/Vb po:v
 ಬನ್ನಿ/Ne po:n
+ಬನ್ನಿ st:ಬರು po:v is:+imp.2p
 ಬನ್ನು/Nu po:n
 ಬನ್ಸಿ/Ne po:n
 ಬನ್ಸಿಗೋಧಿ/Ne po:n
@@ -101040,6 +101088,7 @@
 ಬಳಿಬಂದಿತೇ st:ಬಳಿಬರು po:v is:+past.3sn+emph
 ಬಳಿಬಂದಿತೋ st:ಬಳಿಬರು po:v is:+past.3sn+doubt
 ಬಳಿಬಂದು/Vc st:ಬಳಿಬರು po:v
+ಬಳಿಬನ್ನಿ st:ಬಳಿಬರು po:v is:+imp.2p
 ಬಳಿಬರು/Vr po:v
 ಬಳಿಭುಕ್ಕು/Nu po:n
 ಬಳಿಮಾರಿ/Ne po:n
@@ -109725,6 +109774,7 @@
 ಮನತಂದಿತೋ st:ಮನತರು po:v is:+past.3sn+doubt
 ಮನತಂದು/Vc st:ಮನತರು po:v
 ಮನತಣಿ/Vb po:v
+ಮನತನ್ನಿ st:ಮನತರು po:v is:+imp.2p
 ಮನತರು/Vr po:v
 ಮನದಟ್ಟು/Nu po:n
 ಮನದಟ್ಟು/Vb po:v
@@ -113494,6 +113544,7 @@
 ಮುಂಬಡೆ/Ne po:n
 ಮುಂಬದ/Na po:n
 ಮುಂಬದಿ/Ne po:n
+ಮುಂಬನ್ನಿ st:ಮುಂಬರು po:v is:+imp.2p
 ಮುಂಬರಿ/Ne po:n
 ಮುಂಬರಿ/Vb po:v
 ಮುಂಬರಿತ/Na po:n
@@ -116488,6 +116539,7 @@
 ಮೇಲೆತಂದಿತೇ st:ಮೇಲೆತರು po:v is:+past.3sn+emph
 ಮೇಲೆತಂದಿತೋ st:ಮೇಲೆತರು po:v is:+past.3sn+doubt
 ಮೇಲೆತಂದು/Vc st:ಮೇಲೆತರು po:v
+ಮೇಲೆತನ್ನಿ st:ಮೇಲೆತರು po:v is:+imp.2p
 ಮೇಲೆತರು/Vr po:v
 ಮೇಲೆತ್ತು/Vb po:v
 ಮೇಲೆನೆಲ್ಲಿ/Ne po:n
@@ -116513,6 +116565,7 @@
 ಮೇಲೆಬಂದಿತೇ st:ಮೇಲೆಬರು po:v is:+past.3sn+emph
 ಮೇಲೆಬಂದಿತೋ st:ಮೇಲೆಬರು po:v is:+past.3sn+doubt
 ಮೇಲೆಬಂದು/Vc st:ಮೇಲೆಬರು po:v
+ಮೇಲೆಬನ್ನಿ st:ಮೇಲೆಬರು po:v is:+imp.2p
 ಮೇಲೆಬರು/Vr po:v
 ಮೇಲೆಬೀಳು/Vb po:v
 ಮೇಲೆವರಿ/Vb po:v
@@ -117371,6 +117424,7 @@
 ಮೊಲೆಬಂದಿತೇ st:ಮೊಲೆಬರು po:v is:+past.3sn+emph
 ಮೊಲೆಬಂದಿತೋ st:ಮೊಲೆಬರು po:v is:+past.3sn+doubt
 ಮೊಲೆಬಂದು/Vc st:ಮೊಲೆಬರು po:v
+ಮೊಲೆಬನ್ನಿ st:ಮೊಲೆಬರು po:v is:+imp.2p
 ಮೊಲೆಬರು/Vr po:v
 ಮೊಲೆಬಾವು/Nu po:n
 ಮೊಲೆಮರಿ/Ne po:n
@@ -122620,6 +122674,7 @@
 ವಕ್ರಬಂದಿತೇ st:ವಕ್ರಬರು po:v is:+past.3sn+emph
 ವಕ್ರಬಂದಿತೋ st:ವಕ್ರಬರು po:v is:+past.3sn+doubt
 ವಕ್ರಬಂದು/Vc st:ವಕ್ರಬರು po:v
+ವಕ್ರಬನ್ನಿ st:ವಕ್ರಬರು po:v is:+imp.2p
 ವಕ್ರಬರು/Vr po:v
 ವಕ್ರಬುದ್ಧಿ/Ne po:n
 ವಕ್ರಭಣಿತಿ/Ne po:n
@@ -123777,6 +123832,7 @@
 ವಾಕರಿಕೆಬಂದಿತೇ st:ವಾಕರಿಕೆಬರು po:v is:+past.3sn+emph
 ವಾಕರಿಕೆಬಂದಿತೋ st:ವಾಕರಿಕೆಬರು po:v is:+past.3sn+doubt
 ವಾಕರಿಕೆಬಂದು/Vc st:ವಾಕರಿಕೆಬರು po:v
+ವಾಕರಿಕೆಬನ್ನಿ st:ವಾಕರಿಕೆಬರು po:v is:+imp.2p
 ವಾಕರಿಕೆಬರಿಸು/Vb po:v
 ವಾಕರಿಕೆಬರು/Vr po:v
 ವಾಕರಿಸು/Vb po:v
@@ -126861,6 +126917,7 @@
 ವಿಸಟಂಬಂದಿತೇ st:ವಿಸಟಂಬರು po:v is:+past.3sn+emph
 ವಿಸಟಂಬಂದಿತೋ st:ವಿಸಟಂಬರು po:v is:+past.3sn+doubt
 ವಿಸಟಂಬಂದು/Vc st:ವಿಸಟಂಬರು po:v
+ವಿಸಟಂಬನ್ನಿ st:ವಿಸಟಂಬರು po:v is:+imp.2p
 ವಿಸಟಂಬರಿ/Ne po:n
 ವಿಸಟಂಬರಿ/Vb po:v
 ವಿಸಟಂಬರಿಯಿಸು/Vb po:v
@@ -131763,6 +131820,7 @@
 ಸಂಚಕಾರತಂದಿತೇ st:ಸಂಚಕಾರತರು po:v is:+past.3sn+emph
 ಸಂಚಕಾರತಂದಿತೋ st:ಸಂಚಕಾರತರು po:v is:+past.3sn+doubt
 ಸಂಚಕಾರತಂದು/Vc st:ಸಂಚಕಾರತರು po:v
+ಸಂಚಕಾರತನ್ನಿ st:ಸಂಚಕಾರತರು po:v is:+imp.2p
 ಸಂಚಕಾರತರು/Vr po:v
 ಸಂಚಕಾರಬಂತಂತೆ st:ಸಂಚಕಾರಬರು po:v is:+past.3sn+hearsay
 ಸಂಚಕಾರಬಂತು st:ಸಂಚಕಾರಬರು po:v is:+past.3sn
@@ -131786,6 +131844,7 @@
 ಸಂಚಕಾರಬಂದಿತೇ st:ಸಂಚಕಾರಬರು po:v is:+past.3sn+emph
 ಸಂಚಕಾರಬಂದಿತೋ st:ಸಂಚಕಾರಬರು po:v is:+past.3sn+doubt
 ಸಂಚಕಾರಬಂದು/Vc st:ಸಂಚಕಾರಬರು po:v
+ಸಂಚಕಾರಬನ್ನಿ st:ಸಂಚಕಾರಬರು po:v is:+imp.2p
 ಸಂಚಕಾರಬರು/Vr po:v
 ಸಂಚಕಾರಿ/Ne po:n
 ಸಂಚಗಾರ/Na po:n
@@ -131881,6 +131940,7 @@
 ಸಂಚುಕಾರತಂದಿತೇ st:ಸಂಚುಕಾರತರು po:v is:+past.3sn+emph
 ಸಂಚುಕಾರತಂದಿತೋ st:ಸಂಚುಕಾರತರು po:v is:+past.3sn+doubt
 ಸಂಚುಕಾರತಂದು/Vc st:ಸಂಚುಕಾರತರು po:v
+ಸಂಚುಕಾರತನ್ನಿ st:ಸಂಚುಕಾರತರು po:v is:+imp.2p
 ಸಂಚುಕಾರತರು/Vr po:v
 ಸಂಚುಗಾಣಿಸು/Vb po:v
 ಸಂಚುಗಾಣು/Vb po:v
@@ -135486,6 +135546,7 @@
 ಸರಿಬಂದಿತೇ st:ಸರಿಬರು po:v is:+past.3sn+emph
 ಸರಿಬಂದಿತೋ st:ಸರಿಬರು po:v is:+past.3sn+doubt
 ಸರಿಬಂದು/Vc st:ಸರಿಬರು po:v
+ಸರಿಬನ್ನಿ st:ಸರಿಬರು po:v is:+imp.2p
 ಸರಿಬರಿ/Ne po:n
 ಸರಿಬರು/Vr po:v
 ಸರಿಬಿತ್ತರಿ/Ne po:n
@@ -138950,6 +139011,7 @@
 ಸುತ್ತುಬಂದಿತೇ st:ಸುತ್ತುಬರು po:v is:+past.3sn+emph
 ಸುತ್ತುಬಂದಿತೋ st:ಸುತ್ತುಬರು po:v is:+past.3sn+doubt
 ಸುತ್ತುಬಂದು/Vc st:ಸುತ್ತುಬರು po:v
+ಸುತ್ತುಬನ್ನಿ st:ಸುತ್ತುಬರು po:v is:+imp.2p
 ಸುತ್ತುಬರು/Vr po:v
 ಸುತ್ತುಬಳಸು/Nu po:n
 ಸುತ್ತುಬಳಸು/Vb po:v
@@ -140459,6 +140521,7 @@
 ಸೆಳೆತಂದಿತೇ st:ಸೆಳೆತರು po:v is:+past.3sn+emph
 ಸೆಳೆತಂದಿತೋ st:ಸೆಳೆತರು po:v is:+past.3sn+doubt
 ಸೆಳೆತಂದು/Vc st:ಸೆಳೆತರು po:v
+ಸೆಳೆತನ್ನಿ st:ಸೆಳೆತರು po:v is:+imp.2p
 ಸೆಳೆತರು/Vr po:v
 ಸೆಳೆತೆಗೆ/Vb po:v
 ಸೆಳೆನೀರು/Nu po:n
@@ -143822,6 +143885,7 @@
 ಹರಿತಂದು/Vc st:ಹರಿತರು po:v
 ಹರಿತಕ/Na po:n
 ಹರಿತಗೆಡು/Vb po:v
+ಹರಿತನ್ನಿ st:ಹರಿತರು po:v is:+imp.2p
 ಹರಿತಮಣಿ/Ne po:n
 ಹರಿತರು/Vr po:v
 ಹರಿತಾಂಕುರ/Na po:n
@@ -145483,6 +145547,7 @@
 ಹಿಡಿತಂದಿತೋ st:ಹಿಡಿತರು po:v is:+past.3sn+doubt
 ಹಿಡಿತಂದು/Vc st:ಹಿಡಿತರು po:v
 ಹಿಡಿತಡೆ/Ne po:n
+ಹಿಡಿತನ್ನಿ st:ಹಿಡಿತರು po:v is:+imp.2p
 ಹಿಡಿತರಿಸು/Vb po:v
 ಹಿಡಿತರು/Vr po:v
 ಹಿಡಿತೆ/Ne po:n
@@ -147937,6 +148002,7 @@
 ಹೊಗುತಂದಿತೇ st:ಹೊಗುತರು po:v is:+past.3sn+emph
 ಹೊಗುತಂದಿತೋ st:ಹೊಗುತರು po:v is:+past.3sn+doubt
 ಹೊಗುತಂದು/Vc st:ಹೊಗುತರು po:v
+ಹೊಗುತನ್ನಿ st:ಹೊಗುತರು po:v is:+imp.2p
 ಹೊಗುತರು/Vr po:v
 ಹೊಗುತೆ/Ne po:n
 ಹೊಗುಳು/Nu po:n
@@ -148387,6 +148453,7 @@
 ಹೊರತಂದಿತೋ st:ಹೊರತರು po:v is:+past.3sn+doubt
 ಹೊರತಂದು/Vc st:ಹೊರತರು po:v
 ಹೊರತನ/Na po:n
+ಹೊರತನ್ನಿ st:ಹೊರತರು po:v is:+imp.2p
 ಹೊರತರ/Na po:n
 ಹೊರತರು/Vr po:v
 ಹೊರತು/Px po:adv
@@ -148436,6 +148503,7 @@
 ಹೊರಬಂದಿತೇ st:ಹೊರಬರು po:v is:+past.3sn+emph
 ಹೊರಬಂದಿತೋ st:ಹೊರಬರು po:v is:+past.3sn+doubt
 ಹೊರಬಂದು/Vc st:ಹೊರಬರು po:v
+ಹೊರಬನ್ನಿ st:ಹೊರಬರು po:v is:+imp.2p
 ಹೊರಬರು/Vr po:v
 ಹೊರಬಿಗ/Na po:n
 ಹೊರಬೀಳು/Vb po:v
