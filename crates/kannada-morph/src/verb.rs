@@ -203,6 +203,8 @@ const PAST_ENDINGS: &[(&str, &str)] = &[
     ("ಆಗ", "+when"),
     ("ಅಂತೆ", "+sim"),
     ("ಅಂತೆಯೇ", "+sim+emph"),
+    ("ಅಂತೆಲ್ಲ", "+sim|ಎಲ್ಲ+pron"),
+    ("ಅಂತೆಲ್ಲಾ", "+sim|ಎಲ್ಲ+pron"),
     ("ಅಂತಹ", "+like"),
     ("ಅಂಥ", "+like"),
     ("ಅನಂತರ", "+after"),
@@ -238,6 +240,10 @@ const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
     ("ಆಗಿತ್ತು", "|ಆಗು+v+cp|ಇರು+v+past.3sn"),
     ("ಆಗಿಲ್ಲ", "|ಆಗು+v+cp|ಇರು+v+neg"),
     ("ಆಗಿರುತ್ತದೆ", "|ಆಗು+v+cp|ಇರು+v+npst.3sn"),
+    ("ಆಗಿದ್ದು", "|ಆಗು+v+cp|ಇರು+v+cp"),
+    ("ಆಗಿರುವ", "|ಆಗು+v+cp|ಇರು+v+rel.npst"),
+    ("ಆದುದು", "|ಆಗು+v+vn.past"),
+    ("ಆದದ್ದು", "|ಆಗು+v+vn.past"),
     ("ಆಗುತ್ತಿತ್ತು", "|ಆಗು+v+simul|ಇರು+v+past.3sn"),
     ("ಇದೆ", "|ಇರು+v+pres.3sn"),
     ("ಇತ್ತು", "|ಇರು+v+past.3sn"),
@@ -254,10 +260,38 @@ const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
 const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
     ("ಆಗಿ", "|ಆಗು+v+cp"),
     ("ಆಗಿಯೂ", "|ಆಗು+v+cp+also"),
+    ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
     ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
     ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
     ("ಎಂದು", "|ಎನ್ನು+v+cp"),
     ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
+];
+
+/// The forms of ಆಗು in the passive of ಕೊಳ್ಳು and ಕೊಡು, as in ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು and ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ.
+/// Each occurs at least 8 times in Kannada Wikipedia and Wikisource.
+const FUSED_PASSIVE_TAGS: &[&str] = &[
+    "+past.3sn",
+    "+past.neg",
+    "+npst.3sn",
+    "+npst.neg",
+    "+rel.past",
+    "+rel.npst",
+    "+rel.neg",
+    "+neg.cp",
+    "+neg.3sn",
+    "+vn",
+    "+cp",
+    "+cp|ಇರು+v+cp",
+    "+cp|ಇರು+v+neg",
+    "+cp|ಇರು+v+npst.3sn",
+    "+cp|ಇರು+v+past.3sn",
+    "+cp|ಇರು+v+pres.3sn",
+    "+cp|ಇರು+v+rel.npst",
+    "+cp|ಇರು+v+rel.past",
+    "+simul|ಇರು+v+past.3sn",
+    "+cp|ಇರು+v+pres.3sn|ಎನ್ನು+v+cp",
+    "+simul|ಇರು+v+pres.3sn",
+    "+simul|ಇರು+v+rel.past",
 ];
 
 /// A verb whose past stem or participle does not follow the regular pattern.
@@ -593,7 +627,7 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
             };
             if depth == Depth::Full {
                 forms.extend(predicates(&noun));
-                if tags.starts_with("+vn") && *declension == Declension::This {
+                if *declension == Declension::This {
                     forms.extend(noun.then("ಏನು", "|ಏನು+pron"));
                     forms.extend(noun.then("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"));
                 }
@@ -797,6 +831,20 @@ fn is_command(tags: &str) -> bool {
         .any(|t| tags.starts_with(t))
 }
 
+/// An auxiliary in the passive forms of [`FUSED_PASSIVE_TAGS`], and with ಎಂದು: ಮಾಡಿಕೊಳ್ಳಲೆಂದು.
+fn on_infinitive(root: &str) -> Vec<Form> {
+    let becoming = selected(copula(), |tags| FUSED_PASSIVE_TAGS.contains(&tags));
+    let host = Form::stem(root, root_junction(root));
+    let mut forms = Vec::new();
+    for infinitive in host.then("ಅಲು", "+pass") {
+        forms.extend(infinitive.compose("ಆಗು", &becoming));
+    }
+    for infinitive in host.then("ಅಲು", "+inf") {
+        forms.extend(infinitive.compose("ಎನ್ನು", quoted_purpose()));
+    }
+    forms
+}
+
 fn auxiliary_forms(root: &str) -> &'static [Form] {
     static ALL: OnceLock<Vec<(&'static str, Vec<Form>)>> = OnceLock::new();
     let all = ALL.get_or_init(|| {
@@ -809,6 +857,8 @@ fn auxiliary_forms(root: &str) -> &'static [Form] {
                 );
                 if no_commands {
                     forms.retain(|f| !is_command(&f.tags));
+                } else if depth == Depth::Copula {
+                    forms.extend(on_infinitive(aux));
                 }
                 (aux, forms)
             })
@@ -852,10 +902,10 @@ fn quoting() -> &'static [Form] {
     })
 }
 
-/// ಎಂದು after an infinitive: ನೋಡಲೆಂದು, "in order to see".
+/// ಎಂದು and ಎಂದೇ after an infinitive: ನೋಡಲೆಂದು, "in order to see".
 fn quoted_purpose() -> &'static [Form] {
     static FORMS: OnceLock<Vec<Form>> = OnceLock::new();
-    FORMS.get_or_init(|| selected(quotative(), |tags| tags == "+cp"))
+    FORMS.get_or_init(|| selected(quotative(), |tags| matches!(tags, "+cp" | "+cp+emph")))
 }
 
 /// The forms of ಇರು that say what is about to happen: ಮಾಡಲಿದ್ದಾರೆ, ಮಾಡಲಿದೆಯೇ, ಮಾಡಲಿರುವ.
@@ -1111,8 +1161,54 @@ mod tests {
             ("ಮಾಡಿದಂತಾಯಿತು", "+sim|ಆಗು+v+past.3sn"),
             ("ಮಾಡದಂತಿರಬೇಕು", "+rel.neg+sim|ಇರು+v+deb"),
             ("ಮಾಡಿಕೊಳ್ಳುವಂತಿಲ್ಲ", "+cp|ಕೊಳ್ಳು+v+sim|ಇರು+v+neg"),
+            ("ಮಾಡುವಂತಾದುದು", "+sim|ಆಗು+v+vn.past"),
+            ("ಮಾಡುವಂತಾಗಲಿಲ್ಲ", "+sim|ಆಗು+v+past.neg"),
         ] {
             assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn all_joins_so_that_after_a_past() {
+        for (verb, text) in [("ಬರು", "ಬಂದಂತೆಲ್ಲ"), ("ಬರು", "ಬಂದಂತೆಲ್ಲಾ")]
+        {
+            let forms = irregular_verb_forms(&irregular_stems(verb).unwrap());
+            assert!(has(&forms, text, "+sim|ಎಲ್ಲ+pron"), "{text}");
+        }
+        let forms = regular_forms("ಮಾಡು");
+        assert!(has(&forms, "ಮಾಡಿದಂತೆಲ್ಲ", "+sim|ಎಲ್ಲ+pron"));
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡುವಂತೆಲ್ಲ"));
+    }
+
+    #[test]
+    fn joined_verbs_take_more_of_to_become() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಿರಬಹುದಾಗಿದ್ದು", "+cp|ಇರು+v+perm|ಆಗು+v+cp|ಇರು+v+cp"),
+            ("ಮಾಡಿಕೊಳ್ಳಬೇಕಾಗಿರುವ", "+cp|ಕೊಳ್ಳು+v+deb|ಆಗು+v+cp|ಇರು+v+rel.npst"),
+            ("ಮಾಡಿರಬೇಕಾದುದು", "+cp|ಇರು+v+deb|ಆಗು+v+vn.past"),
+            ("ಮಾಡಿರಬೇಕಾದದ್ದು", "+cp|ಇರು+v+deb|ಆಗು+v+vn.past"),
+            ("ಮಾಡಿರುವುದಾಗಿದೆ", "+cp|ಇರು+v+vn|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn joined_verbs_take_the_passive_and_a_purpose() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು", "+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+past.3sn"),
+            ("ಮಾಡಿಕೊಳ್ಳಲಾಗಿತ್ತು", "+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+            ("ಮಾಡಿಕೊಡಲಾಗುತ್ತಿದೆ", "+cp|ಕೊಡು+v+pass|ಆಗು+v+simul|ಇರು+v+pres.3sn"),
+            ("ಮಾಡಿಕೊಳ್ಳಲೆಂದು", "+cp|ಕೊಳ್ಳು+v+inf|ಎನ್ನು+v+cp"),
+            ("ಮಾಡಲೆಂದೇ", "+inf|ಎನ್ನು+v+cp+emph"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        assert!(!forms.iter().any(|f| f.text == "ಮಾಡಲ್ಪಡಲಾಯಿತು"));
+        for tags in FUSED_PASSIVE_TAGS {
+            assert!(copula().iter().any(|f| f.tags == *tags), "{tags}");
         }
     }
 

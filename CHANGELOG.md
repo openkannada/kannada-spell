@@ -8,6 +8,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 - The irregular pasts of 5 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು and ಕದ್ದು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
 - ಆಗು and ಇರು joined to ಅಂತೆ, after a verb or a noun: ಮಾಡುವಂತಿಲ್ಲ, ಮಾಡಿದಂತಾಯಿತು, ಮರದಂತಿದೆ. ಕೊಡು joined to a verb takes the perfect: ಬಿಟ್ಟುಕೊಟ್ಟಿದೆ. ಬೇಕು joins ಇರು (ಬೇಕಿದೆ), and ಬಹಳಷ್ಟು, ಕೈಗೆತ್ತು and ಹೊರಗುಳಿ are listed words.
+- The passive of ಕೊಳ್ಳು and ಕೊಡು after a verb (ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು, ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ), ಎಲ್ಲ after a past with ಅಂತೆ (ಬಂದಂತೆಲ್ಲ), and ನಾನಿಲ್ಲ, ನೀನಿಲ್ಲದೆ, ನಾನಿನ್ನು and similar forms.
 - More endings on joined verbs: ಮಾಡಿದ್ದೇನು, ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಹೇಳಿರುವುದಾಗಿ, ಒಳಗೊಂಡಿರುವುದಲ್ಲದೆ, ಉಳಿಸಿಕೊಳ್ಳಬೇಕೆಂದು, ಉಳಿಸಿಕೊಳ್ಳಬೇಕಾಗುತ್ತದೆ, ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ.
 - `kspell induce` learns verbs that end in a known verb: ಕಂಡುಹಿಡಿ, ರದ್ದುಮಾಡು, ಮರೆತುಹೋಗು, ದೂರವಿಡು, ಕರೆದೊಯ್ಯು. ಮಾತನಾಡು is in the closed-class list, and any verb takes ಕೊಡು, "for someone" (ಮಾಡಿಕೊಡಿ, ಹುಡುಕಿಕೊಟ್ಟರು).
 - Words written joined to a noun: ಇರು in more forms (ಮರವಿರುವ, ಮರವಿದ್ದರೆ, ಮರವಿಲ್ಲದೆ), ಒಂದು and ಒಬ್ಬ (ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ), ಉಳ್ಳ, ಎಲ್ಲ, ಉಂಟು and ಏನು, the accusative with ಆಗಿ (ಮರವನ್ನಾಗಿ), and the endings of ನಗರದತ್ತ, ದೇಶದಾದ್ಯಂತ, ಮರದೊಡನೆ, ಮನೆಯೊಳಗಿನ and ಮರದವರೆಗಿನ.

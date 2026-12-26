@@ -10,7 +10,7 @@ It accepts 90.0% of the words in held-out Kannada Wikipedia text, where the dict
 git clone https://github.com/openkannada/kannada-spell && cd kannada-spell
 hunspell -d dict/kn_IN,dict/kn_IN-wikipedia,dict/kn_IN-government file.txt   # check a file
 cargo install --path crates/kspell
-kspell analyze ಮರಗಳಲ್ಲಿ ಬಂದಿದ್ದಾರೆ                         # ಮರ+n+pl+loc, ಬರು+v+cp|ಇರು+v+pres.3p
+kspell analyze ಮರಗಳಲ್ಲಿ ಬರುತ್ತಿದ್ದಾರೆ                         # ಮರ+n+pl+loc, ಬರು+v+simul|ಇರು+v+pres.3p
 kspell phonetic ಸಂಬಂಧ                                    # sambanda sambanda smbnd
 ```
 
@@ -22,7 +22,7 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 | --- | --- | --- | --- |
 | Held-out tokens accepted | 90.0% | 72.3% | 65.7% |
 | Held-out word types seen 5 or more times, accepted | 91.6% | 63.3% | 40.0% |
-| Sound-alike misspellings accepted, of 5,000 | 4.2% | 4.1% | 0.2% |
+| Sound-alike misspellings accepted, of 5,000 | 3.9% | 3.9% | 0.2% |
 | Typing slips accepted, of 5,000 | 3.5% | 3.3% | 0.1% |
 | Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.3%, 97.3% | 83.9%, 97.5% | |
 | Typing slips: intended word first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% | |

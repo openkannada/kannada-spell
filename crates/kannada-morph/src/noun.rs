@@ -505,7 +505,7 @@ const AFTER_GENITIVE: &[(&str, &str)] = &[
 ];
 
 /// What joins ಅಂತೆ, "like" or "so that", after a noun or a verb: ಹೂವಿನಂತಿರುವ, ಮಾಡುವಂತಿಲ್ಲ,
-/// ಮಾಡಿದಂತಾಯಿತು. Each occurs at least 20 times in Kannada Wikipedia and Wikisource.
+/// ಮಾಡಿದಂತಾಯಿತು. Each occurs at least 10 times in Kannada Wikipedia and Wikisource.
 const AFTER_SIMILE: &[(&str, &str)] = &[
     ("ಆಗಿ", "|ಆಗು+v+cp"),
     ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
@@ -526,6 +526,13 @@ const AFTER_SIMILE: &[(&str, &str)] = &[
     ("ಆದವು", "|ಆಗು+v+past.3pn"),
     ("ಆದಾಗ", "|ಆಗು+v+when"),
     ("ಆಯಿತು", "|ಆಗು+v+past.3sn"),
+    ("ಆಗಲಿಲ್ಲ", "|ಆಗು+v+past.neg"),
+    ("ಆಗಿದ್ದು", "|ಆಗು+v+cp|ಇರು+v+cp"),
+    ("ಆಗಿರುವುದು", "|ಆಗು+v+cp|ಇರು+v+vn"),
+    ("ಆಗುವ", "|ಆಗು+v+rel.npst"),
+    ("ಆದದ್ದು", "|ಆಗು+v+vn.past"),
+    ("ಆದುದು", "|ಆಗು+v+vn.past"),
+    ("ಆದುವು", "|ಆಗು+v+past.3pn"),
     ("ಇದೆ", "|ಇರು+v+pres.3sn"),
     ("ಇವೆ", "|ಇರು+v+pres.3pn"),
     ("ಇತ್ತು", "|ಇರು+v+past.3sn"),

@@ -556,3 +556,27 @@
 ಬಹಳಷ್ಟು	Px	ಬಹಳಷ್ಟು	det
 ಕೈಗೆತ್ತು	Vb	ಕೈಗೆತ್ತು	v
 ಹೊರಗುಳಿ	Vb	ಹೊರಗುಳಿ	v
+ನಾನಿಲ್ಲ	Px	ನಾನು	pron	|ಇರು+v+neg
+ನಾನಿಲ್ಲದ	Fx	ನಾನು	pron	|ಇರು+v+rel.neg
+ನಾನಿಲ್ಲದೆ	Fx	ನಾನು	pron	|ಇರು+v+neg.cp
+ನಾನಿನ್ನು	Fx	ನಾನು	pron	|ಇನ್ನು+adv
+ನಾನಿನ್ನೂ	Fx	ನಾನು	pron	|ಇನ್ನು+adv+also
+ನೀನಿಲ್ಲ	Px	ನೀನು	pron	|ಇರು+v+neg
+ನೀನಿಲ್ಲದ	Fx	ನೀನು	pron	|ಇರು+v+rel.neg
+ನೀನಿಲ್ಲದೆ	Fx	ನೀನು	pron	|ಇರು+v+neg.cp
+ನೀನಿನ್ನು	Fx	ನೀನು	pron	|ಇನ್ನು+adv
+ನೀನಿನ್ನೂ	Fx	ನೀನು	pron	|ಇನ್ನು+adv+also
+ಹೇಗಿರಬೇಕೆಂಬುದು	Nd	ಹೇಗೆ	adv	|ಇರು+v+deb|ಎನ್ನು+v+vn
+ವಡೋದರಾ	Nv	ವಡೋದರಾ	n
+ವಡೋದರಾದ	Fx	ವಡೋದರಾ	n	+gen
+ವಡೋದರಾದಲ್ಲಿ	Px	ವಡೋದರಾ	n	+loc
+ವಡೋದರಾದಿಂದ	Fx	ವಡೋದರಾ	n	+ins
+ದೊರೆಯುವಂತಾದುದರಿಂದ	Fx	ದೊರೆ	v	+sim|ಆಗು+v+vn.past+ins
+ದೊರೆಯುವಂತಾದದ್ದನ್ನು	Fx	ದೊರೆ	v	+sim|ಆಗು+v+vn.past+acc
+ಸಿಕ್ಕಿದಂತಾಯಿತೆಂದು	Fx	ಸಿಕ್ಕು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
+ಸಾಧಿಸಿದಂತಾಯಿತೆಂದು	Fx	ಸಾಧಿಸು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
+ಹೊರಟಿದ್ದರಿಂದಾಗಿ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp
+ಹೊರಟಿದ್ದರಲ್ಲಿಯೇ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+loc+emph
+ಹೊರಟನಾದರೂ	Fx	ಹೊರಡು	v	+past.3sm|ಆಗು+v+conc
+ಹೆತ್ತವರೊಂದಿಗಿನ	Fx	ಹೆರು	v	+ag.past.3p+soc+gen
+ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿರುವ	Fx	ಅರ್ಥಮಾಡು	v	+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+simul|ಇರು+v+rel.npst
