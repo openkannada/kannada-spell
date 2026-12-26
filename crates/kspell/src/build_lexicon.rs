@@ -417,7 +417,8 @@ mod tests {
     #[test]
     fn to_speak_is_closed_class_with_its_verb_forms() {
         let analyzer = closed_class();
-        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು"] {
+        for form in ["ಮಾತನಾಡುತ್ತಾರೆ", "ಮಾತನಾಡಿದರು", "ಮಾತನಾಡಲು"]
+        {
             assert!(analyzer.accepts(form), "{form}");
         }
     }
