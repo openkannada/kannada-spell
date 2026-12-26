@@ -41,6 +41,9 @@ pub const MIN_FORMS: usize = 3;
 pub const MIN_WHOLE_WORD: u64 = 20;
 /// A word is a likely misspelling when a confusable accepted word is this many times more frequent.
 pub const MISSPELLING_RATIO: u64 = 3;
+/// ಶಾಖಾ is a form of ಶಾಖೆ, "branch", so ಶಾಖ, "heat", must be this many times more frequent before
+/// ಶಾಖಾ is a misspelling of it.
+pub const LONG_A_MISSPELLING_RATIO: u64 = 10;
 /// A stem is a known word with a stray sign when that word is this many times more frequent:
 /// ಎಂಬ್ for ಎಂಬ and ಯಾವು for ಯಾವ, but not ಗೋವಿಂದ್ beside ಗೋವಿಂದ.
 pub const STRAY_SIGN_RATIO: u64 = 100;
@@ -98,11 +101,17 @@ impl Evidence<'_> {
             others.extend(with_a_dropped_sign(word, DROPPED_SIGNS));
         }
         others.retain(|other| !listed(other));
+        let short = short_beside_a_long_a_form(word, analyzer);
         let more_frequent = |counts: &Counts, real: &dyn Fn(&str) -> bool| {
-            let threshold = counts.get(word).max(1) * MISSPELLING_RATIO;
-            others
-                .iter()
-                .any(|other| counts.get(other) >= threshold && real(other))
+            let n = counts.get(word).max(1);
+            others.iter().any(|other| {
+                let ratio = if short == Some(other) {
+                    LONG_A_MISSPELLING_RATIO
+                } else {
+                    MISSPELLING_RATIO
+                };
+                counts.get(other) >= n * ratio && real(other)
+            })
         };
         more_frequent(self.train, &|w| analyzer.accepts(w))
             || self.reference.is_some_and(|reference| {
@@ -246,11 +255,12 @@ fn known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts)
 }
 
 /// False for a word that also joins adverbs and pieces of verbs: ಹಾಗಿದ್ದ, ಹಾಗೊಂದು and ಹೊರಬಿದ್ದ
-/// do not show the nouns ಹಾಗು and ಹೊರಬು. The copula and ಎಂದು join nouns far more often.
+/// do not show the nouns ಹಾಗು and ಹೊರಬು. The copula and ಎಂದು join nouns far more often. ರೆ is
+/// nearly always "if": ಕುಳಿತರೆ does not show a noun ಕುಳಿತ.
 fn shows_a_noun(rule: &Rule) -> bool {
     match rule.tags.strip_prefix('|') {
         Some(joined) => ["ಆಗು", "ಎನ್ನು", "ಅಲ್ಲ"].iter().any(|w| joined.starts_with(w)),
-        None => true,
+        None => !rule.tags.ends_with("+voc"),
     }
 }
 
@@ -378,6 +388,15 @@ fn by_support<K: Clone + Ord + Hash>(
             .then_with(|| a.0.cmp(&b.0))
     });
     candidates
+}
+
+/// ಶಾಖ for ಶಾಖಾ, the form of the noun ಶಾಖೆ in ಶಾಖಾ ಕಚೇರಿ, "branch office".
+fn short_beside_a_long_a_form<'a>(word: &'a str, analyzer: &Analyzer) -> Option<&'a str> {
+    word.strip_suffix('ಾ').filter(|short| {
+        let noun = format!("{short}ೆ");
+        let readings = analyzer.analyze(&noun);
+        readings.iter().any(|a| a.lemma == noun && a.pos == "n")
+    })
 }
 
 /// The noun in ಆ whose forms were read as `stem` joined to ಆದ or ಆಗಿ: ಸಿನಿಮಾ for ಸಿನಿಮು
@@ -773,6 +792,8 @@ mod tests {
     #[test]
     fn a_noun_needs_more_than_words_joined_to_it() {
         let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new("ಮಾಡು", Class::Verb)]));
+        let train = counts(&[("ಕುಳಿತರೆ", 9), ("ಕುಳಿತರು", 9), ("ಕುಳಿತನು", 9)]);
+        assert!(induce(&analyzer, &Evidence::of(&train)).stems.is_empty());
         let train = counts(&[("ಹಾಗಿದ್ದ", 9), ("ಹಾಗಿರುವ", 9), ("ಹಾಗಿದ್ದರೆ", 9), ("ಹಾಗೊಂದು", 9)]);
         let stems = induce(&analyzer, &Evidence::of(&train)).stems;
         assert!(stems.is_empty(), "{stems:?}");
@@ -830,6 +851,26 @@ mod tests {
             ..Evidence::of(&train)
         };
         assert!(whole_words(&evidence, &lexicon).is_empty());
+    }
+
+    #[test]
+    fn a_long_a_form_of_a_noun_is_not_a_misspelling() {
+        let lexicon = [
+            ("ಶಾಖ", Class::Fixed),
+            ("ಶಾಖೆ", Class::Noun(Declension::House)),
+            ("ಮಾತ್ರ", Class::Fixed),
+            ("ಮಾತ್ರೆ", Class::Noun(Declension::House)),
+            ("ಮರ", Class::Fixed),
+        ];
+        let train = counts(&[
+            ("ಶಾಖ", 600),
+            ("ಶಾಖಾ", 150),
+            ("ಮಾತ್ರ", 14000),
+            ("ಮಾತ್ರಾ", 200),
+            ("ಮರ", 600),
+            ("ಮರಾ", 150),
+        ]);
+        assert_eq!(whole_words(&Evidence::of(&train), &lexicon), ["ಶಾಖಾ"]);
     }
 
     #[test]

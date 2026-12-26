@@ -299,8 +299,23 @@ const FUSED_TAGS: &[&str] = &[
     "+npst.3sn+q",
     "+npst.3sn+emph",
     "+past.3sn|ಎನ್ನು+v+cp",
+    "+past.3p|ಎನ್ನು+v+cp",
+    "+past.3pn|ಎನ್ನು+v+cp",
+    "+past.3sm|ಎನ್ನು+v+cp",
+    "+past.3sf|ಎನ್ನು+v+cp",
     "+npst.3sn|ಎನ್ನು+v+cp",
+    "+npst.3p|ಎನ್ನು+v+cp",
+    "+npst.3pn|ಎನ್ನು+v+cp",
+    "+npst.3sm|ಎನ್ನು+v+cp",
+    "+npst.3sf|ಎನ್ನು+v+cp",
     "+pres.3sn|ಎನ್ನು+v+cp",
+    "+pres.3p|ಎನ್ನು+v+cp",
+    "+pres.3pn|ಎನ್ನು+v+cp",
+    "+pres.3sm|ಎನ್ನು+v+cp",
+    "+pres.3sf|ಎನ್ನು+v+cp",
+    "+pres.1s|ಎನ್ನು+v+cp",
+    "+pres.1p|ಎನ್ನು+v+cp",
+    "+pres.2p|ಎನ್ನು+v+cp",
     "+deb|ಆಗು+v+cond",
     "+deb|ಆಗು+v+rel.past",
     "+deb|ಆಗು+v+past.3sn",
@@ -375,7 +390,18 @@ const FUSED_EXISTENTIAL_TAGS: &[&str] = &[
     "+pres.3sn+emph",
     "+pres.3pn+emph",
     "+past.3sn|ಎನ್ನು+v+cp",
+    "+past.3p|ಎನ್ನು+v+cp",
+    "+past.3pn|ಎನ್ನು+v+cp",
+    "+past.3sm|ಎನ್ನು+v+cp",
+    "+past.3sf|ಎನ್ನು+v+cp",
     "+pres.3sn|ಎನ್ನು+v+cp",
+    "+pres.3p|ಎನ್ನು+v+cp",
+    "+pres.3pn|ಎನ್ನು+v+cp",
+    "+pres.3sm|ಎನ್ನು+v+cp",
+    "+pres.3sf|ಎನ್ನು+v+cp",
+    "+pres.1s|ಎನ್ನು+v+cp",
+    "+pres.1p|ಎನ್ನು+v+cp",
+    "+pres.2p|ಎನ್ನು+v+cp",
 ];
 
 /// The forms of ಎನ್ನು that writers join to a nominal: ಮರವೆಂದು, ಮರವೆಂಬ, ಮರವೆನ್ನಬಹುದು.
@@ -607,6 +633,8 @@ fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec
             forms.extend(extend(std::slice::from_ref(host), AFTER_NOMINATIVE));
             if host.text.ends_with("ರು") {
                 forms.extend(host.then("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"));
+                // People are addressed with ಎ: ಮಾನ್ಯರೆ, ಸ್ನೇಹಿತರೆ.
+                forms.extend(host.then("ಎ", "+voc"));
             }
         }
         _ => {
@@ -727,6 +755,17 @@ mod tests {
     }
 
     #[test]
+    fn people_are_addressed_with_a_short_e() {
+        let friend = noun_forms("ಸ್ನೇಹಿತ", Declension::Boy);
+        assert!(has(&friend, "ಸ್ನೇಹಿತರೆ", "+pl+voc"));
+        assert!(
+            !noun_forms("ಮರ", Declension::Tree)
+                .iter()
+                .any(|f| f.tags.ends_with("+voc"))
+        );
+    }
+
+    #[test]
     fn more_forms_of_the_copula_fuse_to_a_noun() {
         let forms = noun_forms("ಮರ", Declension::Tree);
         for (text, tags) in [
@@ -736,6 +775,10 @@ mod tests {
             ("ಮರವಾಗಿದ್ದೇನೆ", "|ಆಗು+v+cp|ಇರು+v+pres.1s"),
             ("ಮರವಾಗಿದೆಯೇ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn+emph"),
             ("ಮರವಾಗಿದೆಯೆಂದು", "|ಆಗು+v+cp|ಇರು+v+pres.3sn|ಎನ್ನು+v+cp"),
+            ("ಮರವಾಗಿದ್ದೀರೆಂದು", "|ಆಗು+v+cp|ಇರು+v+pres.2p|ಎನ್ನು+v+cp"),
+            ("ಮರವಾಗಿದ್ದವೆಂದು", "|ಆಗು+v+cp|ಇರು+v+past.3pn|ಎನ್ನು+v+cp"),
+            ("ಮರವಾದರೆಂದು", "|ಆಗು+v+past.3p|ಎನ್ನು+v+cp"),
+            ("ಮರವಾಗುತ್ತಾರೆಂದು", "|ಆಗು+v+npst.3p|ಎನ್ನು+v+cp"),
             ("ಮರವಾಗಲಿದೆ", "|ಆಗು+v+inf|ಇರು+v+pres.3sn"),
             ("ಮರವಾಗುವುದಿಲ್ಲ", "|ಆಗು+v+npst.neg"),
             ("ಮರವಾದವು", "|ಆಗು+v+past.3pn"),
