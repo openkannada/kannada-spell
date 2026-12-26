@@ -1,5 +1,6 @@
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
-# SPDX-License-Identifier: CC-BY-4.0
+# SPDX-FileCopyrightText: 2004-2026 Unicode, Inc.
+# SPDX-License-Identifier: CC-BY-4.0 AND Unicode-3.0
 # Pronouns, numerals, determiners, function words and common verbs that Alar has no entry for,
 # written for this project.
 # Columns: form, class flag, lemma, part of speech, tags. See docs/tags.md.
@@ -28,6 +29,16 @@
 ಇವುಗಳು	Np	ಇವು	pron	+pl
 ಇವನ್ನು	Px	ಇವು	pron	+acc
 ಇವಕ್ಕೆ	Px	ಇವು	pron	+dat
+ಮುಂತಾದವು	Px	ಮುಂತಾದವು	pron
+ಮುಂತಾದವುಗಳು	Np	ಮುಂತಾದವು	pron	+pl
+ಮುಂತಾದವನ್ನು	Px	ಮುಂತಾದವು	pron	+acc
+ಮುಂತಾದವಕ್ಕೆ	Px	ಮುಂತಾದವು	pron	+dat
+ಮುಂತಾದವರು	Np	ಮುಂತಾದವರು	pron
+ಮೊದಲಾದವು	Px	ಮೊದಲಾದವು	pron
+ಮೊದಲಾದವುಗಳು	Np	ಮೊದಲಾದವು	pron	+pl
+ಮೊದಲಾದವನ್ನು	Px	ಮೊದಲಾದವು	pron	+acc
+ಮೊದಲಾದವಕ್ಕೆ	Px	ಮೊದಲಾದವು	pron	+dat
+ಮೊದಲಾದವರು	Np	ಮೊದಲಾದವರು	pron
 ನಾನು	Aj	ನಾನು	pron
 ನನ್ನನ್ನು	Px	ನಾನು	pron	+acc
 ನನಗೆ	Px	ನಾನು	pron	+dat
@@ -384,6 +395,12 @@
 ಎಂಟುನೂರನೆಯ	Fx	ಎಂಟುನೂರು	num	+ord
 ಒಂಬೈನೂರನೇ	Fx	ಒಂಬೈನೂರು	num	+ord
 ಒಂಬೈನೂರನೆಯ	Fx	ಒಂಬೈನೂರು	num	+ord
+# Ordinals in ನೆ, kept until a Kannada reader has decided between them and ನೇ.
+ಐದನೆ	Fx	ಐದು	num	+ord
+ಏಳನೆ	Fx	ಏಳು	num	+ord
+ಎಂಟನೆ	Fx	ಎಂಟು	num	+ord
+ಹನ್ನೆರಡನೆ	Fx	ಹನ್ನೆರಡು	num	+ord
+ಇಪ್ಪತ್ತನೆ	Fx	ಇಪ್ಪತ್ತು	num	+ord
 ಈ	Fx	ಈ	det
 ಆ	Fx	ಆ	det
 ಯಾವ	Fx	ಯಾವ	det

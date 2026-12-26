@@ -1,4 +1,4 @@
-143894
+143909
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -18657,6 +18657,7 @@
 ಇಪ್ಪತ್ತನಾಲ್ಕನೆಯ st:ಇಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
 ಇಪ್ಪತ್ತನಾಲ್ಕನೇ st:ಇಪ್ಪತ್ತನಾಲ್ಕು po:num is:+ord
 ಇಪ್ಪತ್ತನಾಲ್ಕು/Nd po:num
+ಇಪ್ಪತ್ತನೆ st:ಇಪ್ಪತ್ತು po:num is:+ord
 ಇಪ್ಪತ್ತನೆಯ st:ಇಪ್ಪತ್ತು po:num is:+ord
 ಇಪ್ಪತ್ತನೇ st:ಇಪ್ಪತ್ತು po:num is:+ord
 ಇಪ್ಪತ್ತಮೂರನೆಯ st:ಇಪ್ಪತ್ತಮೂರು po:num is:+ord
@@ -23966,6 +23967,7 @@
 ಎಂಟಡಿ/Ne po:n
 ಎಂಟಡಿಗ/Na po:n
 ಎಂಟಡಿವರಿಜ/Na po:n
+ಎಂಟನೆ st:ಎಂಟು po:num is:+ord
 ಎಂಟನೆಯ st:ಎಂಟು po:num is:+ord
 ಎಂಟನೇ st:ಎಂಟು po:num is:+ord
 ಎಂಟು/Nd po:num
@@ -26311,6 +26313,7 @@
 ಏಳಕ್ಕಿ/Ne po:n
 ಏಳಗ/Na po:n
 ಏಳಡಿ/Ne po:n
+ಏಳನೆ st:ಏಳು po:num is:+ord
 ಏಳನೆಯ st:ಏಳು po:num is:+ord
 ಏಳನೇ st:ಏಳು po:num is:+ord
 ಏಳಾಗಂಧ/Na po:n
@@ -26475,6 +26478,7 @@
 ಐತ್ವ/Na po:n
 ಐದಂಬ/Na po:n
 ಐದಂಬು/Nu po:n
+ಐದನೆ st:ಐದು po:num is:+ord
 ಐದನೆಯ st:ಐದು po:num is:+ord
 ಐದನೇ st:ಐದು po:num is:+ord
 ಐದಲರ್ಗೋಲು/Nu po:n
@@ -109711,6 +109715,11 @@
 ಮುಂಡೆ/Ne po:n
 ಮುಂಡೆತನ/Na po:n
 ಮುಂತಣ/Aj po:adj
+ಮುಂತಾದವಕ್ಕೆ/Px st:ಮುಂತಾದವು po:pron is:+dat
+ಮುಂತಾದವನ್ನು/Px st:ಮುಂತಾದವು po:pron is:+acc
+ಮುಂತಾದವರು/Np po:pron
+ಮುಂತಾದವು/Px po:pron
+ಮುಂತಾದವುಗಳು/Np st:ಮುಂತಾದವು po:pron is:+pl
 ಮುಂತಾಸನ/Na po:n
 ಮುಂತಿಕ್ಕು/Vb po:v
 ಮುಂತಿಟ್ಟ/Vp st:ಮುಂತಿಡು po:v
@@ -113348,6 +113357,11 @@
 ಮೊದಲನೆ/Aj po:adj
 ಮೊದಲನೆಯ st:ಮೊದಲ po:num
 ಮೊದಲನೇ/Aj po:adj
+ಮೊದಲಾದವಕ್ಕೆ/Px st:ಮೊದಲಾದವು po:pron is:+dat
+ಮೊದಲಾದವನ್ನು/Px st:ಮೊದಲಾದವು po:pron is:+acc
+ಮೊದಲಾದವರು/Np po:pron
+ಮೊದಲಾದವು/Px po:pron
+ಮೊದಲಾದವುಗಳು/Np st:ಮೊದಲಾದವು po:pron is:+pl
 ಮೊದಲಾರಿ/Ne po:n
 ಮೊದಲಿ/Ne po:n
 ಮೊದಲಿಕ್ಕು/Vb po:v
@@ -138724,6 +138738,7 @@
 ಹನ್ನಿಬ್ಬರು/Nu po:n
 ಹನ್ನಿರ್ಕಯಿ/Ne po:n
 ಹನ್ನುಸಿಗ/Na po:n
+ಹನ್ನೆರಡನೆ st:ಹನ್ನೆರಡು po:num is:+ord
 ಹನ್ನೆರಡನೆಯ st:ಹನ್ನೆರಡು po:num is:+ord
 ಹನ್ನೆರಡನೇ st:ಹನ್ನೆರಡು po:num is:+ord
 ಹನ್ನೆರಡು/Aj po:adj

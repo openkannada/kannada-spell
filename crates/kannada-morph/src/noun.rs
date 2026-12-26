@@ -306,6 +306,13 @@ const FUSED_TAGS: &[&str] = &[
     "+inf|ಇರು+v+pres.3pn",
     "+inf|ಇರು+v+rel.npst",
     "+inf|ಇರು+v+cp",
+    "+vn+gen",
+    "+vn+loc",
+    "+vn+soc",
+    "+ag.past.3p+acc",
+    "+ag.past.3p+dat",
+    "+ag.past.3p+gen",
+    "+ag.past.3p+loc",
 ];
 
 /// The forms of ಇರು that writers join to a nominal and a participle: ಮುಖ್ಯವಾಗಿದೆ, ಮುಖ್ಯವಾಗಿರಬಹುದು,
@@ -348,6 +355,8 @@ const FUSED_EXISTENTIAL_TAGS: &[&str] = &[
     "+vn",
     "+vn+acc",
     "+vn+ins",
+    "+vn+gen",
+    "+vn+emph",
     "+vn.past+acc",
     "+vn.past+ins",
     "+vn.past+purp",
@@ -665,6 +674,24 @@ mod tests {
             assert!(has(&forms, text, tags), "{text} {tags}");
         }
         assert!(!has(&forms, "ಮರವಾಗುತ್ತೀರಿ", "|ಆಗು+v+npst.2p"));
+    }
+
+    #[test]
+    fn participle_nouns_and_modals_fuse_to_a_noun() {
+        let forms = noun_forms("ಮರ", Declension::Tree);
+        for (text, tags) in [
+            ("ಮರವಾಗುವುದರ", "|ಆಗು+v+vn+gen"),
+            ("ಮರವಾಗುವುದರಲ್ಲಿ", "|ಆಗು+v+vn+loc"),
+            ("ಮರವಾಗುವುದರೊಂದಿಗೆ", "|ಆಗು+v+vn+soc"),
+            ("ಮರವಾದವರನ್ನು", "|ಆಗು+v+ag.past.3p+acc"),
+            ("ಮರವಾದವರಿಗೆ", "|ಆಗು+v+ag.past.3p+dat"),
+            ("ಮರವಾದವರ", "|ಆಗು+v+ag.past.3p+gen"),
+            ("ಮರವಾದವರಲ್ಲಿ", "|ಆಗು+v+ag.past.3p+loc"),
+            ("ಮರವಾಗಿರುವುದರ", "|ಆಗು+v+cp|ಇರು+v+vn+gen"),
+            ("ಮರವಾಗಿರುವುದೇ", "|ಆಗು+v+cp|ಇರು+v+vn+emph"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
     }
 
     #[test]
