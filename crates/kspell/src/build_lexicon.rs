@@ -749,7 +749,7 @@ mod tests {
 
     #[test]
     fn endings_written_apart_do_not_make_barley_a_person() {
-        for stem in NOT_PEOPLE {
+        for stem in ["ಯವ", "ಯಾದ", "ಗಿದ್ದ", "ಗಾತ", "ಚಕ್ಕ"] {
             let form = format!("{stem}ರು");
             let found = declensions(stem, "barley.", &[(&form, 970)]);
             assert_eq!(found, [Declension::Tree], "{stem}");
