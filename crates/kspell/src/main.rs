@@ -214,12 +214,7 @@ enum Command {
         disagreements: Option<PathBuf>,
     },
     /// Prints the narrow, medium and broad sound-alike keys of each word, or the medium and broad keys of Latin input.
-    Phonetic {
-        /// Treat the words as Latin letters.
-        #[arg(long)]
-        latin: bool,
-        words: Vec<String>,
-    },
+    Phonetic { words: Vec<String> },
     /// Measures the sound-alike keys on the misspelling lists and on romanized words.
     PhoneticEval {
         #[arg(long, default_value = "dict/kn_IN")]
@@ -317,7 +312,7 @@ fn main() -> Result<()> {
             gold,
             disagreements,
         } => score_gold(&dictionary, &gold, disagreements.as_deref()),
-        Command::Phonetic { latin, words } => phonetic(latin, words),
+        Command::Phonetic { words } => phonetic(words),
         Command::PhoneticEval {
             dictionary,
             misspellings,
@@ -648,19 +643,24 @@ fn score_gold(dictionary: &Path, gold_path: &Path, disagreements: Option<&Path>)
     Ok(())
 }
 
-fn phonetic(latin: bool, words: Vec<String>) -> Result<()> {
+fn phonetic(words: Vec<String>) -> Result<()> {
     let mut out = io::stdout().lock();
     for word in input_words(words)? {
-        if latin {
-            let medium = kannada_phonetic::latin_key(&word, kannada_phonetic::Level::Medium);
-            let broad = kannada_phonetic::latin_key(&word, kannada_phonetic::Level::Broad);
-            writeln!(out, "{word}\t{medium}\t{broad}")?;
-        } else {
-            let [narrow, medium, broad] = kannada_phonetic::keys(&word);
-            writeln!(out, "{word}\t{narrow}\t{medium}\t{broad}")?;
-        }
+        let [narrow, medium, broad] = phonetic_keys(&word);
+        writeln!(out, "{word}\t{narrow}\t{medium}\t{broad}")?;
     }
     Ok(())
+}
+
+/// The narrow, medium and broad keys. A word in Latin letters has no narrow key.
+fn phonetic_keys(word: &str) -> [String; 3] {
+    use kannada_phonetic::{Level, keys, latin_key};
+    if word.contains(|c: char| c.is_ascii_alphabetic()) {
+        let latin = |level| latin_key(word, level);
+        [String::new(), latin(Level::Medium), latin(Level::Broad)]
+    } else {
+        keys(word)
+    }
 }
 
 fn read_pairs(path: &Path) -> Result<Vec<(String, String)>> {
@@ -870,6 +870,13 @@ mod tests {
     use kannada_morph::Entry;
     use kannada_morph::class::Class;
     use kannada_morph::noun::Declension;
+
+    #[test]
+    fn latin_words_get_the_keys_of_the_kannada_word() {
+        let [narrow, medium, broad] = phonetic_keys("neeru");
+        assert_eq!(narrow, "");
+        assert_eq!([medium, broad], phonetic_keys("ನೀರು")[1..]);
+    }
 
     #[test]
     fn committed_affix_file_matches_the_generator() {
