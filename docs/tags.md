@@ -126,5 +126,6 @@ Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+ac
 | `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect and the progressive itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ |
 | `|ಪಡು+v+…` after `pass` | formal passive | ಮಾಡಲ್ಪಟ್ಟಿದೆ |
 | `|ಬಿಡು+v+…` | completive | ಮಾಡಿಬಿಟ್ಟ |
+| `|ಕೊಡು+v+…` | "for someone" | ಮಾಡಿಕೊಡಿ, ಮಾಡಿಕೊಟ್ಟರು |
 
 `kspell rules` prints the number of rules per class, and every rule in `dict/kn_IN.aff` carries its tags in its `is:` field.
