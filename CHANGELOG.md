@@ -31,6 +31,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 - 1,112 verbs in Alar that end in an irregular verb now conjugate like it. The checker marked ಹೊರಬಿದ್ದಿದೆ, ಹದಗೆಟ್ಟಿದೆ and ಮೀಸಲಿಟ್ಟಿದೆ, and accepted ಹೆಸರಿಡಿದ for ಹೆಸರಿಟ್ಟ.
 - `kspell induce` no longer learns a noun that is a common word with a stray virama or "ು" (ಈಗು, ಯಾವು, ಆದ್), so the checker now marks those.
+- `kspell phonetic` reads a Kannada word with a stray Latin letter, such as "ಕನ್ನಡa", as Kannada. Before, it gave only the key of the Latin letter.
 - `kspell phonetic` gives the medium and broad keys of a Latin word (`kspell phonetic neeru`) without a flag. Before, it printed 3 empty keys unless `--latin` was given; the flag is gone.
 - `dict/kn_IN-wikipedia` no longer holds 6 malformed entries, such as ಏರ್್ಬಸ್ with a doubled virama: induced words must now be well-formed Kannada script.
 - Misspellings that write ೃ as ್ರು (ಕ್ರುಷಿ, ದ್ರುಷ್ಟಿ) now get the right word as the suggestion ([#10](https://github.com/openkannada/kannada-spell/issues/10)).

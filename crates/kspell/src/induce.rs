@@ -490,10 +490,9 @@ mod tests {
 
     #[test]
     fn loan_stems_must_occur_and_not_hide_a_known_word() {
-        let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new(
-            "ನಟ",
-            Class::Noun(Declension::Boy),
-        )]));
+        let analyzer = Analyzer::new(Lexicon::from_entries(
+            ["ನಟ", "ಗೋವಿಂದ"].map(|name| Entry::new(name, Class::Noun(Declension::Boy))),
+        ));
         let train = counts(&[
             ("ನಟ", 900),
             ("ನಟ್", 9),
@@ -510,6 +509,11 @@ mod tests {
             ("ಗಿಗ್ನ", 9),
             ("ಗಿಗ್ನಲ್ಲಿ", 9),
             ("ಗಿಗ್ಗೆ", 9),
+            ("ಗೋವಿಂದ", 90),
+            ("ಗೋವಿಂದ್", 9),
+            ("ಗೋವಿಂದ್ನ", 9),
+            ("ಗೋವಿಂದ್ನಲ್ಲಿ", 9),
+            ("ಗೋವಿಂದ್ಗೆ", 9),
             ("ಬ್ಯಾಂಕ್", 9),
             ("ಬ್ಯಾಂಕ್ನ", 9),
             ("ಬ್ಯಾಂಕ್ನಲ್ಲಿ", 9),
@@ -525,7 +529,9 @@ mod tests {
             "{kept:?}"
         );
         let stems: Vec<String> = induced.stems.into_iter().map(|e| e.stem).collect();
-        assert!(stems.contains(&"ಬ್ಯಾಂಕ್".to_string()), "{stems:?}");
+        for name in ["ಬ್ಯಾಂಕ್", "ಗೋವಿಂದ್"] {
+            assert!(stems.contains(&name.to_string()), "{name}: {stems:?}");
+        }
         assert!(!stems.contains(&"ನಟರ್".to_string()), "hides ನಟರು: {stems:?}");
         for stray in ["ನಟ್", "ನಟು"] {
             assert!(!stems.contains(&stray.to_string()), "{stray}: {stems:?}");
