@@ -20,9 +20,9 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 
 | Measure | Packaged (`kn_IN` with both add-ons) | `kn_IN` alone | Fedora `hunspell-kn` 1.0.3 |
 | --- | --- | --- | --- |
-| Held-out tokens accepted | 89.3% | 71.3% | 65.7% |
-| Held-out word types seen 5 or more times, accepted | 91.3% | 62.2% | 40.0% |
-| Sound-alike misspellings accepted, of 5,000 | 3.5% | 3.3% | 0.2% |
+| Held-out tokens accepted | 89.3% | 71.4% | 65.7% |
+| Held-out word types seen 5 or more times, accepted | 91.4% | 62.3% | 40.0% |
+| Sound-alike misspellings accepted, of 5,000 | 3.7% | 3.5% | 0.2% |
 | Typing slips accepted, of 5,000 | 3.8% | 3.7% | 0.1% |
 | Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.5%, 97.8% | 84.2%, 98.2% | |
 | Typing slips: intended word first, in top 5, of 2,000 | 69.7%, 95.7% | 72.0%, 96.3% | |

@@ -1,4 +1,4 @@
-148611
+148621
 ಅ po:n
 ಅ po:x
 ಅಂ po:n
@@ -113130,6 +113130,11 @@
 ಮುಂಡೆ/Ne po:n
 ಮುಂಡೆತನ/Na po:n
 ಮುಂತಣ/Aj po:adj
+ಮುಂತಾದವಕ್ಕೆ/Px st:ಮುಂತಾದವು po:pron is:+dat
+ಮುಂತಾದವನ್ನು/Px st:ಮುಂತಾದವು po:pron is:+acc
+ಮುಂತಾದವರು/Np po:pron
+ಮುಂತಾದವು/Px po:pron
+ಮುಂತಾದವುಗಳು/Np st:ಮುಂತಾದವು po:pron is:+pl
 ಮುಂತಾಸನ/Na po:n
 ಮುಂತಿಕ್ಕು/Vb po:v
 ಮುಂತಿಡು/Vb po:v
@@ -116867,6 +116872,11 @@
 ಮೊದಲನೆ/Aj po:adj
 ಮೊದಲನೆಯ st:ಮೊದಲ po:num
 ಮೊದಲನೇ/Aj po:adj
+ಮೊದಲಾದವಕ್ಕೆ/Px st:ಮೊದಲಾದವು po:pron is:+dat
+ಮೊದಲಾದವನ್ನು/Px st:ಮೊದಲಾದವು po:pron is:+acc
+ಮೊದಲಾದವರು/Np po:pron
+ಮೊದಲಾದವು/Px po:pron
+ಮೊದಲಾದವುಗಳು/Np st:ಮೊದಲಾದವು po:pron is:+pl
 ಮೊದಲಾರಿ/Ne po:n
 ಮೊದಲಿ/Ne po:n
 ಮೊದಲಿಕ್ಕು/Vb po:v

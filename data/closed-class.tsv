@@ -27,6 +27,16 @@
 ಇವುಗಳು	Np	ಇವು	pron	+pl
 ಇವನ್ನು	Px	ಇವು	pron	+acc
 ಇವಕ್ಕೆ	Px	ಇವು	pron	+dat
+ಮುಂತಾದವು	Px	ಮುಂತಾದವು	pron
+ಮುಂತಾದವುಗಳು	Np	ಮುಂತಾದವು	pron	+pl
+ಮುಂತಾದವನ್ನು	Px	ಮುಂತಾದವು	pron	+acc
+ಮುಂತಾದವಕ್ಕೆ	Px	ಮುಂತಾದವು	pron	+dat
+ಮುಂತಾದವರು	Np	ಮುಂತಾದವರು	pron
+ಮೊದಲಾದವು	Px	ಮೊದಲಾದವು	pron
+ಮೊದಲಾದವುಗಳು	Np	ಮೊದಲಾದವು	pron	+pl
+ಮೊದಲಾದವನ್ನು	Px	ಮೊದಲಾದವು	pron	+acc
+ಮೊದಲಾದವಕ್ಕೆ	Px	ಮೊದಲಾದವು	pron	+dat
+ಮೊದಲಾದವರು	Np	ಮೊದಲಾದವರು	pron
 ನಾನು	Aj	ನಾನು	pron
 ನನ್ನನ್ನು	Px	ನಾನು	pron	+acc
 ನನಗೆ	Px	ನಾನು	pron	+dat

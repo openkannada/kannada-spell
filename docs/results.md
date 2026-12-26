@@ -19,9 +19,9 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 89.3% | 71.3% |
-| Held-out word types seen 5 or more times, accepted | 91.3% | 62.2% |
-| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.5% | 3.3% |
+| Held-out tokens accepted | 89.3% | 71.4% |
+| Held-out word types seen 5 or more times, accepted | 91.4% | 62.3% |
+| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 3.7% | 3.5% |
 | Typing slips accepted, of 5,000 | 3.8% | 3.7% |
 | Confusions: intended word suggested first, in top 5, of 2,000 | 82.5%, 97.8% | 84.2%, 98.2% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 95.7% | 72.0%, 96.3% |
@@ -40,8 +40,8 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 89.3% | 91.3% | 3.5% | 3.8% |
-| `kn_IN` alone (this project) | 71.3% | 62.2% | 3.3% | 3.7% |
+| Packaged, `kn_IN` with both add-ons (this project) | 89.3% | 91.4% | 3.7% | 3.8% |
+| `kn_IN` alone (this project) | 71.4% | 62.3% | 3.5% | 3.7% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
 
