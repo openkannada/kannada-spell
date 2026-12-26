@@ -95,7 +95,7 @@ enum Joins {
 }
 
 /// What the finite forms with these tags take at the end of a clause: the question ಆ and ಏ,
-/// the doubt ಓ, the quotative ಎಂದು, and the hearsay ಅಂತೆ.
+/// the doubt ಓ, the quotative ಎಂದು, the hearsay ಅಂತೆ, and [`JOINED_WORDS`].
 struct ClauseEnd {
     tags: &'static [&'static str],
     question: Joins,
@@ -103,7 +103,20 @@ struct ClauseEnd {
     doubt: Joins,
     quote: Joins,
     hearsay: Joins,
+    joined_word: Joins,
 }
+
+/// The words that Kannada Wikipedia often joins to a verb about someone or something else:
+/// ಮಾಡಿದನಾದರೂ, "although he did", ಮಾಡಿತಲ್ಲದೆ, "not only did it", ಮಾಡಿದರೆಂಬುದು, "that they did".
+const JOINED_WORDS: &[(&str, &str)] = &[
+    ("ಆದರೂ", "|ಆಗು+v+conc"),
+    ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಎಂಬುದು", "|ಎನ್ನು+v+vn"),
+    ("ಎಂಬುದಕ್ಕೆ", "|ಎನ್ನು+v+vn+dat"),
+    ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
+    ("ಎನ್ನಬಹುದು", "|ಎನ್ನು+v+perm"),
+];
 
 /// Each spelling here occurs in Kannada Wikipedia and Wikisource; a spelling that is rare in
 /// both, or that is more often a misspelling of another form (ಮಾಡುತ್ತದೇ, ಮಾಡಿದರೇ), is left out.
@@ -117,6 +130,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Either,
         quote: Joins::Elided,
         hearsay: Joins::Elided,
+        joined_word: Joins::Elided,
     },
     ClauseEnd {
         tags: &["npst.1s", "npst.1p", "pres.1s", "pres.1p"],
@@ -125,6 +139,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::Elided,
         hearsay: Joins::No,
+        joined_word: Joins::No,
     },
     ClauseEnd {
         tags: &["npst.3sn", "npst.3pn"],
@@ -133,6 +148,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Either,
         quote: Joins::Either,
         hearsay: Joins::Either,
+        joined_word: Joins::Elided,
     },
     ClauseEnd {
         tags: &["pres.3sn", "pres.3pn", "neg", "npst.neg", "past.neg"],
@@ -141,6 +157,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Glided,
         quote: Joins::Glided,
         hearsay: Joins::Glided,
+        joined_word: Joins::No,
     },
     ClauseEnd {
         tags: &["npst.2p", "pres.2p", "past.2p", "abil.2p"],
@@ -149,6 +166,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::Elided,
         hearsay: Joins::No,
+        joined_word: Joins::No,
     },
     // ಏ after a modal is one of its clitics, and ಎಂದು one of its predicates.
     ClauseEnd {
@@ -158,6 +176,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::No,
         hearsay: Joins::Elided,
+        joined_word: Joins::No,
     },
     ClauseEnd {
         tags: &["past.3p", "past.3pn"],
@@ -166,6 +185,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::Elided,
         hearsay: Joins::Elided,
+        joined_word: Joins::Elided,
     },
     ClauseEnd {
         tags: &["past.3sm", "past.3sf"],
@@ -174,6 +194,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::Elided,
         hearsay: Joins::Elided,
+        joined_word: Joins::Elided,
     },
     ClauseEnd {
         tags: &["past.3sn"],
@@ -182,6 +203,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Elided,
         quote: Joins::Elided,
         hearsay: Joins::Elided,
+        joined_word: Joins::Elided,
     },
 ];
 
@@ -199,6 +221,8 @@ const PAST_ENDINGS: &[(&str, &str)] = &[
     ("ಅವು", "+past.3pn"),
     ("ಉವು", "+past.3pn"),
     ("ಅರೆ", "+cond"),
+    ("ಅರೇನು", "+cond|ಏನು+pron"),
+    ("ಅರಾಯಿತು", "+cond|ಆಗು+v+past.3sn"),
     ("ಅರೂ", "+conc"),
     ("ಆಗ", "+when"),
     ("ಅಂತೆ", "+sim"),
@@ -371,6 +395,8 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
             ("ಇದ್ದಕ್ಕೆ", "+vn.past+dat"),
             ("ಇದ್ದಕ್ಕಾಗಿ", "+vn.past+purp"),
             ("ಇದ್ದರಿಂದ", "+vn.past+ins"),
+            ("ಇದ್ದರಿಂದಾಗಿ", "+vn.past+ins|ಆಗು+v+cp"),
+            ("ಇದ್ದರ", "+vn.past+gen"),
             ("ಇದ್ದೇನು", "+vn.past|ಏನು+pron"),
         ],
         nouns: &[],
@@ -611,6 +637,7 @@ fn with_clause_ends(forms: Vec<Form>, depth: Depth) -> Vec<Form> {
         }
         if depth != Depth::Quoted {
             ends.extend(hosts(end.quote).flat_map(|h| h.compose("ಎನ್ನು", quoting())));
+            ends.extend(hosts(end.joined_word).flat_map(|h| extend(&[h], JOINED_WORDS)));
         }
     }
     let mut forms = forms;
@@ -948,6 +975,8 @@ mod tests {
             ("ಮಾಡಿದರು", "+past.3p"),
             ("ಮಾಡಿತು", "+past.3sn"),
             ("ಮಾಡಿದರೆ", "+cond"),
+            ("ಮಾಡಿದರೇನು", "+cond|ಏನು+pron"),
+            ("ಮಾಡಿದರಾಯಿತು", "+cond|ಆಗು+v+past.3sn"),
             ("ಮಾಡಿದವರು", "+ag.past.3p"),
             ("ಮಾಡಿ", "+cp"),
             ("ಮಾಡಿಯೂ", "+cp+also"),
@@ -1102,6 +1131,8 @@ mod tests {
             ("ಮಾಡುವಿಕೆ", "+vn.act"),
             ("ಮಾಡುವಿಕೆಯನ್ನು", "+vn.act+acc"),
             ("ಮಾಡಿದ್ದರಿಂದ", "+cp|ಇರು+v+vn.past+ins"),
+            ("ಮಾಡಿದ್ದರಿಂದಾಗಿ", "+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp"),
+            ("ಮಾಡಿದ್ದರ", "+cp|ಇರು+v+vn.past+gen"),
             ("ಮಾಡುತ್ತಿದ್ದರಿಂದ", "+simul|ಇರು+v+vn.past+ins"),
             ("ಮಾಡಿದ್ದನ್ನು", "+cp|ಇರು+v+vn.past+acc"),
             ("ಮಾಡಿದ್ದಕ್ಕೆ", "+cp|ಇರು+v+vn.past+dat"),
@@ -1249,6 +1280,16 @@ mod tests {
             ("ಮಾಡಿತೆಂದು", "+past.3sn|ಎನ್ನು+v+cp"),
             ("ಮಾಡಿದೆಯೇ", "+cp|ಇರು+v+pres.3sn+emph"),
             ("ಮಾಡಿದ್ದೀರಾ", "+cp|ಇರು+v+pres.2p+q"),
+            ("ಮಾಡಿದನಾದರೂ", "+past.3sm|ಆಗು+v+conc"),
+            ("ಮಾಡಿತಾದರೂ", "+past.3sn|ಆಗು+v+conc"),
+            ("ಮಾಡುತ್ತಾರಾದರೂ", "+npst.3p|ಆಗು+v+conc"),
+            ("ಮಾಡುತ್ತದಾದರೂ", "+npst.3sn|ಆಗು+v+conc"),
+            ("ಮಾಡಿದರಲ್ಲದೆ", "+past.3p|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿತಲ್ಲದೇ", "+past.3sn|ಅಲ್ಲ+v+neg.cp"),
+            ("ಮಾಡಿದನೆಂಬುದು", "+past.3sm|ಎನ್ನು+v+vn"),
+            ("ಮಾಡಿದರೆಂಬುದಕ್ಕೆ", "+past.3p|ಎನ್ನು+v+vn+dat"),
+            ("ಮಾಡಿತೆಂದರೆ", "+past.3sn|ಎನ್ನು+v+cond"),
+            ("ಮಾಡಿತೆನ್ನಬಹುದು", "+past.3sn|ಎನ್ನು+v+perm"),
             ("ಮಾಡಬೇಕಾ", "+deb+q"),
             ("ಮಾಡಬೇಕೋ", "+deb+doubt"),
         ] {

@@ -179,8 +179,9 @@ impl Analyzer {
     }
 
     /// The lemma of `word`: from the analysis with the longest stem, or a guess, or the word itself.
-    /// "Those who came" wins over a longer noun ಬಂದವ. On a tie, "has come" wins over "is a strike"
-    /// for ಬಂದಿದೆ, and "their" over "younger brother" for ತಮ್ಮ.
+    /// "Those who came" wins over a longer noun ಬಂದವ, and "they gave" over ಕೊಟ್ಟ, "bamboo", for
+    /// ಕೊಟ್ಟವು. On a tie, "has come" wins over "is a strike" for ಬಂದಿದೆ, and "their" over "younger
+    /// brother" for ತಮ್ಮ.
     pub fn stem(&self, word: &str) -> String {
         let mut analyses = self.analyze(word);
         if analyses.is_empty() {
@@ -190,7 +191,7 @@ impl Analyzer {
             .into_iter()
             .max_by_key(|a| {
                 (
-                    a.pos == "v" && a.tags.starts_with("+ag"),
+                    a.pos == "v" && (a.tags.starts_with("+ag") || a.tags == "+past.3pn"),
                     a.stem.chars().count(),
                     a.noun_is().is_none(),
                     a.pos == "pron",
@@ -394,7 +395,11 @@ mod tests {
             form("ತಮ್ಮ", "ತಾವು", Class::Fixed, "pron", "+gen"),
             Entry::new("ಬಂದವ", brother),
             form("ಬಂದ", "ಬರು", Class::VerbPast, "v", ""),
+            form("ಕಲಿತ", "ಕಲಿ", Class::VerbPast, "v", ""),
+            Entry::new("ಕಲಿತ", Class::Noun(Declension::Tree)),
         ]));
+        assert_eq!(a.stem("ಕಲಿತವು"), "ಕಲಿ");
+        assert_eq!(a.stem("ಕಲಿತವನ್ನು"), "ಕಲಿತ");
         assert_eq!(a.stem("ತಮ್ಮ"), "ತಾವು");
         assert_eq!(a.stem("ತಮ್ಮನಿಗೆ"), "ತಮ್ಮ");
         assert_eq!(a.stem("ಬಂದವರು"), "ಬರು");

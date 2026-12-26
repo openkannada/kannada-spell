@@ -578,8 +578,34 @@
 ದೊರೆಯುವಂತಾದದ್ದನ್ನು	Fx	ದೊರೆ	v	+sim|ಆಗು+v+vn.past+acc
 ಸಿಕ್ಕಿದಂತಾಯಿತೆಂದು	Fx	ಸಿಕ್ಕು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
 ಸಾಧಿಸಿದಂತಾಯಿತೆಂದು	Fx	ಸಾಧಿಸು	v	+sim|ಆಗು+v+past.3sn|ಎನ್ನು+v+cp
-ಹೊರಟಿದ್ದರಿಂದಾಗಿ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp
 ಹೊರಟಿದ್ದರಲ್ಲಿಯೇ	Fx	ಹೊರಡು	v	+cp|ಇರು+v+vn.past+loc+emph
-ಹೊರಟನಾದರೂ	Fx	ಹೊರಡು	v	+past.3sm|ಆಗು+v+conc
 ಹೆತ್ತವರೊಂದಿಗಿನ	Fx	ಹೆರು	v	+ag.past.3p+soc+gen
 ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲಾಗುತ್ತಿರುವ	Fx	ಅರ್ಥಮಾಡು	v	+cp|ಕೊಳ್ಳು+v+pass|ಆಗು+v+simul|ಇರು+v+rel.npst
+ದೇವರು	Np	ದೇವರು	n
+ದೇವರು	Nu	ದೇವರು	n
+ಇಬ್ಬರು	Np	ಇಬ್ಬರು	num
+ಮೂವರು	Np	ಮೂವರು	num
+ನಾಲ್ವರು	Np	ನಾಲ್ವರು	num
+ಐವರು	Np	ಐವರು	num
+ಪ್ರಕಾಶ	Aj	ಪ್ರಕಾಶ	adj
+ಪ್ರಕಾಶ	Na	ಪ್ರಕಾಶ	n
+ಪ್ರಕಾಶ	Nm	ಪ್ರಕಾಶ	n
+ತ್ರಿಣಯ	Nm	ತ್ರಿಣಯ	n
+ಉತ್ತರಾ	Nv	ಉತ್ತರಾ	n
+ದಸರಾ	Nv	ದಸರಾ	n
+ದಸರಾದ	Fx	ದಸರಾ	n	+gen
+ದಸರಾದಲ್ಲಿ	Px	ದಸರಾ	n	+loc
+ದಸರಾದಿಂದ	Fx	ದಸರಾ	n	+ins
+ದಸರಾಕ್ಕೆ	Fx	ದಸರಾ	n	+dat
+ದಸರಾದಂದು	Fx	ದಸರಾ	n	+day
+ದಸರಾದಂತಹ	Fx	ದಸರಾ	n	+like
+ದಸರಾದಂಥ	Fx	ದಸರಾ	n	+like
+ಅಂದರೇನು	Fx	ಅನ್ನು	v	+cond|ಏನು+pron
+ಜೀವ	Aj	ಜೀವ	adj
+ಜೀವ	Na	ಜೀವ	n
+ಜೀವ	Nm	ಜೀವ	n
+ಹೆಸರು	Nu	ಹೆಸರು	n
+ಹೆಸರು	Np	ಹೆಸರು	n
+ಯವರು	Np	ಅವರು	pron
+ಇತರೆಲ್ಲ	Px	ಇತರ	adj	|ಎಲ್ಲ+det
+ಇತರೇ	Fx	ಇತರೇ	adj

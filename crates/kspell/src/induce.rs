@@ -239,9 +239,29 @@ fn plausible_loan(stem: &str, class: Class, analyzer: &Analyzer, train: &Counts)
     train.get(stem) >= MIN_COUNT && !analyzer.accepts(&with_u)
 }
 
-/// Pieces of words that 3 or more forms happen to support: ನಿಂದ್ of ನಿಂದ, ವಡೋದ of ವಡೋದರಾ. No
+/// Pieces of words that 3 or more forms happen to support: ನಿಂದ್ of ನಿಂದ, ಹೆಸ of ಹೆಸರು. No
 /// ratio tells them from names such as ಗೋವಿಂದ್ beside ಗೋವಿಂದ. Listed without a final ್ or ು.
-const PIECES: &[&str] = &["ನಂತ", "ನಿಂದ", "ಯರ", "ರಿಂದ", "ವಡೋದ", "ವುಂಟ"];
+const PIECES: &[&str] = &[
+    "ಇತ",
+    "ಗೊಳಿಸಿದ",
+    "ನಂತ",
+    "ನಲ್ಲಿದ್ದ",
+    "ನಾಗಿದ್ದ",
+    "ನಿಂದ",
+    "ಯರ",
+    "ಯವ",
+    "ಯಾಗಿದ್ದ",
+    "ಯಾದ",
+    "ರಷ್ಟಿದ್ದ",
+    "ರಾಗಿದ್ದ",
+    "ರಾದ",
+    "ರಾದರ",
+    "ರಿಂದ",
+    "ವಡೋದ",
+    "ವುಂಟ",
+    "ಹೆಸ",
+    "ಹೆಸರ",
+];
 
 fn is_piece(stem: &str) -> bool {
     PIECES.contains(&stem.trim_end_matches([VIRAMA, 'ು']))
@@ -642,8 +662,27 @@ mod tests {
     #[test]
     fn listed_pieces_of_words_are_not_stems() {
         let analyzer = Analyzer::new(Lexicon::from_entries([]));
-        for (piece, name) in [("ನಿಂದ್", "ಗಿಂದ್"), ("ವಡೋದ", "ಗಡೋದ")]
-        {
+        for (piece, name) in [
+            ("ಇತ", "ಗಿತ"),
+            ("ಗೊಳಿಸಿದ", "ಗಾಳಿಸಿದ"),
+            ("ನಂತ್", "ಗಂತ್"),
+            ("ನಲ್ಲಿದ್ದ", "ಗಲ್ಲಿದ್ದ"),
+            ("ನಾಗಿದ್ದ", "ಗಾಗಿದ್ದ"),
+            ("ನಿಂದ್", "ಗಿಂದ್"),
+            ("ಯರ್", "ಗರ್"),
+            ("ಯವ", "ಗವ"),
+            ("ಯಾಗಿದ್ದ", "ಗಾಗಿದ್ದ"),
+            ("ಯಾದ", "ಗಾದ"),
+            ("ರಷ್ಟಿದ್ದ", "ಗಷ್ಟಿದ್ದ"),
+            ("ರಾಗಿದ್ದ", "ಗಾಗಿದ್ದ"),
+            ("ರಾದ", "ಗಾದ"),
+            ("ರಾದರ್", "ಗಾದರ್"),
+            ("ರಿಂದ್", "ಗಿಂದ್"),
+            ("ವಡೋದ", "ಗಡೋದ"),
+            ("ವುಂಟ್", "ಗುಂಟ್"),
+            ("ಹೆಸ", "ಗೆಸ"),
+            ("ಹೆಸರ", "ಗೆಸರ"),
+        ] {
             let learned = |stem: &str| {
                 let forms = ["", "ನ", "ನಲ್ಲಿ", "ನಿಂದ"].map(|end| format!("{stem}{end}"));
                 let train = counts(&forms.each_ref().map(|form| (form.as_str(), 9)));

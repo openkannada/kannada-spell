@@ -49,6 +49,7 @@ The lemma is the dictionary form: the nominative singular for nouns, the root (t
 | `sim` | "like", "as" | ಮರದಂತೆ |
 | `like` | "such as" | ಮರದಂತಹ |
 | `extent` | "as much as" | ಮರದಷ್ಟು |
+| `day` | "on the day of" | ದಸರಾದಂದು |
 | `term` | "up to" | ಮರದವರೆಗೆ |
 | `toward` | "toward" | ಮರದತ್ತ |
 | `through` | "throughout" | ದೇಶದಾದ್ಯಂತ |
