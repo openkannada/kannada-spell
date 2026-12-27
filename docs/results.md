@@ -43,7 +43,7 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 | Packaged, `kn_IN` with both add-ons (this project) | 90.2% | 91.7% | 4.0% | 3.5% |
 | `kn_IN` alone (this project) | 72.5% | 63.4% | 3.9% | 3.3% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.1% | 0.1% |
-| [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
+| [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.7% |
 
 The earlier dictionaries are mostly plain word lists. They accept almost no misspellings because they accept few inflected forms at all: 6 in 10 frequent words are flagged as errors by the 2009 dictionary.
 
