@@ -280,13 +280,17 @@ const FUSED_MODAL_PREDICATES: &[(&str, &str)] = &[
     ("ಎಂಬುದನ್ನು", "|ಎನ್ನು+v+vn+acc"),
 ];
 
-/// What a fused auxiliary's ಉವುದು takes: ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಮಾಡಿರುವುದಲ್ಲದೆ.
+/// What a fused auxiliary's ಉವುದು and ಉದು take: ಮಾಡಿಕೊಳ್ಳುವುದಾಗಿ, ಮಾಡಿರುವುದಲ್ಲದೆ, ಮುಖ್ಯವಾದುದಲ್ಲ.
 const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
     ("ಆಗಿ", "|ಆಗು+v+cp"),
     ("ಆಗಿಯೂ", "|ಆಗು+v+cp+also"),
+    ("ಆದರೆ", "|ಆಗು+v+cond"),
     ("ಆಗಿದೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಅಲ್ಲ", "|ಅಲ್ಲ+v+neg"),
     ("ಅಲ್ಲದೆ", "|ಅಲ್ಲ+v+neg.cp"),
     ("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"),
+    ("ಉಂಟು", "|ಉಂಟು+v"),
+    ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
     ("ಎಂದು", "|ಎನ್ನು+v+cp"),
     ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
 ];
@@ -385,11 +389,17 @@ pub const IRREGULAR_VERBS: &[IrregularVerb] = &[
             ("ಇಲ್ಲದಂತೆ", "+rel.neg+sim"),
             ("ಇಲ್ಲದೆ", "+neg.cp"),
             ("ಇಲ್ಲದೇ", "+neg.cp"),
+            ("ಇಲ್ಲದೆಯೂ", "+neg.cp+also"),
+            ("ಇಲ್ಲದೆಯೇ", "+neg.cp+emph"),
             ("ಇಲ್ಲದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
             ("ಇಲ್ಲದಿದ್ದರೂ", "+neg.cp|ಇರು+v+conc"),
+            ("ಇಲ್ಲದಿದ್ದಲ್ಲಿ", "+neg.cp|ಇರು+v+cond.loc"),
             ("ಇಲ್ಲದಿದ್ದಾಗ", "+neg.cp|ಇರು+v+when"),
+            ("ಇಲ್ಲದಿದ್ದ", "+neg.cp|ಇರು+v+rel.past"),
             ("ಇಲ್ಲದಿರುವ", "+neg.cp|ಇರು+v+rel.npst"),
+            ("ಇಲ್ಲದಿರಬಹುದು", "+neg.cp|ಇರು+v+perm"),
             ("ಇಲ್ಲದಿರುವುದು", "+neg.cp|ಇರು+v+vn"),
+            ("ಇಲ್ಲದಿರುವುದರಿಂದ", "+neg.cp|ಇರು+v+vn+ins"),
             // The cases of ಇದ್ದು: ಮಾಡಿದ್ದು is "what they did", ಮಾಡಿದ್ದರಿಂದ "because they did".
             ("ಇದ್ದನ್ನು", "+vn.past+acc"),
             ("ಇದ್ದಕ್ಕೆ", "+vn.past+dat"),
@@ -660,8 +670,14 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
                     forms.extend(noun.then("ಏನು", "|ಏನು+pron"));
                     forms.extend(noun.then("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"));
                 }
-            } else if depth != Depth::Quoted && *tags == "+vn" {
+            } else if depth != Depth::Quoted && matches!(*tags, "+vn" | "+vn.past") {
                 forms.extend(extend(std::slice::from_ref(&noun), FUSED_VN_PREDICATES));
+            }
+            if depth == Depth::Full
+                && let Some(suffix) = declension.plural_suffix()
+            {
+                let plurals = noun.then(suffix, "+pl");
+                forms.extend(plurals.iter().flat_map(|p| cases(p, Declension::Plural)));
             }
             forms.extend(cases(&noun, *declension));
         }
@@ -688,6 +704,13 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
                 ..negative.clone()
             };
             forms.extend(elided.compose("ಇರು", fused_existential()));
+        }
+        if depth == Depth::Full {
+            let glided = Form {
+                next: Junction::Glide,
+                ..negative.clone()
+            };
+            forms.extend(extend(&[glided], CLITICS));
         }
         forms.push(negative);
     }
@@ -967,6 +990,8 @@ mod tests {
             ("ಮಾಡಲು", "+inf"),
             ("ಮಾಡಬೇಕು", "+deb"),
             ("ಮಾಡದೆ", "+neg.cp"),
+            ("ಮಾಡದೆಯೂ", "+neg.cp+also"),
+            ("ಮಾಡದೆಯೇ", "+neg.cp+emph"),
             ("ಮಾಡುವ", "+rel.npst"),
             ("ಮಾಡುವುದನ್ನು", "+vn+acc"),
             ("ಮಾಡುವುದರಿಂದ", "+vn+ins"),
@@ -1130,6 +1155,8 @@ mod tests {
         for (text, tags) in [
             ("ಮಾಡುವಿಕೆ", "+vn.act"),
             ("ಮಾಡುವಿಕೆಯನ್ನು", "+vn.act+acc"),
+            ("ಮಾಡುವಿಕೆಗಳು", "+vn.act+pl"),
+            ("ಮಾಡುವಿಕೆಗಳನ್ನು", "+vn.act+pl+acc"),
             ("ಮಾಡಿದ್ದರಿಂದ", "+cp|ಇರು+v+vn.past+ins"),
             ("ಮಾಡಿದ್ದರಿಂದಾಗಿ", "+cp|ಇರು+v+vn.past+ins|ಆಗು+v+cp"),
             ("ಮಾಡಿದ್ದರ", "+cp|ಇರು+v+vn.past+gen"),
@@ -1151,6 +1178,9 @@ mod tests {
             ("ಇಲ್ಲದಂತೆ", "+rel.neg+sim"),
             ("ಇಲ್ಲದೆ", "+neg.cp"),
             ("ಇಲ್ಲದೇ", "+neg.cp"),
+            ("ಇಲ್ಲದೆಯೂ", "+neg.cp+also"),
+            ("ಇಲ್ಲದಿದ್ದಲ್ಲಿ", "+neg.cp|ಇರು+v+cond.loc"),
+            ("ಇಲ್ಲದಿರುವುದರಿಂದ", "+neg.cp|ಇರು+v+vn+ins"),
             ("ಇಲ್ಲದಿದ್ದರೆ", "+neg.cp|ಇರು+v+cond"),
             ("ಇಲ್ಲದಿದ್ದರೂ", "+neg.cp|ಇರು+v+conc"),
             ("ಇಲ್ಲದಿದ್ದಾಗ", "+neg.cp|ಇರು+v+when"),

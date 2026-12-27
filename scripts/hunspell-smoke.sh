@@ -6,7 +6,7 @@ set -eu
 # Usage: hunspell-smoke.sh [dictionary] [core|government]. With "core", skip names and loanwords that Alar
 # lacks; with "government", also check words of government writing.
 dict="${1:-dict/kn_IN}"
-good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್ ಮಾನ್ಯರೇ"
+good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್ ಮಾನ್ಯರೇ ಶಾಸನವೊಂದರಿಂದ ವ್ಯತ್ಯಾಸವೇನೂ ಸಂಬಂಧವಿರುವುದನ್ನು ಇಲ್ಲದೆಯೂ"
 if [ "${2:-}" != "core" ]; then
   good="$good ಬೆಂಗಳೂರಿನಲ್ಲಿ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ"
 fi

@@ -19,10 +19,10 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 
 | Measure | Packaged, `kn_IN` with both add-ons | `kn_IN` alone |
 | --- | --- | --- |
-| Held-out tokens accepted | 90.1% | 72.4% |
+| Held-out tokens accepted | 90.2% | 72.4% |
 | Held-out word types seen 5 or more times, accepted | 91.7% | 63.4% |
-| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 4.1% | 4.0% |
-| Typing slips accepted, of 5,000 | 3.6% | 3.4% |
+| Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 4.2% | 4.1% |
+| Typing slips accepted, of 5,000 | 3.5% | 3.3% |
 | Confusions: intended word suggested first, in top 5, of 2,000 | 82.5%, 97.4% | 84.0%, 97.6% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% |
 
@@ -40,8 +40,8 @@ The same held-out words and misspellings, checked with Hunspell 1.7.6:
 
 | Dictionary | Tokens accepted | Types seen 5+ times accepted | Confusions accepted | Typing slips accepted |
 | --- | --- | --- | --- | --- |
-| Packaged, `kn_IN` with both add-ons (this project) | 90.1% | 91.7% | 4.1% | 3.6% |
-| `kn_IN` alone (this project) | 72.4% | 63.4% | 4.0% | 3.4% |
+| Packaged, `kn_IN` with both add-ons (this project) | 90.2% | 91.7% | 4.2% | 3.5% |
+| `kn_IN` alone (this project) | 72.4% | 63.4% | 4.1% | 3.3% |
 | Fedora `hunspell-kn` 1.0.3 (2009) | 65.7% | 40.0% | 0.2% | 0.1% |
 | [kn-hunspell](https://github.com/mgharish/kn-hunspell) (2013) | 49.4% | 30.1% | 0.1% | 0.5% |
 
@@ -87,12 +87,12 @@ The sets sample 300 and 200 words. The annotation marks 8 and 4 of them as not w
 | Development, 292 words (`data/gold/analyses.tsv`) | packaged | 74.3% | 75.2% | 74.4% / 75.7% | 92.8% |
 | Development | `kn_IN` alone | 85.1% | 68.2% | 85.6% / 68.4% | 92.5% |
 | Test, 196 words (`data/gold/analyses-test.tsv`), first scoring | packaged | 64.7% | 71.7% | 67.3% / 71.5% | 88.3% |
-| Test, current | packaged | 68.3% | 73.1% | 69.1% / 73.4% | 91.8% |
-| Test, current | `kn_IN` alone | 75.6% | 64.2% | 76.3% / 63.8% | 89.8% |
+| Test, current | packaged | 68.7% | 73.6% | 69.5% / 73.9% | 92.3% |
+| Test, current | `kn_IN` alone | 75.7% | 64.6% | 76.4% / 64.3% | 90.3% |
 
 The development set was used to find and fix gaps. The test set was not looked at until its first scoring, which is the held-out measure. That first scoring used an earlier version of the scorer, which did not count accepted non-words and cut lemma and part of speech in the wrong place. After it, 3 changes came from the test set: 2 bugs it exposed (Old Kannada words given a loanword declension, adjectives taking every form of the copula) and the ಪಡು passive (ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿತು), which appears only in the test set. The current rows reflect those changes, so they are not a clean held-out number.
 
-The stem column uses the guesser for words the dictionary does not know; the other columns do not. `kn_IN` alone gives more precise readings but analyzes fewer words: 139 of the 196 test words, against 184 with both lists. With both lists the analyzer accepts 2 of the 4 test-set non-words (the stray suffix ನಷ್ಟು and ಕಿ from ಕಿ.ಮೀ.), because both occur often enough in Wikipedia to be induced.
+The stem column uses the guesser for words the dictionary does not know; the other columns do not. `kn_IN` alone gives more precise readings but analyzes fewer words: 140 of the 196 test words, against 184 with both lists. With both lists the analyzer accepts 2 of the 4 test-set non-words (the stray suffix ನಷ್ಟು and ಕಿ from ಕಿ.ಮೀ.), because both occur often enough in Wikipedia to be induced.
 
 Most remaining differences are parts of speech: Alar lists many adjectives as nouns too, and names induced from Wikipedia have no part of speech (`x`) where the gold says noun. The rest are missing names and compounds, and a few constructions the paradigms lack, such as the postposition ಅಡಿ ("under").
 
@@ -102,7 +102,7 @@ Measured with `kspell phonetic-eval`:
 
 | Measure | Narrow | Medium | Broad |
 | --- | --- | --- | --- |
-| Confusion misspellings that keep the intended word's key, of 5,000 | 57.3% | 95.0% | 95.9% |
+| Confusion misspellings that keep the intended word's key, of 5,000 | 56.9% | 94.8% | 95.8% |
 | Typing slips that keep the key, of 5,000 | 5.2% | 5.3% | 84.1% |
 | Other dictionary stems sharing a stem's key, mean (135,396 stems) | 0.22 | 0.40 | 9.8 |
 | Informal Latin spellings with the Kannada word's key, of 60 (`informal.tsv`) | | 96.7% | 98.3% |
