@@ -1352,11 +1352,15 @@ mod tests {
                 "{text} {tags}"
             );
         }
-        let tree = noun_forms("ಮರ", Declension::Tree);
-        assert!(!tree.iter().any(|f| f.text == "ಮರವನ್ನುಂಟುಮಾಡಬಹುದೆಂದು"));
         let forms = noun_forms("ಮರ", Declension::Tree);
-        for wrong in ["ಮರವೊಂದುನಿಂದ", "ಮರವೊಂದವನ್ನು", "ಮರಗಳೊಂದರಿಂದ", "ಮರವೇನುಗಳು", "ಮರವೊಬ್ಬನಿಗೆ"]
-        {
+        for wrong in [
+            "ಮರವೊಂದುನಿಂದ",
+            "ಮರವೊಂದವನ್ನು",
+            "ಮರಗಳೊಂದರಿಂದ",
+            "ಮರವೇನುಗಳು",
+            "ಮರವೊಬ್ಬನಿಗೆ",
+            "ಮರವನ್ನುಂಟುಮಾಡಬಹುದೆಂದು",
+        ] {
             assert!(!forms.iter().any(|f| f.text == wrong), "{wrong}");
         }
     }
