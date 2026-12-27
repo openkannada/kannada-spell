@@ -50,8 +50,9 @@ Hunspell and `kspell analyze` accept exactly the same words: they agree on all 3
 ## Install
 
 - **Hunspell:** `hunspell -d dict/kn_IN,dict/kn_IN-wikipedia,dict/kn_IN-government` is what the packages carry. Use `dict/kn_IN` alone for a word list under the ODbL only.
-- **LibreOffice:** build the `.oxt` with `scripts/package.sh`, install it with Tools > Extension Manager > Add, restart, and set the text language to Kannada (India).
-- **Firefox:** `scripts/package.sh` also builds the `.xpi`. Until it is listed on addons.mozilla.org, load it from about:debugging > This Firefox > Load Temporary Add-on.
+- **LibreOffice:** download the `.oxt` from the [latest release](https://github.com/openkannada/kannada-spell/releases/latest), add it with Tools > Extensions > Add, and restart LibreOffice. In Tools > Options > Languages and Locales > General, turn on Complex text layout and choose Kannada. For a document you already have, select the text and choose Kannada in Tools > Language > For Selection.
+- **Firefox:** Firefox only installs add-ons that Mozilla has signed. Until this one is on addons.mozilla.org, download the `.xpi` from the same release and load it from about:debugging > This Firefox > Load Temporary Add-on. It stays until you close Firefox.
+- **From source:** `scripts/package.sh` builds both packages into `dist/`.
 
 ## Analyzer, stemmer and sound-alike keys
 
