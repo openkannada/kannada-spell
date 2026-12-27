@@ -8,7 +8,7 @@ use std::sync::OnceLock;
 use crate::form::{Form, extend};
 use crate::sandhi::Junction;
 use crate::script::VIRAMA;
-use crate::verb::{copula, existential, quotative};
+use crate::verb::{copula, existential, quotative, regular_forms};
 
 /// How a noun stem takes case endings. Each declension is named after an example.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
@@ -348,6 +348,7 @@ const FUSED_TAGS: &[&str] = &[
     "+vn.past|ಎನ್ನು+v+cond",
     "+vn.past|ಆಗು+v+cp|ಇರು+v+pres.3sn",
     "+perm|ಆಗು+v+rel.past",
+    "+perm|ಆಗು+v+conc",
     "+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn",
     "+perm|ಎನ್ನು+v+cp",
     "+perm|ಎನ್ನು+v+rel.npst",
@@ -358,6 +359,25 @@ const FUSED_TAGS: &[&str] = &[
     "+ag.past.3p+dat",
     "+ag.past.3p+gen",
     "+ag.past.3p+loc",
+    "+ag.past.3pn+also",
+    "+ag.past.3pn+emph",
+    "+ag.past.3pn+acc",
+    "+ag.past.3pn+acc+also",
+    "+ag.past.3pn+dat",
+    "+ag.past.3pn+dat+comp",
+    "+ag.past.3pn|ಎನ್ನು+v+cond",
+    "+ag.past.3pn+pl",
+    "+ag.past.3pn+pl+acc",
+    "+ag.past.3pn+pl+dat",
+    "+ag.past.3pn+pl+ins",
+    "+ag.past.3pn+pl+gen",
+    "+ag.past.3pn+pl+loc",
+    "+ag.past.3pn+pl|ಎನ್ನು+v+cp",
+    "+ag.past.3pn+pl|ಎನ್ನು+v+cond",
+    "+ag.past.3pn+pl|ಅಲ್ಲ+v+neg",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+pres.3pn",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+cp",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+past.3pn",
 ];
 
 /// The forms of ಇರು that writers join to a nominal and a participle: ಮುಖ್ಯವಾಗಿದೆ, ಮುಖ್ಯವಾಗಿರಬಹುದು,
@@ -454,7 +474,6 @@ const FUSED_QUOTATIVE_TAGS: &[&str] = &[
     "+when",
     "+sim",
     "+inf",
-    "+neg",
     "+neg.cp",
     "+vn",
     "+vn+acc",
@@ -478,6 +497,17 @@ fn fused(
     keep: fn(&str) -> bool,
 ) -> &'static [Form] {
     cell.get_or_init(|| all().iter().filter(|f| keep(&f.tags)).cloned().collect())
+}
+
+/// The forms of ಉಂಟುಮಾಡು, "cause", that writers join to an accusative: ಹಾನಿಯನ್ನುಂಟುಮಾಡಿದರೆ.
+fn causative() -> &'static [Form] {
+    static ALL: OnceLock<Vec<Form>> = OnceLock::new();
+    static CAUSATIVE: OnceLock<Vec<Form>> = OnceLock::new();
+    fused(
+        &CAUSATIVE,
+        || ALL.get_or_init(|| regular_forms("ಉಂಟುಮಾಡು")),
+        |tags| fuses(tags) && !tags.contains("|ಎನ್ನು"),
+    )
 }
 
 pub(crate) fn fused_existential() -> &'static [Form] {
@@ -526,6 +556,7 @@ const BARE_EXISTENTIAL_TAGS: &[&str] = &[
     "+perm|ಎನ್ನು+v+cp",
     "+deb",
     "+deb|ಆಗು+v+npst.3sn",
+    "+deb|ಆಗು+v+past.3sn",
     "+deb|ಎನ್ನು+v+cp",
     "+deb|ಎನ್ನು+v+rel.npst",
     "+vn",
@@ -609,22 +640,6 @@ const AFTER_ACCUSATIVE: &[(&str, &str)] = &[
     ("ಒಳಗೊಂಡಿರುವ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+rel.npst"),
     ("ಒಳಗೊಂಡಿರುತ್ತದೆ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+npst.3sn"),
     ("ಏನೂ", "|ಏನು+pron+also"),
-    ("ಉಂಟುಮಾಡಿ", "|ಉಂಟುಮಾಡು+v+cp"),
-    ("ಉಂಟುಮಾಡಿತು", "|ಉಂಟುಮಾಡು+v+past.3sn"),
-    ("ಉಂಟುಮಾಡುತ್ತದೆ", "|ಉಂಟುಮಾಡು+v+npst.3sn"),
-    ("ಉಂಟುಮಾಡುತ್ತವೆ", "|ಉಂಟುಮಾಡು+v+npst.3pn"),
-    ("ಉಂಟುಮಾಡುವ", "|ಉಂಟುಮಾಡು+v+rel.npst"),
-    ("ಉಂಟುಮಾಡಬಹುದು", "|ಉಂಟುಮಾಡು+v+perm"),
-    ("ಉಂಟುಮಾಡಲು", "|ಉಂಟುಮಾಡು+v+inf"),
-    ("ಉಂಟುಮಾಡಿದ", "|ಉಂಟುಮಾಡು+v+rel.past"),
-    ("ಉಂಟುಮಾಡಿದವು", "|ಉಂಟುಮಾಡು+v+past.3pn"),
-    ("ಉಂಟುಮಾಡಿದೆ", "|ಉಂಟುಮಾಡು+v+cp|ಇರು+v+pres.3sn"),
-    ("ಉಂಟುಮಾಡಿವೆ", "|ಉಂಟುಮಾಡು+v+cp|ಇರು+v+pres.3pn"),
-    ("ಉಂಟುಮಾಡುತ್ತಿದೆ", "|ಉಂಟುಮಾಡು+v+simul|ಇರು+v+pres.3sn"),
-    ("ಉಂಟುಮಾಡುವುದು", "|ಉಂಟುಮಾಡು+v+vn"),
-    ("ಉಂಟುಮಾಡುವುದಿಲ್ಲ", "|ಉಂಟುಮಾಡು+v+npst.neg"),
-    ("ಉಂಟುಮಾಡಲಿಲ್ಲ", "|ಉಂಟುಮಾಡು+v+past.neg"),
-    ("ಉಂಟುಮಾಡುವಂತೆ", "|ಉಂಟುಮಾಡು+v+sim"),
 ];
 const AFTER_DATIVE: &[(&str, &str)] = &[
     ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
@@ -661,6 +676,8 @@ const AFTER_MAN: &[(&str, &str)] = &[
     ("ಒಬ್ಬನಿಗೆ", "|ಒಬ್ಬ+pron+dat"),
     ("ಒಬ್ಬನ", "|ಒಬ್ಬ+pron+gen"),
     ("ಒಬ್ಬನಿಂದ", "|ಒಬ್ಬ+pron+ins"),
+    ("ಒಬ್ಬನೂ", "|ಒಬ್ಬ+pron+also"),
+    ("ಒಬ್ಬನೇ", "|ಒಬ್ಬ+pron+emph"),
 ];
 const AFTER_PEOPLE: &[(&str, &str)] = &[
     ("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"),
@@ -668,6 +685,8 @@ const AFTER_PEOPLE: &[(&str, &str)] = &[
     ("ಒಬ್ಬರಿಗೆ", "|ಒಬ್ಬರು+pron+dat"),
     ("ಒಬ್ಬರ", "|ಒಬ್ಬರು+pron+gen"),
     ("ಒಬ್ಬರಿಂದ", "|ಒಬ್ಬರು+pron+ins"),
+    ("ಒಬ್ಬರೂ", "|ಒಬ್ಬರು+pron+also"),
+    ("ಒಬ್ಬರೇ", "|ಒಬ್ಬರು+pron+emph"),
 ];
 /// These replace the genitive's tag, as the other endings on the oblique stem do.
 const AFTER_GENITIVE: &[(&str, &str)] = &[
@@ -751,18 +770,21 @@ pub(crate) fn after_similes(forms: &[Form]) -> Vec<Form> {
 
 /// The words written joined to a noun: ವ್ಯವಸ್ಥೆಯೊಂದು, ಅಂಶವುಳ್ಳ, ನಗರದತ್ತ, ಅವುಗಳಲ್ಲೊಂದು.
 fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec<Form> {
-    let after_case = |case: &str, endings| {
-        let hosts: Vec<Form> = host_cases
+    let in_case = |case: &str| -> Vec<Form> {
+        host_cases
             .iter()
             .filter(|f| f.tags.strip_prefix(host.tags.as_str()) == Some(case))
             .map(|f| Form {
                 next: Junction::Elide,
                 ..f.clone()
             })
-            .collect();
-        extend(&hosts, endings)
+            .collect()
     };
+    let after_case = |case: &str, endings| extend(&in_case(case), endings);
     let mut forms = after_case("+acc", AFTER_ACCUSATIVE);
+    for accusative in in_case("+acc") {
+        forms.extend(accusative.compose("ಉಂಟುಮಾಡು", causative()));
+    }
     forms.extend(after_case("+dat", AFTER_DATIVE));
     forms.extend(after_case("+loc", AFTER_LOCATIVE));
     forms.extend(after_similes(host_cases));
@@ -867,6 +889,28 @@ pub fn noun_forms(stem: &str, declension: Declension) -> Vec<Form> {
     }
     forms
 }
+
+/// Each table of endings and how many lines it has, for the test that reads `joined-words.tsv`.
+#[cfg(test)]
+pub(crate) const TABLES: &[(&str, usize)] = &[
+    ("OBLIQUE_ENDINGS", OBLIQUE_ENDINGS.len()),
+    ("DATIVE_ENDINGS", DATIVE_ENDINGS.len()),
+    ("CLITICS", CLITICS.len()),
+    ("NEGATIVE_COPULA", NEGATIVE_COPULA.len()),
+    ("FUSED_TAGS", FUSED_TAGS.len()),
+    ("FUSED_EXISTENTIAL_TAGS", FUSED_EXISTENTIAL_TAGS.len()),
+    ("FUSED_QUOTATIVE_TAGS", FUSED_QUOTATIVE_TAGS.len()),
+    ("BARE_EXISTENTIAL_TAGS", BARE_EXISTENTIAL_TAGS.len()),
+    ("AFTER_NOMINATIVE", AFTER_NOMINATIVE.len()),
+    ("AFTER_SINGULAR", AFTER_SINGULAR.len()),
+    ("AFTER_ACCUSATIVE", AFTER_ACCUSATIVE.len()),
+    ("AFTER_DATIVE", AFTER_DATIVE.len()),
+    ("AFTER_LOCATIVE", AFTER_LOCATIVE.len()),
+    ("AFTER_MAN", AFTER_MAN.len()),
+    ("AFTER_PEOPLE", AFTER_PEOPLE.len()),
+    ("AFTER_GENITIVE", AFTER_GENITIVE.len()),
+    ("AFTER_SIMILE", AFTER_SIMILE.len()),
+];
 
 #[cfg(test)]
 mod tests {
@@ -1263,6 +1307,24 @@ mod tests {
                 "|ಆಗು+v+cp|ಇರು+v+vn+dat",
             ),
             ("ಮರ", Declension::Tree, "ಮರವಿರುವುದನ್ನು", "|ಇರು+v+vn+acc"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡದೆ",
+                "+acc|ಉಂಟುಮಾಡು+v+neg.cp",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡಿದರೆ",
+                "+acc|ಉಂಟುಮಾಡು+v+cond",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡುತ್ತಿರುವ",
+                "+acc|ಉಂಟುಮಾಡು+v+simul|ಇರು+v+rel.npst",
+            ),
             ("ಮರ", Declension::Tree, "ಮರವಿಲ್ಲದೆಯೇ", "|ಇರು+v+neg.cp+emph"),
             ("ಮರ", Declension::Tree, "ಮರವಿಲ್ಲದೆಯೂ", "|ಇರು+v+neg.cp+also"),
             (

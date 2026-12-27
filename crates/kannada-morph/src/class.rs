@@ -265,6 +265,10 @@ fn particle_forms(stem: &str) -> Vec<Form> {
 fn question_forms(stem: &str) -> Vec<Form> {
     let host = Form::stem(stem, Junction::Elide);
     let mut forms = particle_forms(stem);
+    // Other adverbs do not take these, or ಮಧ್ಯೂ would be accepted for ಮಧ್ಯೆಯೂ.
+    if stem.ends_with('ೆ') {
+        forms.extend(extend(std::slice::from_ref(&host), CLITICS));
+    }
     forms.extend(host.compose("ಇರು", fused_existential()));
     if !stem.ends_with('ಿ') {
         forms.extend(copular_predicates(&host));
@@ -310,6 +314,42 @@ mod tests {
         assert!(!Final::Doubled('ಸ').matches("ಬ್ಯಾಂಕ್"));
         assert!(!Final::Doubled('ಸ').matches("ಬಸ"));
         assert!(Class::Noun(Declension::LoanDoubled).accepts("ಬಸ್"));
+    }
+
+    /// `joined-words.tsv` has 1 example of every line of every table, so a line that is lost or
+    /// changed fails here.
+    #[test]
+    fn every_table_line_gives_its_example() {
+        let rows: Vec<Vec<&str>> = include_str!("../joined-words.tsv")
+            .lines()
+            .filter(|line| !line.starts_with('#'))
+            .map(|line| line.split('\t').collect())
+            .collect();
+        for &(table, lines) in crate::noun::TABLES.iter().chain(crate::verb::TABLES) {
+            let examples = rows.iter().filter(|row| row[0] == table);
+            let mut words = std::collections::HashMap::new();
+            for row in examples.clone() {
+                let (stem, flag, text, tags) = (row[1], row[2], row[3], row[4]);
+                let forms = words
+                    .entry((stem, flag))
+                    .or_insert_with(|| Class::from_flag(flag).unwrap().forms(stem));
+                assert!(
+                    forms.iter().any(|f| f.text == text && f.tags == tags),
+                    "{table}: {text} {tags}"
+                );
+            }
+            assert_eq!(examples.count(), lines, "{table}");
+        }
+    }
+
+    #[test]
+    fn words_of_manner_take_a_short_also_and_emphasis() {
+        let has =
+            |class: Class, stem: &str, word: &str| class.forms(stem).iter().any(|f| f.text == word);
+        assert!(has(Class::Question, "ಹೀಗೆ", "ಹೀಗೇ"));
+        assert!(has(Class::Question, "ಹಾಗೆ", "ಹಾಗೇ"));
+        assert!(has(Class::Question, "ಹಾಗೆ", "ಹಾಗೂ"));
+        assert!(!has(Class::Particle, "ಮಧ್ಯೆ", "ಮಧ್ಯೂ"));
     }
 
     #[test]

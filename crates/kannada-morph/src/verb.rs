@@ -148,7 +148,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Either,
         quote: Joins::Either,
         hearsay: Joins::Either,
-        joined_word: Joins::Elided,
+        joined_word: Joins::Either,
     },
     ClauseEnd {
         tags: &["pres.3sn", "pres.3pn", "neg", "npst.neg", "past.neg"],
@@ -157,7 +157,7 @@ const CLAUSE_ENDS: &[ClauseEnd] = &[
         doubt: Joins::Glided,
         quote: Joins::Glided,
         hearsay: Joins::Glided,
-        joined_word: Joins::No,
+        joined_word: Joins::Glided,
     },
     ClauseEnd {
         tags: &["npst.2p", "pres.2p", "past.2p", "abil.2p"],
@@ -250,6 +250,32 @@ const PAST_NOUNS: &[(&str, &str, Declension)] = &[
     ("ಅವನು", "+ag.past.3sm", Declension::Plural),
     ("ಅವಳು", "+ag.past.3sf", Declension::Plural),
     ("ಅವರು", "+ag.past.3p", Declension::Plural),
+    ("ಅವುಗಳು", "+ag.past.3pn+pl", Declension::Plural),
+    ("ಉವುಗಳು", "+ag.past.3pn+pl", Declension::Plural),
+];
+
+/// "Those that" do or did: ಮಾಡುವವು, ಉಳಿದವಕ್ಕಿಂತ, ಇರುವಂಥವು.
+const THOSE: &[(&str, &str)] = &[
+    ("ಅವು", ""),
+    ("ಅವೂ", "+also"),
+    ("ಅವೇ", "+emph"),
+    ("ಅವನ್ನು", "+acc"),
+    ("ಅವಕ್ಕೆ", "+dat"),
+    ("ಅವಕ್ಕಿಂತ", "+dat+comp"),
+    ("ಅವನ್ನೂ", "+acc+also"),
+    ("ಅವೆಂದರೆ", "|ಎನ್ನು+v+cond"),
+    ("ಅವೆಂದು", "|ಎನ್ನು+v+cp"),
+    ("ಅವಲ್ಲ", "|ಅಲ್ಲ+v+neg"),
+    ("ಅವಾಗಿವೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಅವಾಗಿದ್ದವು", "|ಆಗು+v+cp|ಇರು+v+past.3pn"),
+];
+/// The older spelling, after a past only: ಮುಖ್ಯವಾದುವನ್ನು.
+const THOSE_OLDER: &[(&str, &str)] = &[
+    ("ಉವೂ", "+also"),
+    ("ಉವೇ", "+emph"),
+    ("ಉವನ್ನು", "+acc"),
+    ("ಉವನ್ನೂ", "+acc+also"),
+    ("ಉವೆಂದರೆ", "|ಎನ್ನು+v+cond"),
 ];
 
 /// What a fused auxiliary's modal takes: ಯಶಸ್ವಿಯಾಗಬೇಕಾದರೆ, ಮಾಡಿಕೊಳ್ಳಬೇಕೆಂದು, ಮಾಡಿಕೊಳ್ಳಬಹುದಾದ.
@@ -293,6 +319,16 @@ const FUSED_VN_PREDICATES: &[(&str, &str)] = &[
     ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
     ("ಎಂದು", "|ಎನ್ನು+v+cp"),
     ("ಎಂದೂ", "|ಎನ್ನು+v+cp+also"),
+];
+
+/// What "those that did" take in a fused auxiliary: ಪ್ರಮುಖವಾದವುಗಳೆಂದರೆ, ಮುಖ್ಯವಾದವುಗಳಾಗಿವೆ.
+const FUSED_THOSE_PREDICATES: &[(&str, &str)] = &[
+    ("ಆಗಿವೆ", "|ಆಗು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಆಗಿದ್ದು", "|ಆಗು+v+cp|ಇರು+v+cp"),
+    ("ಆಗಿದ್ದವು", "|ಆಗು+v+cp|ಇರು+v+past.3pn"),
+    ("ಅಲ್ಲ", "|ಅಲ್ಲ+v+neg"),
+    ("ಎಂದರೆ", "|ಎನ್ನು+v+cond"),
+    ("ಎಂದು", "|ಎನ್ನು+v+cp"),
 ];
 
 /// The forms of ಆಗು in the passive of ಕೊಳ್ಳು and ಕೊಡು, as in ಮಾಡಿಕೊಳ್ಳಲಾಯಿತು and ಬಿಟ್ಟುಕೊಡಲಾಗಿದೆ.
@@ -670,8 +706,13 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
                     forms.extend(noun.then("ಏನು", "|ಏನು+pron"));
                     forms.extend(noun.then("ಅಲ್ಲದೇ", "|ಅಲ್ಲ+v+neg.cp"));
                 }
-            } else if depth != Depth::Quoted && matches!(*tags, "+vn" | "+vn.past") {
-                forms.extend(extend(std::slice::from_ref(&noun), FUSED_VN_PREDICATES));
+            } else if depth != Depth::Quoted {
+                let predicates = match *tags {
+                    "+vn" | "+vn.past" => FUSED_VN_PREDICATES,
+                    "+ag.past.3pn+pl" => FUSED_THOSE_PREDICATES,
+                    _ => &[],
+                };
+                forms.extend(extend(std::slice::from_ref(&noun), predicates));
             }
             if depth == Depth::Full
                 && let Some(suffix) = declension.plural_suffix()
@@ -682,6 +723,15 @@ fn nouns(host: &Form, nouns: &[(&str, &str, Declension)], depth: Depth) -> Vec<F
             forms.extend(cases(&noun, *declension));
         }
     }
+    forms
+}
+
+/// The forms of [`THOSE`] after a participle and after "such as". Without them, a past participle
+/// and ಅವು are "they did" (ಮಾಡಿದವು), a reading [`PAST_ENDINGS`] already gives.
+fn those(participle: &[Form], such: &[Form]) -> Vec<Form> {
+    let mut forms = extend(participle, THOSE);
+    forms.retain(|f| !f.tags.ends_with("+ag.past.3pn"));
+    forms.extend(extend(such, THOSE));
     forms
 }
 
@@ -715,6 +765,13 @@ fn root_forms(root: &str, depth: Depth) -> Vec<Form> {
         forms.push(negative);
     }
     forms.extend(nouns(&host, ROOT_NOUNS, depth));
+    if depth != Depth::Quoted {
+        let such = [("ಉವಂಥ್", "+like+ag.3pn"), ("ಉವಂತಹ್", "+like+ag.3pn")];
+        forms.extend(those(
+            &host.then("ಉವ್", "+ag.3pn"),
+            &extend(std::slice::from_ref(&host), &such),
+        ));
+    }
     for modal in extend(std::slice::from_ref(&host), MODALS) {
         if depth == Depth::Full {
             forms.extend(predicates(&modal));
@@ -763,6 +820,12 @@ fn past_forms(past: &str, depth: Depth) -> Vec<Form> {
         forms.push(host.clone().tagged("+past.3sm"));
     }
     forms.extend(nouns(&host, PAST_NOUNS, depth));
+    if depth != Depth::Quoted {
+        let participle = host.clone().tagged("+ag.past.3pn");
+        let such = [("ಅಂಥ್", "+like+ag.past.3pn"), ("ಅಂತಹ್", "+like+ag.past.3pn")];
+        forms.extend(extend(std::slice::from_ref(&participle), THOSE_OLDER));
+        forms.extend(those(&[participle], &extend(&[host], &such)));
+    }
     forms
 }
 
@@ -973,6 +1036,22 @@ fn prospective() -> &'static [Form] {
 }
 
 #[cfg(test)]
+pub(crate) const TABLES: &[(&str, usize)] = &[
+    ("ROOT_ENDINGS", ROOT_ENDINGS.len()),
+    ("MODALS", MODALS.len()),
+    ("JOINED_WORDS", JOINED_WORDS.len()),
+    ("PAST_ENDINGS", PAST_ENDINGS.len()),
+    ("ROOT_NOUNS", ROOT_NOUNS.len()),
+    ("PAST_NOUNS", PAST_NOUNS.len()),
+    ("THOSE", THOSE.len()),
+    ("THOSE_OLDER", THOSE_OLDER.len()),
+    ("FUSED_MODAL_PREDICATES", FUSED_MODAL_PREDICATES.len()),
+    ("FUSED_VN_PREDICATES", FUSED_VN_PREDICATES.len()),
+    ("FUSED_THOSE_PREDICATES", FUSED_THOSE_PREDICATES.len()),
+    ("FUSED_PASSIVE_TAGS", FUSED_PASSIVE_TAGS.len()),
+];
+
+#[cfg(test)]
 mod tests {
     use super::*;
 
@@ -1144,6 +1223,45 @@ mod tests {
             ("ಮಾಡುವಂತೆಯೇ", "+sim+emph"),
             ("ಮಾಡಿದಂತೆಯೇ", "+sim+emph"),
             ("ಮಾಡುವಲ್ಲಿನ", "+vn+loc+attr"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+    }
+
+    #[test]
+    fn those_that_do() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುವವು", "+ag.3pn"),
+            ("ಮಾಡುವವನ್ನು", "+ag.3pn+acc"),
+            ("ಮಾಡುವಂಥವು", "+like+ag.3pn"),
+            ("ಮಾಡುವಂತಹವು", "+like+ag.3pn"),
+            ("ಮಾಡಿದಂಥವು", "+like+ag.past.3pn"),
+            ("ಮಾಡಿದಂತಹವು", "+like+ag.past.3pn"),
+            ("ಮಾಡಿದವಕ್ಕಿಂತ", "+ag.past.3pn+dat+comp"),
+            ("ಮಾಡಿದುವನ್ನು", "+ag.past.3pn+acc"),
+            ("ಮಾಡಿದವುಗಳು", "+ag.past.3pn+pl"),
+            ("ಮಾಡಿದವುಗಳಲ್ಲಿ", "+ag.past.3pn+pl+loc"),
+            ("ಮಾಡಿದವುಗಳೆಂದರೆ", "+ag.past.3pn+pl|ಎನ್ನು+v+cond"),
+        ] {
+            assert!(has(&forms, text, tags), "{text} {tags}");
+        }
+        let did: Vec<&str> = forms
+            .iter()
+            .filter(|f| f.text == "ಮಾಡಿದವು")
+            .map(|f| f.tags.as_str())
+            .collect();
+        assert_eq!(did, ["+past.3pn"]);
+    }
+
+    #[test]
+    fn although_joins_the_present() {
+        let forms = regular_forms("ಮಾಡು");
+        for (text, tags) in [
+            ("ಮಾಡುತ್ತವೆಯಾದರೂ", "+npst.3pn|ಆಗು+v+conc"),
+            ("ಮಾಡುತ್ತವಾದರೂ", "+npst.3pn|ಆಗು+v+conc"),
+            ("ಮಾಡಿದೆಯಾದರೂ", "+cp|ಇರು+v+pres.3sn|ಆಗು+v+conc"),
+            ("ಮಾಡುವುದಿಲ್ಲವಾದರೂ", "+npst.neg|ಆಗು+v+conc"),
         ] {
             assert!(has(&forms, text, tags), "{text} {tags}");
         }

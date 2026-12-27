@@ -35,6 +35,7 @@ crates/kannada-morph/      the library
   lexicon.rs               stems with classes, lemmas and tags
   analyzer.rs              analysis, guessing and stemming by affix stripping
   hunspell.rs              writing and reading the .aff and .dic files
+  joined-words.tsv         1 example of every line of the joined-word tables, for a test
 crates/kannada-phonetic/   sound-alike keys at 3 levels, for Kannada script and Latin input
   vectors.tsv              test vectors for ports, rewritten by `kspell phonetic-vectors`
 crates/kspell/             the command-line tool

@@ -92,6 +92,7 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `vn.act` | the act of doing, a noun with cases | ಮಾಡುವಿಕೆ |
 | `rel.neg+sim` | "so as not to" | ಮಾಡದಂತೆ |
 | `ag.*`, `ag.past.*` | participle noun, "the one who does", "the one who did" | ಮಾಡುವವನು, ಮಾಡಿದವರು |
+| `ag.3pn`, `ag.past.3pn` | participle noun, "those that do", "those that did" | ಮಾಡುವವು, ಮಾಡಿದವುಗಳು |
 | `pass` | infinitive before the passive ಆಗು or ಪಡು | ಮಾಡಲಾಯಿತು, ಮಾಡಲ್ಪಟ್ಟಿತು |
 
 A verb that ends a clause can take 1 more ending:
