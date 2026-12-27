@@ -23,7 +23,7 @@ Measured with `kspell eval` and `kspell suggest`; `--dictionary dict/kn_IN,dict/
 | Held-out word types seen 5 or more times, accepted | 91.7% | 63.4% |
 | Confusion misspellings accepted (ದ for ಧ, ಿ for ೀ, ಳ for ಲ), of 5,000 | 4.1% | 4.0% |
 | Typing slips accepted, of 5,000 | 3.6% | 3.4% |
-| Confusions: intended word suggested first, in top 5, of 2,000 | 82.4%, 97.4% | 84.0%, 97.5% |
+| Confusions: intended word suggested first, in top 5, of 2,000 | 82.5%, 97.4% | 84.0%, 97.6% |
 | Typing slips: intended word suggested first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% |
 
 The LibreOffice and Firefox packages carry all 3 word lists, so the packaged column is what users get. `kn_IN` with `kn_IN-wikipedia` alone gives the same figures to the first decimal.

@@ -635,8 +635,6 @@ fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec
             forms.extend(extend(std::slice::from_ref(host), AFTER_NOMINATIVE));
             if host.text.ends_with("ರು") {
                 forms.extend(host.then("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"));
-                // People are addressed with ಎ: ಮಾನ್ಯರೆ, ಸ್ನೇಹಿತರೆ.
-                forms.extend(host.then("ಎ", "+voc"));
             }
         }
         _ => {
@@ -757,14 +755,10 @@ mod tests {
     }
 
     #[test]
-    fn people_are_addressed_with_a_short_e() {
-        let friend = noun_forms("ಸ್ನೇಹಿತ", Declension::Boy);
-        assert!(has(&friend, "ಸ್ನೇಹಿತರೆ", "+pl+voc"));
-        assert!(
-            !noun_forms("ಮರ", Declension::Tree)
-                .iter()
-                .any(|f| f.tags.ends_with("+voc"))
-        );
+    fn people_are_addressed_with_a_long_e() {
+        let respected = noun_forms("ಮಾನ್ಯ", Declension::Boy);
+        assert!(has(&respected, "ಮಾನ್ಯರೇ", "+pl+emph"));
+        assert!(!respected.iter().any(|f| f.text == "ಮಾನ್ಯರೆ"));
     }
 
     #[test]
