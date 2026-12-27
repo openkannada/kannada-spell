@@ -2,7 +2,7 @@
 
 A Kannada spelling dictionary for Hunspell, LibreOffice and Firefox, with a morphological analyzer, a stemmer and sound-alike keys built from the same rules.
 
-It accepts 90.1% of the words in held-out Kannada Wikipedia text, where the dictionary Fedora ships (`hunspell-kn` 1.0.3, from 2009) accepts 65.7%. Kannada joins case endings, auxiliaries and the copula to the word before them, so 1 noun has hundreds of written forms (ಮರ, ಮರವನ್ನು, ಮರಗಳಲ್ಲಿ, ಮರವಾಗಿದೆ); this project describes that inflection once, as paradigms with sandhi rules, and generates both the Hunspell affix file and the analyzer from it.
+It accepts 90.2% of the words in held-out Kannada Wikipedia text, where the dictionary Fedora ships (`hunspell-kn` 1.0.3, from 2009) accepts 65.7%. Kannada joins case endings, auxiliaries and the copula to the word before them, so 1 noun has hundreds of written forms (ಮರ, ಮರವನ್ನು, ಮರಗಳಲ್ಲಿ, ಮರವಾಗಿದೆ); this project describes that inflection once, as paradigms with sandhi rules, and generates both the Hunspell affix file and the analyzer from it.
 
 ## Quick start
 
@@ -20,14 +20,14 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 
 | Measure | Packaged (`kn_IN` with both add-ons) | `kn_IN` alone | Fedora `hunspell-kn` 1.0.3 |
 | --- | --- | --- | --- |
-| Held-out tokens accepted | 90.1% | 72.4% | 65.7% |
+| Held-out tokens accepted | 90.2% | 72.5% | 65.7% |
 | Held-out word types seen 5 or more times, accepted | 91.7% | 63.4% | 40.0% |
-| Sound-alike misspellings accepted, of 5,000 | 4.1% | 4.0% | 0.2% |
-| Typing slips accepted, of 5,000 | 3.6% | 3.4% | 0.1% |
-| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.5%, 97.4% | 84.0%, 97.6% | |
+| Sound-alike misspellings accepted, of 5,000 | 4.0% | 3.9% | 0.1% |
+| Typing slips accepted, of 5,000 | 3.5% | 3.3% | 0.1% |
+| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.5%, 97.3% | 84.0%, 97.6% | |
 | Typing slips: intended word first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% | |
 
-The analyzer, on the 196-word gold test set (`data/gold/analyses-test.tsv`) with the packaged dictionary: readings precision 68.3%, recall 73.1%, stem correct 91.8%. The gold analyses were machine-annotated from [docs/tags.md](docs/tags.md) alone, without access to the analyzer or the dictionaries, and a Kannada reader has not checked them yet.
+The analyzer, on the 196-word gold test set (`data/gold/analyses-test.tsv`) with the packaged dictionary: readings precision 68.7%, recall 73.6%, stem correct 92.3%. The gold analyses were machine-annotated from [docs/tags.md](docs/tags.md) alone, without access to the analyzer or the dictionaries, and a Kannada reader has not checked them yet.
 
 On Karnataka government writing (orders, notices, reports and assembly papers converted from legacy fonts), the `kn_IN-government` add-on raises held-out token coverage from 75.3% to 75.9%, and from 88.8% to 90.8% on the documents whose conversion is clean. It changes none of the figures above: the Wikipedia misspellings it accepts are the same ones as before.
 

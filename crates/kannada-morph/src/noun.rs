@@ -8,7 +8,7 @@ use std::sync::OnceLock;
 use crate::form::{Form, extend};
 use crate::sandhi::Junction;
 use crate::script::VIRAMA;
-use crate::verb::{copula, existential, quotative};
+use crate::verb::{copula, existential, quotative, regular_forms};
 
 /// How a noun stem takes case endings. Each declension is named after an example.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord)]
@@ -55,7 +55,7 @@ impl Declension {
         }
     }
 
-    fn plural_suffix(self) -> Option<&'static str> {
+    pub(crate) fn plural_suffix(self) -> Option<&'static str> {
         match self {
             Declension::Tree
             | Declension::House
@@ -331,10 +331,53 @@ const FUSED_TAGS: &[&str] = &[
     "+vn+gen",
     "+vn+loc",
     "+vn+soc",
+    "+vn+also",
+    "+vn+emph",
+    "+vn+dat+also",
+    "+vn+dat+comp",
+    "+vn|ಆಗು+v+cond",
+    "+vn|ಉಂಟು+v",
+    "+vn|ಎನ್ನು+v+cp",
+    "+vn|ಅಲ್ಲ+v+neg.cp",
+    "+vn.past+also",
+    "+vn.past+emph",
+    "+vn.past+gen",
+    "+vn.past+dat",
+    "+vn.past|ಅಲ್ಲ+v+neg",
+    "+vn.past|ಎನ್ನು+v+cp",
+    "+vn.past|ಎನ್ನು+v+cond",
+    "+vn.past|ಆಗು+v+cp|ಇರು+v+pres.3sn",
+    "+perm|ಆಗು+v+rel.past",
+    "+perm|ಆಗು+v+conc",
+    "+perm|ಆಗು+v+cp|ಇರು+v+pres.3sn",
+    "+perm|ಎನ್ನು+v+cp",
+    "+perm|ಎನ್ನು+v+rel.npst",
+    "+deb|ಆಗು+v+cp|ಇರು+v+past.3sn",
+    "+deb|ಇರು+v+past.3sn",
+    "+deb|ಎನ್ನು+v+vn",
     "+ag.past.3p+acc",
     "+ag.past.3p+dat",
     "+ag.past.3p+gen",
     "+ag.past.3p+loc",
+    "+ag.past.3pn+also",
+    "+ag.past.3pn+emph",
+    "+ag.past.3pn+acc",
+    "+ag.past.3pn+acc+also",
+    "+ag.past.3pn+dat",
+    "+ag.past.3pn+dat+comp",
+    "+ag.past.3pn|ಎನ್ನು+v+cond",
+    "+ag.past.3pn+pl",
+    "+ag.past.3pn+pl+acc",
+    "+ag.past.3pn+pl+dat",
+    "+ag.past.3pn+pl+ins",
+    "+ag.past.3pn+pl+gen",
+    "+ag.past.3pn+pl+loc",
+    "+ag.past.3pn+pl|ಎನ್ನು+v+cp",
+    "+ag.past.3pn+pl|ಎನ್ನು+v+cond",
+    "+ag.past.3pn+pl|ಅಲ್ಲ+v+neg",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+pres.3pn",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+cp",
+    "+ag.past.3pn+pl|ಆಗು+v+cp|ಇರು+v+past.3pn",
 ];
 
 /// The forms of ಇರು that writers join to a nominal and a participle: ಮುಖ್ಯವಾಗಿದೆ, ಮುಖ್ಯವಾಗಿರಬಹುದು,
@@ -378,7 +421,13 @@ const FUSED_EXISTENTIAL_TAGS: &[&str] = &[
     "+vn+acc",
     "+vn+ins",
     "+vn+gen",
+    "+vn+dat",
+    "+vn+also",
     "+vn+emph",
+    "+vn|ಆಗು+v+cp",
+    "+vn|ಅಲ್ಲ+v+neg.cp",
+    "+perm|ಆಗು+v+rel.past",
+    "+perm|ಎನ್ನು+v+cp",
     "+vn.past+acc",
     "+vn.past+ins",
     "+vn.past+purp",
@@ -425,7 +474,6 @@ const FUSED_QUOTATIVE_TAGS: &[&str] = &[
     "+when",
     "+sim",
     "+inf",
-    "+neg",
     "+neg.cp",
     "+vn",
     "+vn+acc",
@@ -449,6 +497,17 @@ fn fused(
     keep: fn(&str) -> bool,
 ) -> &'static [Form] {
     cell.get_or_init(|| all().iter().filter(|f| keep(&f.tags)).cloned().collect())
+}
+
+/// The forms of ಉಂಟುಮಾಡು, "cause", that writers join to an accusative: ಹಾನಿಯನ್ನುಂಟುಮಾಡಿದರೆ.
+fn causative() -> &'static [Form] {
+    static ALL: OnceLock<Vec<Form>> = OnceLock::new();
+    static CAUSATIVE: OnceLock<Vec<Form>> = OnceLock::new();
+    fused(
+        &CAUSATIVE,
+        || ALL.get_or_init(|| regular_forms("ಉಂಟುಮಾಡು")),
+        |tags| fuses(tags) && !tags.contains("|ಎನ್ನು"),
+    )
 }
 
 pub(crate) fn fused_existential() -> &'static [Form] {
@@ -478,25 +537,75 @@ const BARE_EXISTENTIAL_TAGS: &[&str] = &[
     "+rel.npst",
     "+rel.neg",
     "+rel.neg+sim",
+    "+neg.cp+also",
+    "+neg.cp+emph",
     "+neg.cp|ಇರು+v+cond",
+    "+neg.cp|ಇರು+v+cond.loc",
+    "+neg.cp|ಇರು+v+conc",
+    "+neg.cp|ಇರು+v+when",
+    "+neg.cp|ಇರು+v+rel.past",
+    "+neg.cp|ಇರು+v+rel.npst",
+    "+neg.cp|ಇರು+v+perm",
+    "+neg.cp|ಇರು+v+vn",
+    "+neg.cp|ಇರು+v+vn+ins",
     "+cond",
     "+conc",
     "+when",
     "+sim",
     "+perm",
+    "+perm|ಎನ್ನು+v+cp",
     "+deb",
+    "+deb|ಆಗು+v+npst.3sn",
+    "+deb|ಆಗು+v+past.3sn",
+    "+deb|ಎನ್ನು+v+cp",
+    "+deb|ಎನ್ನು+v+rel.npst",
     "+vn",
+    "+vn+acc",
+    "+vn+acc+also",
+    "+vn+dat",
+    "+vn+gen",
     "+vn+ins",
+    "+vn+also",
+    "+vn+emph",
+    "+vn|ಆಗು+v+cp",
+    "+vn|ಉಂಟು+v",
 ];
 
 /// Words joined to a case form of a noun, each written so with at least 20 different nouns in
-/// Kannada Wikipedia.
+/// Kannada Wikipedia, and the other common tenses of the joined verbs.
 const AFTER_NOMINATIVE: &[(&str, &str)] = &[
     ("ಉಳ್ಳ", "|ಉಳ್ಳ+adj"),
     ("ಉಂಟು", "|ಉಂಟು+v"),
     ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
     ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
     ("ಏನು", "|ಏನು+pron"),
+    ("ಏನೂ", "|ಏನು+pron+also"),
+    ("ಏನೇ", "|ಏನು+pron+emph"),
+    ("ಏನೋ", "|ಏನು+pron+doubt"),
+    ("ಏನಾದರೂ", "|ಏನು+pron|ಆಗು+v+conc"),
+    ("ಏನಲ್ಲ", "|ಏನು+pron|ಅಲ್ಲ+v+neg"),
+    ("ಏನಿಲ್ಲ", "|ಏನು+pron|ಇರು+v+neg"),
+    ("ಏನೆಂದರೆ", "|ಏನು+pron|ಎನ್ನು+v+cond"),
+    ("ಏನೆಂದು", "|ಏನು+pron|ಎನ್ನು+v+cp"),
+    ("ಏನೆಂಬುದು", "|ಏನು+pron|ಎನ್ನು+v+vn"),
+    ("ಏನೆಂಬುದನ್ನು", "|ಏನು+pron|ಎನ್ನು+v+vn+acc"),
+    ("ಏನನ್ನೂ", "|ಏನು+pron+acc+also"),
+    ("ಉಂಟಾಗಿ", "|ಉಂಟಾಗು+v+cp"),
+    ("ಉಂಟಾಗಿದೆ", "|ಉಂಟಾಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಉಂಟಾಗಿವೆ", "|ಉಂಟಾಗು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಉಂಟಾಗಿತ್ತು", "|ಉಂಟಾಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಉಂಟಾಗುತ್ತದೆ", "|ಉಂಟಾಗು+v+npst.3sn"),
+    ("ಉಂಟಾಗುತ್ತವೆ", "|ಉಂಟಾಗು+v+npst.3pn"),
+    ("ಉಂಟಾಗುವ", "|ಉಂಟಾಗು+v+rel.npst"),
+    ("ಉಂಟಾಗುವುದು", "|ಉಂಟಾಗು+v+vn"),
+    ("ಉಂಟಾಗಬಹುದು", "|ಉಂಟಾಗು+v+perm"),
+    ("ಉಂಟಾಗಲು", "|ಉಂಟಾಗು+v+inf"),
+    ("ಉಂಟಾಯಿತು", "|ಉಂಟಾಗು+v+past.3sn"),
+    ("ಉಂಟಾದ", "|ಉಂಟಾಗು+v+rel.past"),
+    ("ಉಂಟಾದವು", "|ಉಂಟಾಗು+v+past.3pn"),
+    ("ಉಂಟಾದಾಗ", "|ಉಂಟಾಗು+v+when"),
+    ("ಉಂಟಾದರೆ", "|ಉಂಟಾಗು+v+cond"),
+    ("ಉಂಟುಮಾಡುವ", "|ಉಂಟುಮಾಡು+v+rel.npst"),
 ];
 const AFTER_SINGULAR: &[(&str, &str)] = &[
     ("ಒಂದು", "|ಒಂದು+num"),
@@ -504,6 +613,16 @@ const AFTER_SINGULAR: &[(&str, &str)] = &[
     ("ಒಂದಕ್ಕೆ", "|ಒಂದು+num+dat"),
     ("ಒಂದರ", "|ಒಂದು+num+gen"),
     ("ಒಂದರಲ್ಲಿ", "|ಒಂದು+num+loc"),
+    ("ಒಂದೇ", "|ಒಂದು+num+emph"),
+    ("ಒಂದನ್ನೂ", "|ಒಂದು+num+acc+also"),
+    ("ಒಂದನ್ನೇ", "|ಒಂದು+num+acc+emph"),
+    ("ಒಂದರಿಂದ", "|ಒಂದು+num+ins"),
+    ("ಒಂದರಿಂದಲೇ", "|ಒಂದು+num+ins+emph"),
+    ("ಒಂದರಲ್ಲಿನ", "|ಒಂದು+num+loc+attr"),
+    ("ಒಂದರಲ್ಲೇ", "|ಒಂದು+num+loc+emph"),
+    ("ಒಂದಿದೆ", "|ಒಂದು+num|ಇರು+v+pres.3sn"),
+    ("ಒಂದಿತ್ತು", "|ಒಂದು+num|ಇರು+v+past.3sn"),
+    ("ಒಂದಿದ್ದು", "|ಒಂದು+num|ಇರು+v+cp"),
 ];
 const AFTER_ACCUSATIVE: &[(&str, &str)] = &[
     ("ಆಗಿ", "|ಆಗು+v+cp"),
@@ -511,14 +630,63 @@ const AFTER_ACCUSATIVE: &[(&str, &str)] = &[
     ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
     ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
     ("ಒಳಗೊಂಡ", "|ಒಳಗೊಳ್ಳು+v+rel.past"),
+    ("ಒಳಗೊಂಡು", "|ಒಳಗೊಳ್ಳು+v+cp"),
+    ("ಒಳಗೊಂಡಂತೆ", "|ಒಳಗೊಳ್ಳು+v+sim"),
+    ("ಒಳಗೊಂಡಿದೆ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಒಳಗೊಂಡಿವೆ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಒಳಗೊಂಡಿತ್ತು", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+past.3sn"),
+    ("ಒಳಗೊಂಡಿದ್ದ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+rel.past"),
+    ("ಒಳಗೊಂಡಿದ್ದು", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+cp"),
+    ("ಒಳಗೊಂಡಿರುವ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+rel.npst"),
+    ("ಒಳಗೊಂಡಿರುತ್ತದೆ", "|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+npst.3sn"),
+    ("ಏನೂ", "|ಏನು+pron+also"),
 ];
-const AFTER_DATIVE: &[(&str, &str)] = &[("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"), ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron")];
+const AFTER_DATIVE: &[(&str, &str)] = &[
+    ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
+    ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
+    ("ಒಳಪಟ್ಟ", "|ಒಳಪಡು+v+rel.past"),
+    ("ಒಳಪಟ್ಟು", "|ಒಳಪಡು+v+cp"),
+    ("ಒಳಪಟ್ಟಿತು", "|ಒಳಪಡು+v+past.3sn"),
+    ("ಒಳಪಟ್ಟಿದೆ", "|ಒಳಪಡು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಒಳಪಟ್ಟಿವೆ", "|ಒಳಪಡು+v+cp|ಇರು+v+pres.3pn"),
+    ("ಒಳಪಟ್ಟಿತ್ತು", "|ಒಳಪಡು+v+cp|ಇರು+v+past.3sn"),
+    ("ಒಳಪಡುವ", "|ಒಳಪಡು+v+rel.npst"),
+];
 const AFTER_LOCATIVE: &[(&str, &str)] = &[
     ("ಯ", "+attr"),
     ("ಎಲ್ಲ", "|ಎಲ್ಲ+pron"),
     ("ಎಲ್ಲಾ", "|ಎಲ್ಲ+pron"),
     ("ಒಂದು", "|ಒಂದು+num"),
     ("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"),
+    ("ಒಬ್ಬರಾದ", "|ಒಬ್ಬರು+pron|ಆಗು+v+rel.past"),
+    ("ಒಂದರಲ್ಲಿ", "|ಒಂದು+num+loc"),
+    ("ಒಂದಾಗಿ", "|ಒಂದು+num|ಆಗು+v+cp"),
+    ("ಒಂದಾಗಿದೆ", "|ಒಂದು+num|ಆಗು+v+cp|ಇರು+v+pres.3sn"),
+    ("ಒಂದಾಗಿತ್ತು", "|ಒಂದು+num|ಆಗು+v+cp|ಇರು+v+past.3sn"),
+    ("ಒಂದಾದ", "|ಒಂದು+num|ಆಗು+v+rel.past"),
+    ("ಒಬ್ಬ", "|ಒಬ್ಬ+pron"),
+    ("ಒಬ್ಬನಾದ", "|ಒಬ್ಬ+pron|ಆಗು+v+rel.past"),
+    ("ಉಂಟಾಗುವ", "|ಉಂಟಾಗು+v+rel.npst"),
+];
+/// A person counted with ಒಬ್ಬ or ಒಬ್ಬರು: ರಾಜನೊಬ್ಬನಿಗೆ, ಸ್ನೇಹಿತರೊಬ್ಬರಿಂದ.
+const AFTER_MAN: &[(&str, &str)] = &[
+    ("ಒಬ್ಬ", "|ಒಬ್ಬ+pron"),
+    ("ಒಬ್ಬನು", "|ಒಬ್ಬ+pron"),
+    ("ಒಬ್ಬನನ್ನು", "|ಒಬ್ಬ+pron+acc"),
+    ("ಒಬ್ಬನಿಗೆ", "|ಒಬ್ಬ+pron+dat"),
+    ("ಒಬ್ಬನ", "|ಒಬ್ಬ+pron+gen"),
+    ("ಒಬ್ಬನಿಂದ", "|ಒಬ್ಬ+pron+ins"),
+    ("ಒಬ್ಬನೂ", "|ಒಬ್ಬ+pron+also"),
+    ("ಒಬ್ಬನೇ", "|ಒಬ್ಬ+pron+emph"),
+];
+const AFTER_PEOPLE: &[(&str, &str)] = &[
+    ("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"),
+    ("ಒಬ್ಬರನ್ನು", "|ಒಬ್ಬರು+pron+acc"),
+    ("ಒಬ್ಬರಿಗೆ", "|ಒಬ್ಬರು+pron+dat"),
+    ("ಒಬ್ಬರ", "|ಒಬ್ಬರು+pron+gen"),
+    ("ಒಬ್ಬರಿಂದ", "|ಒಬ್ಬರು+pron+ins"),
+    ("ಒಬ್ಬರೂ", "|ಒಬ್ಬರು+pron+also"),
+    ("ಒಬ್ಬರೇ", "|ಒಬ್ಬರು+pron+emph"),
 ];
 /// These replace the genitive's tag, as the other endings on the oblique stem do.
 const AFTER_GENITIVE: &[(&str, &str)] = &[
@@ -526,6 +694,9 @@ const AFTER_GENITIVE: &[(&str, &str)] = &[
     ("ಅತ್ತ", "+toward"),
     ("ಆದ್ಯಂತ", "+through"),
     ("ಒಂದಿಗಿನ", "+soc+attr"),
+    ("ಒಂದಿಗೂ", "+soc+also"),
+    ("ಒಂದಿಗೇ", "+soc+emph"),
+    ("ಒಂದಿಗಿರುವ", "+soc|ಇರು+v+rel.npst"),
     ("ಒಡನೆ", "+soc"),
     ("ಒಳಗಿನ", "+in+attr"),
     ("ವರೆಗಿನ", "+term+attr"),
@@ -599,18 +770,21 @@ pub(crate) fn after_similes(forms: &[Form]) -> Vec<Form> {
 
 /// The words written joined to a noun: ವ್ಯವಸ್ಥೆಯೊಂದು, ಅಂಶವುಳ್ಳ, ನಗರದತ್ತ, ಅವುಗಳಲ್ಲೊಂದು.
 fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec<Form> {
-    let after_case = |case: &str, endings| {
-        let hosts: Vec<Form> = host_cases
+    let in_case = |case: &str| -> Vec<Form> {
+        host_cases
             .iter()
             .filter(|f| f.tags.strip_prefix(host.tags.as_str()) == Some(case))
             .map(|f| Form {
                 next: Junction::Elide,
                 ..f.clone()
             })
-            .collect();
-        extend(&hosts, endings)
+            .collect()
     };
+    let after_case = |case: &str, endings| extend(&in_case(case), endings);
     let mut forms = after_case("+acc", AFTER_ACCUSATIVE);
+    for accusative in in_case("+acc") {
+        forms.extend(accusative.compose("ಉಂಟುಮಾಡು", causative()));
+    }
     forms.extend(after_case("+dat", AFTER_DATIVE));
     forms.extend(after_case("+loc", AFTER_LOCATIVE));
     forms.extend(after_similes(host_cases));
@@ -626,7 +800,7 @@ fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec
         // A person is counted with ಒಬ್ಬ: ರಾಜನೊಬ್ಬ, ಸ್ನೇಹಿತರೊಬ್ಬರು.
         Declension::Boy => {
             for nominative in host.then("ನು", "") {
-                forms.extend(nominative.then("ಒಬ್ಬ", "|ಒಬ್ಬ+pron"));
+                forms.extend(extend(&[nominative], AFTER_MAN));
             }
         }
         // ಬ್ಯಾಂಕ್ takes them through ಬ್ಯಾಂಕು: ಬ್ಯಾಂಕೊಂದು.
@@ -634,7 +808,7 @@ fn joined_words(host: &Form, declension: Declension, host_cases: &[Form]) -> Vec
         Declension::Plural => {
             forms.extend(extend(std::slice::from_ref(host), AFTER_NOMINATIVE));
             if host.text.ends_with("ರು") {
-                forms.extend(host.then("ಒಬ್ಬರು", "|ಒಬ್ಬರು+pron"));
+                forms.extend(extend(std::slice::from_ref(host), AFTER_PEOPLE));
             }
         }
         _ => {
@@ -715,6 +889,28 @@ pub fn noun_forms(stem: &str, declension: Declension) -> Vec<Form> {
     }
     forms
 }
+
+/// Each table of endings and how many lines it has, for the test that reads `joined-words.tsv`.
+#[cfg(test)]
+pub(crate) const TABLES: &[(&str, usize)] = &[
+    ("OBLIQUE_ENDINGS", OBLIQUE_ENDINGS.len()),
+    ("DATIVE_ENDINGS", DATIVE_ENDINGS.len()),
+    ("CLITICS", CLITICS.len()),
+    ("NEGATIVE_COPULA", NEGATIVE_COPULA.len()),
+    ("FUSED_TAGS", FUSED_TAGS.len()),
+    ("FUSED_EXISTENTIAL_TAGS", FUSED_EXISTENTIAL_TAGS.len()),
+    ("FUSED_QUOTATIVE_TAGS", FUSED_QUOTATIVE_TAGS.len()),
+    ("BARE_EXISTENTIAL_TAGS", BARE_EXISTENTIAL_TAGS.len()),
+    ("AFTER_NOMINATIVE", AFTER_NOMINATIVE.len()),
+    ("AFTER_SINGULAR", AFTER_SINGULAR.len()),
+    ("AFTER_ACCUSATIVE", AFTER_ACCUSATIVE.len()),
+    ("AFTER_DATIVE", AFTER_DATIVE.len()),
+    ("AFTER_LOCATIVE", AFTER_LOCATIVE.len()),
+    ("AFTER_MAN", AFTER_MAN.len()),
+    ("AFTER_PEOPLE", AFTER_PEOPLE.len()),
+    ("AFTER_GENITIVE", AFTER_GENITIVE.len()),
+    ("AFTER_SIMILE", AFTER_SIMILE.len()),
+];
 
 #[cfg(test)]
 mod tests {
@@ -1041,6 +1237,132 @@ mod tests {
                 .iter()
                 .any(|f| f.text == "ಆಕೆಯೊಂದು")
         );
+    }
+
+    #[test]
+    fn joined_words_take_their_own_endings() {
+        for (stem, declension, text, tags) in [
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದರಿಂದ", "|ಒಂದು+num+ins"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದರಲ್ಲಿನ", "|ಒಂದು+num+loc+attr"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದನ್ನೂ", "|ಒಂದು+num+acc+also"),
+            ("ಮರ", Declension::Tree, "ಮರವೊಂದಿದೆ", "|ಒಂದು+num|ಇರು+v+pres.3sn"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರಗಳಲ್ಲೊಂದಾದ",
+                "+pl+loc|ಒಂದು+num|ಆಗು+v+rel.past",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರದೊಂದಿಗೂ", "+soc+also"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರಗಳನ್ನೊಳಗೊಂಡಿದೆ",
+                "+pl+acc|ಒಳಗೊಳ್ಳು+v+cp|ಇರು+v+pres.3sn",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರಕ್ಕೊಳಪಟ್ಟಿತ್ತು",
+                "+dat|ಒಳಪಡು+v+cp|ಇರು+v+past.3sn",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರವೇನೂ", "|ಏನು+pron+also"),
+            ("ಮರ", Declension::Tree, "ಮರವೇನಲ್ಲ", "|ಏನು+pron|ಅಲ್ಲ+v+neg"),
+            ("ಮರ", Declension::Tree, "ಮರವೇನೆಂದರೆ", "|ಏನು+pron|ಎನ್ನು+v+cond"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರಗಳುಂಟಾದವು",
+                "+pl|ಉಂಟಾಗು+v+past.3pn",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರವುಂಟಾದರೆ", "|ಉಂಟಾಗು+v+cond"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡುವ",
+                "+acc|ಉಂಟುಮಾಡು+v+rel.npst",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವಾದುದೆಂದರೆ",
+                "|ಆಗು+v+vn.past|ಎನ್ನು+v+cond",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವಾದದ್ದಲ್ಲ",
+                "|ಆಗು+v+vn.past|ಅಲ್ಲ+v+neg",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರವಾಗುವುದುಂಟು", "|ಆಗು+v+vn|ಉಂಟು+v"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವಾಗಬಹುದಾದ",
+                "|ಆಗು+v+perm|ಆಗು+v+rel.past",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವಾಗಿರುವುದಕ್ಕೆ",
+                "|ಆಗು+v+cp|ಇರು+v+vn+dat",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರವಿರುವುದನ್ನು", "|ಇರು+v+vn+acc"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡದೆ",
+                "+acc|ಉಂಟುಮಾಡು+v+neg.cp",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡಿದರೆ",
+                "+acc|ಉಂಟುಮಾಡು+v+cond",
+            ),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವನ್ನುಂಟುಮಾಡುತ್ತಿರುವ",
+                "+acc|ಉಂಟುಮಾಡು+v+simul|ಇರು+v+rel.npst",
+            ),
+            ("ಮರ", Declension::Tree, "ಮರವಿಲ್ಲದೆಯೇ", "|ಇರು+v+neg.cp+emph"),
+            ("ಮರ", Declension::Tree, "ಮರವಿಲ್ಲದೆಯೂ", "|ಇರು+v+neg.cp+also"),
+            (
+                "ಮರ",
+                Declension::Tree,
+                "ಮರವಿಲ್ಲದಿದ್ದರೂ",
+                "|ಇರು+v+neg.cp|ಇರು+v+conc",
+            ),
+            ("ಹುಡುಗ", Declension::Boy, "ಹುಡುಗನೊಬ್ಬನಿಗೆ", "|ಒಬ್ಬ+pron+dat"),
+            (
+                "ಹುಡುಗ",
+                Declension::Boy,
+                "ಹುಡುಗರೊಬ್ಬರನ್ನು",
+                "+pl|ಒಬ್ಬರು+pron+acc",
+            ),
+            (
+                "ಹುಡುಗ",
+                Declension::Boy,
+                "ಹುಡುಗರಲ್ಲೊಬ್ಬನಾದ",
+                "+pl+loc|ಒಬ್ಬ+pron|ಆಗು+v+rel.past",
+            ),
+        ] {
+            assert!(
+                has(&noun_forms(stem, declension), text, tags),
+                "{text} {tags}"
+            );
+        }
+        let forms = noun_forms("ಮರ", Declension::Tree);
+        for wrong in [
+            "ಮರವೊಂದುನಿಂದ",
+            "ಮರವೊಂದವನ್ನು",
+            "ಮರಗಳೊಂದರಿಂದ",
+            "ಮರವೇನುಗಳು",
+            "ಮರವೊಬ್ಬನಿಗೆ",
+            "ಮರವನ್ನುಂಟುಮಾಡಬಹುದೆಂದು",
+        ] {
+            assert!(!forms.iter().any(|f| f.text == wrong), "{wrong}");
+        }
     }
 
     #[test]

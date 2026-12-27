@@ -429,6 +429,24 @@ fn hidden_noun_in_long_a(stem: &str, train: &Counts) -> Option<String> {
     (train.get(&noun) >= train.get(stem).max(1) * MISSPELLING_RATIO).then_some(noun)
 }
 
+/// The nouns in ವಾದ, "-ism", that have a word for a believer: ಉಗ್ರವಾದ beside ಉಗ್ರವಾದಿ. Their
+/// forms cannot show it, since ಉಗ್ರವಾದವನ್ನು is also "those that are fierce".
+fn isms(analyzer: &Analyzer, train: &Counts) -> Vec<Entry> {
+    train
+        .sorted()
+        .into_iter()
+        .filter(|&(word, n)| n >= MIN_COUNT && word.ends_with("ವಾದ") && is_clean(word))
+        .filter(|&(word, _)| train.get(&format!("{word}ಿ")) >= MIN_COUNT)
+        .filter(|&(word, _)| {
+            !analyzer
+                .analyze(word)
+                .iter()
+                .any(|a| a.pos == "n" && a.stem == word)
+        })
+        .map(|(word, _)| Entry::new(word, Class::Noun(Declension::Tree)))
+        .collect()
+}
+
 pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
     let train = evidence.train;
     let mut likely_misspellings = 0;
@@ -471,6 +489,15 @@ pub fn induce(analyzer: &Analyzer, evidence: &Evidence) -> Induced {
         }
         induced.stems.extend(verb_entries(&root));
         verbs.insert(root);
+    }
+    for ism in isms(analyzer, train) {
+        for (i, &(word, _)) in unknown.iter().enumerate() {
+            explained[i] |= word.starts_with(ism.stem.as_str())
+                && analyzer
+                    .splits(word)
+                    .any(|(stem, rule)| stem == ism.stem && rule.class == ism.class);
+        }
+        induced.stems.push(ism);
     }
     let nouns = by_support(&unknown, analyzer, |stem, rule| {
         (INDUCIBLE.contains(&rule.class)
@@ -592,6 +619,24 @@ mod tests {
             !stems.contains(&"ಗಿಗ್".to_string()),
             "never written alone: {stems:?}"
         );
+    }
+
+    #[test]
+    fn an_ism_with_a_word_for_its_believer_is_a_noun() {
+        let analyzer = Analyzer::new(Lexicon::from_entries(
+            ["ಉಗ್ರ", "ನಿಜ"].map(|word| Entry::new(word, Class::Noun(Declension::Tree))),
+        ));
+        let train = counts(&[
+            ("ಉಗ್ರವಾದ", 9),
+            ("ಉಗ್ರವಾದಿ", 9),
+            ("ಉಗ್ರವಾದದ", 30),
+            ("ನಿಜವಾದ", 9),
+            ("ನಿಜವಾದದ", 9),
+        ]);
+        let induced = induce(&analyzer, &Evidence::of(&train));
+        let stems: Vec<&str> = induced.stems.iter().map(|e| &*e.stem).collect();
+        assert_eq!(stems, ["ಉಗ್ರವಾದ"]);
+        assert!(induced.whole_words.is_empty());
     }
 
     #[test]

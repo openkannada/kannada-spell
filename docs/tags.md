@@ -92,6 +92,7 @@ Person, number and gender are written after a dot: `1s`, `1p`, `2s`, `2p`, `3sm`
 | `vn.act` | the act of doing, a noun with cases | ಮಾಡುವಿಕೆ |
 | `rel.neg+sim` | "so as not to" | ಮಾಡದಂತೆ |
 | `ag.*`, `ag.past.*` | participle noun, "the one who does", "the one who did" | ಮಾಡುವವನು, ಮಾಡಿದವರು |
+| `ag.3pn`, `ag.past.3pn` | participle noun, "those that do", "those that did" | ಮಾಡುವವು, ಮಾಡಿದವುಗಳು |
 | `pass` | infinitive before the passive ಆಗು or ಪಡು | ಮಾಡಲಾಯಿತು, ಮಾಡಲ್ಪಟ್ಟಿತು |
 
 A verb that ends a clause can take 1 more ending:
@@ -119,11 +120,13 @@ Verbal and participle nouns take the noun tags after them: `ಮಾಡು+v+vn+ac
 | `|ಎನ್ನು+v+…` | quotative "called", "that" | ಮರವೆಂದು, ಮರವೆಂಬ |
 | `|ಎನ್ನು+v+…` after a finite verb or `inf` | quotative "that", "in order to" | ಮಾಡುತ್ತಾರೆಂದು, ಮಾಡಲೆಂದು |
 | `|ಅಲ್ಲ+v+…` | "is not" | ಮರವಲ್ಲ |
-| `|ಒಂದು+num…`, `|ಒಬ್ಬ+pron`, `|ಒಬ್ಬರು+pron` after a noun | "a", "one of" | ಮರವೊಂದು, ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬ |
+| `|ಒಂದು+num…`, `|ಒಬ್ಬ+pron`, `|ಒಬ್ಬರು+pron` after a noun | "a", "one of" | ಮರವೊಂದು, ಮರವೊಂದನ್ನು, ಮರಗಳಲ್ಲೊಂದು, ಹುಡುಗನೊಬ್ಬನಿಗೆ |
 | `|ಉಳ್ಳ+adj` after a noun | "having" | ಮರಗಳುಳ್ಳ |
 | `|ಎಲ್ಲ+pron` after a noun | "all" | ಮರಗಳೆಲ್ಲ, ಮರಗಳನ್ನೆಲ್ಲ |
-| `|ಏನು+pron` after a noun or a verbal noun | "what is", "what someone did" | ಉದ್ದೇಶವೇನು, ಮಾಡಿದ್ದೇನು |
-| `|ಉಂಟು+v` after a noun | "there is" | ಮರಗಳುಂಟು |
+| `|ಏನು+pron…` after a noun or a verbal noun | "what is", "what someone did" | ಉದ್ದೇಶವೇನು, ವ್ಯತ್ಯಾಸವೇನೂ, ಮಾಡಿದ್ದೇನು |
+| `|ಉಂಟು+v` after a noun or a verbal noun | "there is" | ಮರಗಳುಂಟು, ಮರವಾಗುವುದುಂಟು |
+| `|ಉಂಟಾಗು+v+…`, `|ಉಂಟುಮಾಡು+v+…` after a noun | "arises", "causes" | ತೊಂದರೆಯುಂಟಾಯಿತು, ಹಾನಿಯನ್ನುಂಟುಮಾಡುವ |
+| `|ಒಳಗೊಳ್ಳು+v+…`, `|ಒಳಪಡು+v+…` after a noun | "including", "under" | ಮರಗಳನ್ನೊಳಗೊಂಡಿದೆ, ಆಡಳಿತಕ್ಕೊಳಪಟ್ಟ |
 | `|ಕೊಳ್ಳು+v+…` | reflexive, "for oneself"; it takes the perfect and the progressive itself | ಮಾಡಿಕೊಂಡರು, ಮಾಡಿಕೊಂಡಿದ್ದಾನೆ, ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ |
 | `|ಪಡು+v+…` after `pass` | formal passive | ಮಾಡಲ್ಪಟ್ಟಿದೆ |
 | `|ಬಿಡು+v+…` | completive | ಮಾಡಿಬಿಟ್ಟ |

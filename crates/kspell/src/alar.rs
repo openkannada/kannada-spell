@@ -22,6 +22,9 @@ pub struct AlarEntry {
     /// Set by [`follow_references`].
     #[serde(skip)]
     pub refers_to_person: bool,
+    /// Set by [`follow_references`].
+    #[serde(skip)]
+    pub refers_to_verb: bool,
 }
 
 #[derive(Deserialize)]
@@ -171,9 +174,10 @@ fn number(digits: &str) -> Option<usize> {
 }
 
 impl AlarEntry {
-    /// True when any definition has this part of speech, as Alar writes it ("noun", "verb").
+    /// True when any definition has this part of speech, as Alar writes it ("noun", "verb"), or
+    /// refers to a verb: Alar marks ಉದುರು, "= ಉದಿರ್.", as a noun, and ಉದಿರ್, "fall", as a verb.
     pub fn is(&self, kind: &str) -> bool {
-        self.defs.iter().any(|d| d.kind == kind)
+        self.defs.iter().any(|d| d.kind == kind) || (kind == "verb" && self.refers_to_verb)
     }
 
     /// True when any definition is of a person, or refers to one that is.
@@ -182,7 +186,7 @@ impl AlarEntry {
     }
 }
 
-/// Marks the entries that Alar defines only by pointing at the meaning of a word for a person.
+/// Marks the entries that Alar defines by pointing at a word for a person, or at a verb.
 pub fn follow_references(entries: &mut [AlarEntry]) {
     let mut by_word: HashMap<&str, Vec<&AlarEntry>> = HashMap::new();
     for entry in entries.iter() {
@@ -196,8 +200,18 @@ pub fn follow_references(entries: &mut [AlarEntry]) {
                 .any(|d| leads_to_person(d, &by_word, MAX_REFERENCES))
         })
         .collect();
-    for (entry, person) in entries.iter_mut().zip(people) {
+    let verbs: Vec<bool> = entries
+        .iter()
+        .map(|e| {
+            let words = e.defs.iter().filter_map(AlarDef::reference);
+            words
+                .filter_map(|r| by_word.get(r.word.as_str()))
+                .any(|named| named.iter().flat_map(|e| &e.defs).all(|d| d.kind == "verb"))
+        })
+        .collect();
+    for ((entry, person), verb) in entries.iter_mut().zip(people).zip(verbs) {
         entry.refers_to_person = person;
+        entry.refers_to_verb = verb;
     }
 }
 
@@ -305,6 +319,34 @@ mod tests {
         assert_eq!(read("=(correctly) ಅಗ್ಗಾಯಿಲೆ."), to("ಅಗ್ಗಾಯಿಲೆ", None, &[]));
         assert_eq!(read("= ಅಂತರಿಕ್ಷ ಸಮೀಕ್ಷೆ."), None);
         assert_eq!(read("a man."), None);
+    }
+
+    #[test]
+    fn a_reference_to_a_verb_is_a_verb() {
+        let entry = |word: &str, defs: &[(&str, &str)]| AlarEntry {
+            entry: word.to_string(),
+            defs: defs
+                .iter()
+                .map(|(kind, text)| AlarDef {
+                    kind: kind.to_string(),
+                    text: text.to_string(),
+                })
+                .collect(),
+            ..AlarEntry::default()
+        };
+        let mut entries = [
+            entry("ಉದಿರ್", &[("verb", "to fall.")]),
+            entry("ಉದುರು", &[("noun", "= ಉದಿರ್.")]),
+            entry("ಒಡೆ", &[("verb", "to break."), ("noun", "a crack.")]),
+            entry("ಒಡಕು", &[("noun", "= ಒಡೆ.")]),
+        ];
+        follow_references(&mut entries);
+        let verbs: Vec<&str> = entries
+            .iter()
+            .filter(|e| e.is("verb"))
+            .map(|e| e.entry.as_str())
+            .collect();
+        assert_eq!(verbs, ["ಉದಿರ್", "ಉದುರು", "ಒಡೆ"]);
     }
 
     #[test]

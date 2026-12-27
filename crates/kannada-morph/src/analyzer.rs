@@ -58,6 +58,11 @@ fn drop_nouns_as_people(found: &mut Vec<Analysis>) {
     }
 }
 
+/// True of "those who came" and "those which came", but not of ಕಲಿತವನ್ನು, which is as often a noun.
+fn is_doer(tags: &str) -> bool {
+    tags.starts_with("+ag") && (!tags.starts_with("+ag.past.3pn") || tags.contains("+pl"))
+}
+
 /// Classes the guesser may assign to an unknown stem: open noun classes. Unknown words are
 /// mostly names and loanwords; guessing verbs turned names such as ಕಜ್ವಿನಿ into participles.
 const GUESSABLE: &[Class] = &[
@@ -181,7 +186,7 @@ impl Analyzer {
             .into_iter()
             .max_by_key(|a| {
                 (
-                    a.pos == "v" && (a.tags.starts_with("+ag") || a.tags == "+past.3pn"),
+                    a.pos == "v" && (is_doer(&a.tags) || a.tags == "+past.3pn"),
                     a.stem.chars().count(),
                     a.noun_is().is_none(),
                     a.pos == "pron",

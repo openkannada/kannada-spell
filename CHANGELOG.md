@@ -6,6 +6,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Added
 
+- More endings on the words written joined to a noun: ಶಾಸನವೊಂದರಿಂದ, ಕಥೆಯೊಂದಿದೆ, ಅವರೊಂದಿಗೂ, ಹುಡುಗನೊಬ್ಬನಿಗೆ, ವ್ಯತ್ಯಾಸವೇನೂ, ಅರ್ಥವೇನೆಂದರೆ, ತೊಂದರೆಯುಂಟಾದರೆ, ಹಾನಿಯನ್ನುಂಟುಮಾಡುವ, ಭಾಗಗಳನ್ನೊಳಗೊಂಡಿದೆ, ಪ್ರಮುಖವಾದುದೆಂದರೆ, ಸಂಬಂಧವಿರುವುದನ್ನು and ಸಹಾಯವಿಲ್ಲದೆಯೇ. ಮಾಡದೆ takes ಊ and ಏ (ಮಾಡದೆಯೂ, ಇಲ್ಲದೆಯೂ), and ಮಾಡುವಿಕೆ takes the plural (ಬಳಸುವಿಕೆಗಳು).
 - Words joined to a finite verb: ಮಾಡಿದನಾದರೂ, ಮಾಡಿತಲ್ಲದೆ, ಮಾಡಿದರೆಂಬುದು, ಮಾಡಿತೆಂದರೆ and ಮಾಡಿತೆನ್ನಬಹುದು, in every 3rd person, and ಮಾಡಿದ್ದರ, ಮಾಡಿದ್ದರಿಂದಾಗಿ, ಮಾಡಿದರೇನು and ಮಾಡಿದರಾಯಿತು.
 - ಆದರೇನು and ಎಂದರೇನು joined to a noun: ಹಳ್ಳಿಯಾದರೇನು, ಧರ್ಮವೆಂದರೇನು. ಕತ್ತಲಾದರೇನು now has the base form ಕತ್ತಲು, "darkness", not ಕತ್ತು. The name ಪ್ರದೀಪ takes a person's endings (ಪ್ರದೀಪನು), and ದಸರಾ gets ದಸರಾದಂತೆ, ದಸರಾದೊಂದಿಗೆ and ದಸರಾಕ್ಕಾಗಿ.
 - The irregular pasts of 6 more verbs: ಹೊರಟು, ಹಾದು and ಹಾಯ್ದು, ಮೇಯ್ದು, ಹೆತ್ತು, ಕದ್ದು and ಉತ್ತು. ಹೊರಟು and ಹಾದು were the most common words still marked as mistakes, and ಹೊರಡಿದ was accepted.
