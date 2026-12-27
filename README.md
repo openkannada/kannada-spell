@@ -20,11 +20,11 @@ Test set: every 10th article of the Kannada Wikipedia dump of 1 November 2026, h
 
 | Measure | Packaged (`kn_IN` with both add-ons) | `kn_IN` alone | Fedora `hunspell-kn` 1.0.3 |
 | --- | --- | --- | --- |
-| Held-out tokens accepted | 90.2% | 72.4% | 65.7% |
+| Held-out tokens accepted | 90.2% | 72.5% | 65.7% |
 | Held-out word types seen 5 or more times, accepted | 91.7% | 63.4% | 40.0% |
-| Sound-alike misspellings accepted, of 5,000 | 4.2% | 4.1% | 0.1% |
+| Sound-alike misspellings accepted, of 5,000 | 4.0% | 3.9% | 0.1% |
 | Typing slips accepted, of 5,000 | 3.5% | 3.3% | 0.1% |
-| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.5%, 97.4% | 84.0%, 97.6% | |
+| Sound-alike misspellings: intended word first, in top 5, of 2,000 | 82.5%, 97.3% | 84.0%, 97.6% | |
 | Typing slips: intended word first, in top 5, of 2,000 | 69.7%, 96.2% | 72.0%, 96.8% | |
 
 The analyzer, on the 196-word gold test set (`data/gold/analyses-test.tsv`) with the packaged dictionary: readings precision 68.7%, recall 73.6%, stem correct 92.3%. The gold analyses were machine-annotated from [docs/tags.md](docs/tags.md) alone, without access to the analyzer or the dictionaries, and a Kannada reader has not checked them yet.
