@@ -1,8 +1,10 @@
 # Changelog
 
-All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). No version has been released yet; the packages build as 0.1.0.
+All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## Unreleased
+## 0.1.0 - 2026-12-27
+
+The first release.
 
 ### Added
 
@@ -38,6 +40,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Fixed
 
+- The LibreOffice extension installs. Its `description.xml` had a LibreOffice version line that LibreOffice doesn't recognize, so it refused the package. `package-check.sh` now installs the package when LibreOffice is there, and CI always does.
 - 253 things no longer take the endings of people. ನಗ, "jewel", did because ನಗರ, "city", was counted as its form. ಸ್ಪಂದಗಳು, ಲೇಖಗಳು and ನಿರ್ಗಮವನ್ನು are accepted now, and ಹೆಸರೆ, ಕೇಸರೆ and ಪರಿಸರಲ್ಲಿ are marked.
 - ದೇವರಲ್ಲಿ has the base form ದೇವರು, ಇಬ್ಬರ has ಇಬ್ಬರು, and ಹೆಸರಲ್ಲಿ has ಹೆಸರು. ಉತ್ತರಾ is a name, not a form of ಉಳು. ಐವರ and ಐವರಲ್ಲಿ were marked as mistakes.
 - `kspell stem` gives ಬರು for ಬಂದವು, not ಬಂದ, "strike", and ಕೊಡು for ಕೊಟ್ಟವು, not ಕೊಟ್ಟ, "bamboo".

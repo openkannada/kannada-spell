@@ -1,6 +1,6 @@
 # Results
 
-Every figure here is reproducible with the commands named in each section, after the rebuild in [building.md](building.md). The build uses the Kannada Wikipedia dump of 1 November 2026; a newer dump gives slightly different figures.
+Every figure here except the one for [real misspellings](#real-misspellings) is reproducible with the commands named in each section, after the rebuild in [building.md](building.md). The build uses the Kannada Wikipedia dump of 1 November 2026; a newer dump gives slightly different figures.
 
 ## Test set
 
@@ -33,6 +33,20 @@ Hunspell and `kspell analyze` accept exactly the same words: they agree on every
 Both setups are tested on the same misspellings. They are made from frequent held-out words that `kn_IN` accepts, with 1 edit each, kept only when the edited spelling occurs nowhere in the corpus. A confusion swaps letters that sound alike. A typing slip deletes, doubles or swaps a character, or replaces a vowel sign, and is kept only when the result is well-formed Kannada script. Suggestions are scored on the first 2,000 misspellings that each dictionary rejects. Some edits produce rare real words that Alar lists (ತಿವಿ, ರಜನ), so part of the accepted share is correct behavior.
 
 Hunspell stops looking for suggestions after a time limit, so on a heavily loaded machine the top-5 figures can come out 0.1 to 0.2 points lower.
+
+## Real misspellings
+
+Of 974 spellings that Kannada Wikipedia editors changed to another spelling, the packaged dictionary accepts 391 (40.1%). `kn_IN` alone accepts 201.
+
+The 974 come from the full edit history in the Kannada Wikipedia dump of 1 December 2026. A spelling counts when all of these hold:
+
+- An edit replaced it with another Kannada word, 1 character apart, and changed at most 3 words in a row there.
+- That happened on 3 or more articles, and the opposite change on at most 1 article for every 5.
+- The new spelling has 3 or more characters, and is at least 5 times as common as the old one in the articles the dictionary is built from.
+
+I checked the 974 old spellings with `hunspell -l` and all 3 word lists.
+
+This set isn't held out: the edits come from all articles, including those the dictionary is built from, and I used it to check changes to the dictionary. Nobody has checked the 974 by hand, so some may be accepted variants, not mistakes. The list isn't in this repository.
 
 ## Compared with earlier Kannada dictionaries
 
