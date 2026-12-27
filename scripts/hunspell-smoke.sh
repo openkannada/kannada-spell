@@ -6,14 +6,14 @@ set -eu
 # Usage: hunspell-smoke.sh [dictionary] [core|government]. With "core", skip names and loanwords that Alar
 # lacks; with "government", also check words of government writing.
 dict="${1:-dict/kn_IN}"
-good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್"
+good="ಮರಗಳಲ್ಲಿ ಮನೆಯಲ್ಲಿದೆ ಮಾಡಲಾಗಿದೆ ಮಾಡಿದ್ದಾರೆ ಬಂದರು ಹೋಯಿತು ಎಂಬುದನ್ನು ಅವರಿಗೆ ವಸ್ತುವಿನ ಕಾಡಿನಲ್ಲಿ ತಹಶೀಲ್ದಾರ್ ತಹಸೀಲ್ದಾರ್ ಮಾನ್ಯರೇ"
 if [ "${2:-}" != "core" ]; then
   good="$good ಬೆಂಗಳೂರಿನಲ್ಲಿ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ"
 fi
 if [ "${2:-}" = "government" ]; then
   good="$good ಗ್ರಾಮಪಂಚಾಯಿತಿಯಲ್ಲಿ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು"
 fi
-bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು ಅಭಿವೃದ್ದಿ ನಿಗಧಿಪಡಿಸಿರುವ ಅಪೌಷ್ಠಿಕ ವೈದ್ಯಪದ್ದತಿ ಪ್ರೊಕ್ಯೂರಮೆಂಟ"
+bad="ಮರನನ್ನು ಮನೆವನ್ನು ವಿರುದ್ದ ನಿರ್ಧಿಷ್ಟ ಹಾಗು ಬರಿದರು ಅಭಿವೃದ್ದಿ ನಿಗಧಿಪಡಿಸಿರುವ ಅಪೌಷ್ಠಿಕ ವೈದ್ಯಪದ್ದತಿ ಪ್ರೊಕ್ಯೂರಮೆಂಟ ಮಾನ್ಯರೆ"
 # Pieces of ಸಿನಿಮಾದ, ರಷ್ಯಾದ and ಚೀನಾದ read as a noun joined to ಆದ.
 bad="$bad ಸಿನಿಮು ರಷ್ಯು ಚೀನು"
 rejected=$(printf '%s\n' $good $bad | hunspell -d "$dict" -l)

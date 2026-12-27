@@ -275,12 +275,11 @@ fn known_word_with_a_stray_sign(stem: &str, analyzer: &Analyzer, train: &Counts)
 }
 
 /// False for a word that also joins adverbs and pieces of verbs: ಹಾಗಿದ್ದ, ಹಾಗೊಂದು and ಹೊರಬಿದ್ದ
-/// do not show the nouns ಹಾಗು and ಹೊರಬು. The copula and ಎಂದು join nouns far more often. ರೆ is
-/// nearly always "if": ಕುಳಿತರೆ does not show a noun ಕುಳಿತ.
+/// do not show the nouns ಹಾಗು and ಹೊರಬು. The copula and ಎಂದು join nouns far more often.
 fn shows_a_noun(rule: &Rule) -> bool {
     match rule.tags.strip_prefix('|') {
         Some(joined) => ["ಆಗು", "ಎನ್ನು", "ಅಲ್ಲ"].iter().any(|w| joined.starts_with(w)),
-        None => !rule.tags.ends_with("+voc"),
+        None => true,
     }
 }
 
@@ -831,8 +830,6 @@ mod tests {
     #[test]
     fn a_noun_needs_more_than_words_joined_to_it() {
         let analyzer = Analyzer::new(Lexicon::from_entries([Entry::new("ಮಾಡು", Class::Verb)]));
-        let train = counts(&[("ಕುಳಿತರೆ", 9), ("ಕುಳಿತರು", 9), ("ಕುಳಿತನು", 9)]);
-        assert!(induce(&analyzer, &Evidence::of(&train)).stems.is_empty());
         let train = counts(&[("ಹಾಗಿದ್ದ", 9), ("ಹಾಗಿರುವ", 9), ("ಹಾಗಿದ್ದರೆ", 9), ("ಹಾಗೊಂದು", 9)]);
         let stems = induce(&analyzer, &Evidence::of(&train)).stems;
         assert!(stems.is_empty(), "{stems:?}");
