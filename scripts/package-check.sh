@@ -2,7 +2,8 @@
 # SPDX-FileCopyrightText: 2026 The Open Kannada Authors
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Checks the packages from package.sh: well-formed manifests, all 3 word lists carried unchanged, every
-# source credited, and packaged coverage no lower than kn_IN with both add-ons.
+# source credited, packaged coverage no lower than kn_IN with both add-ons, and an .oxt that LibreOffice
+# installs. UNOPKG names LibreOffice's unopkg when it is not on the PATH.
 set -eu
 cd "$(dirname "$0")/.."
 version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
@@ -79,6 +80,13 @@ for package in oxt xpi; do
   echo "the .$package accepts $got of $total held-out sample tokens; kn_IN with both add-ons accepts $combined, kn_IN alone $(accepted "$work/rejected-alar")"
   [ "$got" -ge "$combined" ] || fail "the .$package covers less than kn_IN with both add-ons"
 done
+
+unopkg=${UNOPKG:-$(command -v unopkg || true)}
+if [ -n "$unopkg" ]; then
+  "$unopkg" add -s -f "-env:UserInstallation=file://$work/profile" "dist/kannada-spell-kn_IN-$version.oxt" || fail "LibreOffice does not install the .oxt"
+else
+  echo "no unopkg: not installed in LibreOffice"
+fi
 
 scripts/hunspell-smoke.sh "$work/xpi/dictionaries/kn-IN" government || status=1
 scripts/hunspell-smoke.sh "$work/oxt/kn_IN,$work/oxt/kn_IN-wikipedia,$work/oxt/kn_IN-government" government || status=1
